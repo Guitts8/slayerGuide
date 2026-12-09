@@ -17,6 +17,8 @@ export const PLAYERS: Profile[] = [
     weapon: { rarity: 'Mythic', grade: 2 },
     accessory: { rarity: 'Legendary', grade: 1 },
     atkLevel: 95_000,
+    hpLevel: 30_000,
+    hpRecLevel: 26_000,
     critChanceLevel: 80,
     stuck: 'promotion',
     promotionLoss: 'death',

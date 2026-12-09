@@ -4,7 +4,9 @@
     "area": "stats",
     "priority": "next",
     "confidence": "wiki",
-    "when": { "always": true },
+    "when": {
+      "always": true
+    },
     "text": {
       "en": {
         "when": "Splitting gold between stats",
@@ -18,8 +20,14 @@
       }
     },
     "sources": [
-      { "label": "Getting Started", "url": "https://slayerlegend.wiki/getting-started" },
-      { "label": "Clashiverse", "url": "https://clashiverse.com/slayer-legend-guide-best-skills-builds/" }
+      {
+        "label": "Getting Started",
+        "url": "https://slayerlegend.wiki/getting-started"
+      },
+      {
+        "label": "Clashiverse",
+        "url": "https://clashiverse.com/slayer-legend-guide-best-skills-builds/"
+      }
     ]
   },
   {
@@ -27,7 +35,9 @@
     "area": "stats",
     "priority": "next",
     "confidence": "wiki",
-    "when": { "always": true },
+    "when": {
+      "always": true
+    },
     "text": {
       "en": {
         "when": "Whenever you have gold",
@@ -40,14 +50,22 @@
         "why": "O valor do ouro cai conforme os custos sobem; a wiki manda despejar ouro em ATK."
       }
     },
-    "sources": [{ "label": "Getting Started", "url": "https://slayerlegend.wiki/getting-started" }]
+    "sources": [
+      {
+        "label": "Getting Started",
+        "url": "https://slayerlegend.wiki/getting-started"
+      }
+    ]
   },
   {
     "id": "ATR-02",
     "area": "stats",
     "priority": "next",
     "confidence": "unverified",
-    "when": { "num": "critChanceLevel", "lt": 100 },
+    "when": {
+      "num": "critChanceLevel",
+      "lt": 100
+    },
     "text": {
       "en": {
         "when": "Crit Chance is below level 100",
@@ -60,7 +78,12 @@
         "why": "A wiki confirma que o nível 100 libera o Death Strike, mas não diz quando vale priorizar isso em vez de ATK."
       }
     },
-    "sources": [{ "label": "Stats", "url": "https://slayerlegend.wiki/character/stats" }]
+    "sources": [
+      {
+        "label": "Stats",
+        "url": "https://slayerlegend.wiki/character/stats"
+      }
+    ]
   },
   {
     "id": "ATR-03",
@@ -68,25 +91,39 @@
     "priority": "next",
     "confidence": "wiki",
     "when": {
-      "any": [
-        { "num": "atkLevel", "gte": 25000 },
-        { "num": "hpLevel", "gte": 25000 },
-        { "num": "hpRecLevel", "gte": 25000 }
+      "all": [
+        {
+          "num": "atkLevel",
+          "gte": 25000
+        },
+        {
+          "num": "hpLevel",
+          "gte": 25000
+        },
+        {
+          "num": "hpRecLevel",
+          "gte": 25000
+        }
       ]
     },
     "text": {
       "en": {
-        "when": "ATK, HP or HP Recovery has reached 25,000",
+        "when": "ATK, HP and HP Recovery have all reached 25,000",
         "do": "Clear the Growing Knowledge trials (Strength, Iron Body, Strong Heart, then Superhuman Power) to raise the Death Strike cap.",
-        "why": "Every 25,000 levels in these stats can raise the Death Strike cap, but only through the trials."
+        "why": "Growing Knowledge opens when all three stats reach 25,000; every further 25,000 levels can raise the Death Strike cap, but only through the trials."
       },
       "pt": {
-        "when": "ATK, HP ou HP Recovery chegou a 25.000",
+        "when": "ATK, HP e HP Recovery chegaram, todos, a 25.000",
         "do": "Faça as provas de Growing Knowledge (Strength, Iron Body, Strong Heart e depois Superhuman Power) para subir o limite do Death Strike.",
-        "why": "A cada 25.000 níveis nesses atributos o limite do Death Strike pode subir, mas só com as provas."
+        "why": "O Growing Knowledge abre quando os três atributos chegam a 25.000; a cada 25.000 níveis a mais o limite do Death Strike pode subir, mas só com as provas."
       }
     },
-    "sources": [{ "label": "Stats", "url": "https://slayerlegend.wiki/character/stats" }]
+    "sources": [
+      {
+        "label": "Stats",
+        "url": "https://slayerlegend.wiki/character/stats"
+      }
+    ]
   },
   {
     "id": "ATR-04",
@@ -95,8 +132,16 @@
     "confidence": "unverified",
     "when": {
       "any": [
-        { "num": "atkLevel", "gte": 90000, "lt": 100000 },
-        { "num": "atkLevel", "gte": 900000, "lt": 1000000 }
+        {
+          "num": "atkLevel",
+          "gte": 90000,
+          "lt": 100000
+        },
+        {
+          "num": "atkLevel",
+          "gte": 900000,
+          "lt": 1000000
+        }
       ]
     },
     "text": {
@@ -111,6 +156,11 @@
         "why": "A wiki cita impulsos de multiplicador nesses níveis, mas não diz o tamanho."
       }
     },
-    "sources": [{ "label": "Stats", "url": "https://slayerlegend.wiki/character/stats" }]
+    "sources": [
+      {
+        "label": "Stats",
+        "url": "https://slayerlegend.wiki/character/stats"
+      }
+    ]
   }
 ]
