@@ -1,0 +1,246 @@
+[
+  {
+    "id": "PRO-01",
+    "area": "promotions",
+    "priority": "now",
+    "confidence": "wiki",
+    "when": { "fact": "promotionOverdue" },
+    "text": {
+      "en": {
+        "when": "You are past the usual point for your next promotion and have not done it yet",
+        "do": "Do the next promotion now, before spending more gold on ATK.",
+        "why": "Each promotion multiplies ATK and HP at once (Silver ×18 to Gold ×25, for example). Sitting on a promotion you could clear is the most cited mistake."
+      },
+      "pt": {
+        "when": "Seu nível já passou do nível típico da próxima promoção e você ainda não a fez",
+        "do": "Faça a próxima promoção agora, antes de gastar mais ouro em ATK.",
+        "why": "Cada promoção multiplica ATK e HP de uma vez (ex.: Silver ×18 → Gold ×25). Ficar parado numa promoção vencível é o erro mais citado."
+      }
+    },
+    "sources": [{ "label": "Promotions", "url": "https://slayerlegend.wiki/character/promotions" }]
+  },
+  {
+    "id": "PRO-02",
+    "area": "promotions",
+    "priority": "now",
+    "confidence": "wiki",
+    "when": { "is": "stuck", "in": ["stage"] },
+    "text": {
+      "en": {
+        "when": "You are stuck on a stage",
+        "do": "Before anything else, check whether a promotion is available: the wall is almost always a promotion you have not done.",
+        "why": "The wiki says a comfortable stage that stopped moving is almost always a pending promotion."
+      },
+      "pt": {
+        "when": "Você está travado numa fase",
+        "do": "Antes de qualquer coisa, confira se há promoção disponível: a parede quase sempre é uma promoção não feita.",
+        "why": "A wiki diz que uma fase 'confortável' que parou de avançar quase sempre é promoção pendente."
+      }
+    },
+    "sources": [{ "label": "Promotions", "url": "https://slayerlegend.wiki/character/promotions" }]
+  },
+  {
+    "id": "PRO-07",
+    "area": "promotions",
+    "priority": "now",
+    "confidence": "wiki",
+    "when": { "is": "stuck", "in": ["stage"] },
+    "text": {
+      "en": {
+        "when": "You have been stuck on the same stage for a long time",
+        "do": "Stop farming the same stage hoping to break through: what is missing is almost always a promotion, a class grade or a skill upgrade.",
+        "why": "The wiki says farming one stage for a long time does not break a wall."
+      },
+      "pt": {
+        "when": "Travado há muito tempo na mesma fase",
+        "do": "Pare de farmar a mesma fase esperando passar: o que falta quase sempre é promoção, grau de classe ou melhoria de skill.",
+        "why": "A wiki diz que farmar muito tempo a mesma fase não quebra parede."
+      }
+    },
+    "sources": [{ "label": "Stages", "url": "https://slayerlegend.wiki/stages" }]
+  },
+  {
+    "id": "PRO-03",
+    "area": "promotions",
+    "priority": "now",
+    "confidence": "wiki",
+    "when": {
+      "all": [
+        { "is": "stuck", "in": ["promotion"] },
+        { "is": "promotionLoss", "in": ["timeout"] }
+      ]
+    },
+    "text": {
+      "en": {
+        "when": "You lost the promotion fight because time ran out",
+        "do": "Build a burst bar (Giga Strike, Hellfire Slash) with stacked buffs and the boss spirits (Noah, Loar, Sala or Ark). Only then raise ATK.",
+        "why": "The fight is timed: you lose to the clock far more often than to the boss's damage."
+      },
+      "pt": {
+        "when": "Perdeu a luta de promoção porque o tempo acabou",
+        "do": "Monte a barra de burst (Giga Strike, Hellfire Slash) com buffs sobrepostos e os espíritos de chefe (Noah, Loar, Sala ou Ark). Só depois suba ATK.",
+        "why": "A luta é cronometrada: perde-se para o relógio muito mais do que para o dano do chefe."
+      }
+    },
+    "sources": [{ "label": "Promotions", "url": "https://slayerlegend.wiki/character/promotions" }]
+  },
+  {
+    "id": "PRO-04",
+    "area": "promotions",
+    "priority": "now",
+    "confidence": "wiki",
+    "when": {
+      "all": [
+        { "is": "stuck", "in": ["promotion"] },
+        { "is": "promotionLoss", "in": ["death"] }
+      ]
+    },
+    "text": {
+      "en": {
+        "when": "You lost the promotion fight because you died",
+        "do": "Put Over Points into HP and HP Recovery and enhance your equipped accessory.",
+        "why": "When the fight kills you instead of outlasting you, survival is the bottleneck."
+      },
+      "pt": {
+        "when": "Perdeu a luta de promoção porque morreu",
+        "do": "Coloque Over Points em HP e HP Recovery e aprimore o acessório equipado.",
+        "why": "Quando a luta te mata em vez de te superar no tempo, o gargalo é sobrevivência."
+      }
+    },
+    "sources": [{ "label": "Training Diary", "url": "https://slayerlegend.wiki/character/training-diary" }]
+  },
+  {
+    "id": "PRO-05",
+    "area": "promotions",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": {
+      "all": [
+        { "is": "stuck", "in": ["promotion"] },
+        { "is": "promotionLoss", "in": ["close"] }
+      ]
+    },
+    "text": {
+      "en": {
+        "when": "The promotion fight was close (boss almost dead)",
+        "do": "Raise ATK by a few hundred levels and try again.",
+        "why": "The wiki says that when you are close, a few hundred ATK levels usually settle it."
+      },
+      "pt": {
+        "when": "A luta de promoção ficou perto (chefe quase morto)",
+        "do": "Suba algumas centenas de níveis de ATK e tente de novo.",
+        "why": "A wiki diz que, se estiver perto, algumas centenas de níveis de ATK costumam resolver."
+      }
+    },
+    "sources": [{ "label": "Promotions", "url": "https://slayerlegend.wiki/character/promotions" }]
+  },
+  {
+    "id": "PRO-06",
+    "area": "promotions",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": {
+      "all": [
+        { "is": "stuck", "in": ["stage", "promotion"] },
+        { "fact": "classBelowCheckpoint" }
+      ]
+    },
+    "text": {
+      "en": {
+        "when": "You are stuck and your class is behind what your next promotion expects",
+        "do": "Invest in your class and latent power before raising ATK.",
+        "why": "It is part of the wiki's diagnosis order: spirits, burst, class and latent power, and only then ATK."
+      },
+      "pt": {
+        "when": "Travado e com a classe abaixo do que a próxima promoção espera",
+        "do": "Invista em classe e latent power antes de subir ATK.",
+        "why": "Faz parte da ordem de diagnóstico da wiki: espíritos, burst, classe e latent power, e só então ATK."
+      }
+    },
+    "sources": [{ "label": "Promotions", "url": "https://slayerlegend.wiki/character/promotions" }]
+  },
+  {
+    "id": "CHK-01",
+    "area": "promotions",
+    "priority": "now",
+    "confidence": "external",
+    "when": { "promo": "next", "in": ["Mithril", "Orichalcum"] },
+    "checkpoint": "nextPromotion",
+    "text": {
+      "en": {
+        "when": "Your next promotion is Mithril or Orichalcum",
+        "do": "Arrive with a Mythic weapon (G4 to G1 for Mithril, G3 to G1 for Orichalcum) and a class of grade 15 to 19.",
+        "why": "Checkpoints from a per-promotion build guide; the numbers come from that guide, not from the wiki."
+      },
+      "pt": {
+        "when": "Próxima promoção é Mithril ou Orichalcum",
+        "do": "Chegue com arma Mythic (G4 a G1 para Mithril, G3 a G1 para Orichalcum) e classe de grau 15 a 19.",
+        "why": "Checkpoints de um guia de builds por promoção; números de outra fonte, não da wiki."
+      }
+    },
+    "sources": [{ "label": "Clashiverse", "url": "https://clashiverse.com/slayer-legend-guide-best-skills-builds/" }]
+  },
+  {
+    "id": "CHK-02",
+    "area": "promotions",
+    "priority": "now",
+    "confidence": "external",
+    "when": { "promo": "next", "in": ["Arcanite"] },
+    "checkpoint": "nextPromotion",
+    "text": {
+      "en": {
+        "when": "Your next promotion is Arcanite",
+        "do": "Before trying: a Mythic G1 weapon at +100 or more, a class of grade 17+, 150 quadrillion base ATK, maxed crit damage and Death Strike of 1,000%+.",
+        "why": "Matches the wiki (Arcanite expects a well-enhanced Mythic G1) and adds stat targets."
+      },
+      "pt": {
+        "when": "Próxima promoção é Arcanite",
+        "do": "Antes de tentar: arma Mythic G1 com +100 ou mais, classe de grau 17+, ATK base de 150 quatrilhões, dano crítico no máximo e Death Strike de 1.000%+.",
+        "why": "Combina com a wiki (Arcanite espera Mythic G1 bem aprimorada) e acrescenta metas de atributo."
+      }
+    },
+    "sources": [{ "label": "Clashiverse", "url": "https://clashiverse.com/slayer-legend-guide-best-skills-builds/" }]
+  },
+  {
+    "id": "CHK-03",
+    "area": "promotions",
+    "priority": "now",
+    "confidence": "external",
+    "when": { "promo": "next", "in": ["Adamant"] },
+    "checkpoint": "nextPromotion",
+    "text": {
+      "en": {
+        "when": "Your next promotion is Adamant",
+        "do": "Before trying: the Immortal Orr, a class of grade 18+, 1.2 quintillion base ATK and Death Strike of 1,700%+.",
+        "why": "The wiki confirms that the promotions after Arcanite expect the Orr."
+      },
+      "pt": {
+        "when": "Próxima promoção é Adamant",
+        "do": "Antes de tentar: a Immortal Orr, classe de grau 18+, ATK base de 1,2 quintilhão e Death Strike de 1.700%+.",
+        "why": "A wiki confirma que as promoções depois da Arcanite esperam a Orr."
+      }
+    },
+    "sources": [{ "label": "Clashiverse", "url": "https://clashiverse.com/slayer-legend-guide-best-skills-builds/" }]
+  },
+  {
+    "id": "CHK-04",
+    "area": "promotions",
+    "priority": "now",
+    "confidence": "external",
+    "when": { "promo": "next", "in": ["Ether"] },
+    "checkpoint": "nextPromotion",
+    "text": {
+      "en": {
+        "when": "Your next promotion is Ether",
+        "do": "Minimum: the Orr, a class of grade 18+, 60 to 70 quintillion base ATK, Death Strike of 2,700%+ and Noah, Loar and Sala around +40.",
+        "why": "The guide calls this the minimum loadout for Ether."
+      },
+      "pt": {
+        "when": "Próxima promoção é Ether",
+        "do": "Mínimo: Orr, classe de grau 18+, ATK base de 60 a 70 quintilhões, Death Strike de 2.700%+ e Noah, Loar e Sala por volta de +40.",
+        "why": "O guia chama isso de loadout mínimo para a Ether."
+      }
+    },
+    "sources": [{ "label": "Clashiverse", "url": "https://clashiverse.com/slayer-legend-guide-best-skills-builds/" }]
+  }
+]

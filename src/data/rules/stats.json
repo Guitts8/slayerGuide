@@ -1,0 +1,116 @@
+[
+  {
+    "id": "ATR-05",
+    "area": "stats",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": { "always": true },
+    "text": {
+      "en": {
+        "when": "Splitting gold between stats",
+        "do": "Gold goes to ATK first. HP, HP Recovery and the crit stats only when survival or Death Strike call for them.",
+        "why": "ATK is the base number that every other percentage multiplies. The wiki says so and a long-time player confirms it; one external guide suggests balancing all stats instead."
+      },
+      "pt": {
+        "when": "Distribuindo ouro entre os atributos",
+        "do": "Ouro vai para ATK primeiro. HP, HP Recovery e os críticos só quando sobrevivência ou Death Strike pedirem.",
+        "why": "ATK é o número base que todas as outras % multiplicam. A wiki diz isso e um jogador experiente confirma; um guia externo sugere equilibrar tudo."
+      }
+    },
+    "sources": [
+      { "label": "Getting Started", "url": "https://slayerlegend.wiki/getting-started" },
+      { "label": "Clashiverse", "url": "https://clashiverse.com/slayer-legend-guide-best-skills-builds/" }
+    ]
+  },
+  {
+    "id": "ATR-01",
+    "area": "stats",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": { "always": true },
+    "text": {
+      "en": {
+        "when": "Whenever you have gold",
+        "do": "Spend gold right away, on ATK. Do not hoard it.",
+        "why": "Gold loses value as costs rise; the wiki says to pour gold into ATK."
+      },
+      "pt": {
+        "when": "Sempre que tiver ouro",
+        "do": "Gaste o ouro logo, em ATK. Não acumule.",
+        "why": "O valor do ouro cai conforme os custos sobem; a wiki manda despejar ouro em ATK."
+      }
+    },
+    "sources": [{ "label": "Getting Started", "url": "https://slayerlegend.wiki/getting-started" }]
+  },
+  {
+    "id": "ATR-02",
+    "area": "stats",
+    "priority": "next",
+    "confidence": "unverified",
+    "when": { "num": "critChanceLevel", "lt": 100 },
+    "text": {
+      "en": {
+        "when": "Crit Chance is below level 100",
+        "do": "Take Crit Chance to level 100 to unlock Death Strike and Death Strike %.",
+        "why": "The wiki confirms level 100 unlocks Death Strike, but not when it is worth prioritising over ATK."
+      },
+      "pt": {
+        "when": "Crítico % abaixo do nível 100",
+        "do": "Leve o Crítico % até o nível 100 para liberar Death Strike e Death Strike %.",
+        "why": "A wiki confirma que o nível 100 libera o Death Strike, mas não diz quando vale priorizar isso em vez de ATK."
+      }
+    },
+    "sources": [{ "label": "Stats", "url": "https://slayerlegend.wiki/character/stats" }]
+  },
+  {
+    "id": "ATR-03",
+    "area": "stats",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": {
+      "any": [
+        { "num": "atkLevel", "gte": 25000 },
+        { "num": "hpLevel", "gte": 25000 },
+        { "num": "hpRecLevel", "gte": 25000 }
+      ]
+    },
+    "text": {
+      "en": {
+        "when": "ATK, HP or HP Recovery has reached 25,000",
+        "do": "Clear the Growing Knowledge trials (Strength, Iron Body, Strong Heart, then Superhuman Power) to raise the Death Strike cap.",
+        "why": "Every 25,000 levels in these stats can raise the Death Strike cap, but only through the trials."
+      },
+      "pt": {
+        "when": "ATK, HP ou HP Recovery chegou a 25.000",
+        "do": "Faça as provas de Growing Knowledge (Strength, Iron Body, Strong Heart e depois Superhuman Power) para subir o limite do Death Strike.",
+        "why": "A cada 25.000 níveis nesses atributos o limite do Death Strike pode subir, mas só com as provas."
+      }
+    },
+    "sources": [{ "label": "Stats", "url": "https://slayerlegend.wiki/character/stats" }]
+  },
+  {
+    "id": "ATR-04",
+    "area": "stats",
+    "priority": "next",
+    "confidence": "unverified",
+    "when": {
+      "any": [
+        { "num": "atkLevel", "gte": 90000, "lt": 100000 },
+        { "num": "atkLevel", "gte": 900000, "lt": 1000000 }
+      ]
+    },
+    "text": {
+      "en": {
+        "when": "ATK is close to level 100,000 or 1,000,000",
+        "do": "Prioritise reaching that milestone: it gives a multiplier boost.",
+        "why": "The wiki mentions multiplier boosts at these levels but not their size."
+      },
+      "pt": {
+        "when": "ATK perto do nível 100.000 ou 1.000.000",
+        "do": "Priorize fechar esse marco: ele dá um impulso de multiplicador.",
+        "why": "A wiki cita impulsos de multiplicador nesses níveis, mas não diz o tamanho."
+      }
+    },
+    "sources": [{ "label": "Stats", "url": "https://slayerlegend.wiki/character/stats" }]
+  }
+]

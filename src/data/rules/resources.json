@@ -1,0 +1,421 @@
+[
+  {
+    "id": "CLA-01",
+    "area": "resources",
+    "priority": "now",
+    "confidence": "wiki",
+    "when": {
+      "all": [
+        { "num": "stage", "gte": 120 },
+        { "num": "level", "gte": 250 },
+        { "fact": "noClass" }
+      ]
+    },
+    "text": {
+      "en": {
+        "when": "Stage 120 or higher, level 250 or higher, and still no class",
+        "do": "Start summoning classes: they are a permanent ATK and HP multiplier.",
+        "why": "The class system opens at stage 120 with level 250."
+      },
+      "pt": {
+        "when": "Fase 120 ou mais, nível 250 ou mais, e ainda sem classe",
+        "do": "Comece a invocar classes: são um multiplicador permanente de ATK e HP.",
+        "why": "O sistema de classes abre na fase 120 com nível 250."
+      }
+    },
+    "sources": [{ "label": "Class", "url": "https://slayerlegend.wiki/character/class" }]
+  },
+  {
+    "id": "COM-03",
+    "area": "resources",
+    "priority": "now",
+    "confidence": "wiki",
+    "when": { "promo": "next", "in": ["Ether"] },
+    "detail": "diceForEther",
+    "text": {
+      "en": {
+        "when": "The Ether promotion is close",
+        "do": "Save 40,000 dice for the Ether max-roll and set up the page the way you want first, because the choice is permanent.",
+        "why": "With a guaranteed max-roll, gambling on 2% rolls stops being worth it."
+      },
+      "pt": {
+        "when": "A promoção Ether está perto",
+        "do": "Guarde 40.000 dados para o max-roll da Ether e monte a página como quer antes, porque a escolha é permanente.",
+        "why": "Com o max-roll garantido, apostar em rolagens de 2% de chance deixa de valer."
+      }
+    },
+    "sources": [{ "label": "Promotion Options", "url": "https://slayerlegend.wiki/companions/promotion-option" }]
+  },
+  {
+    "id": "ESP-04",
+    "area": "resources",
+    "priority": "next",
+    "confidence": "inference",
+    "when": {
+      "all": [
+        { "is": "stuck", "in": ["promotion"] },
+        { "is": "promotionLoss", "in": ["death"] },
+        { "num": "stage", "gte": 300 }
+      ]
+    },
+    "text": {
+      "en": {
+        "when": "You die in the promotion fight and have Bo",
+        "do": "Consider Bo instead of a damage spirit: it gives 100% to 500% of total HP.",
+        "why": "The wiki classes Bo as survival; using it for promotions is this guide's inference."
+      },
+      "pt": {
+        "when": "Morre na luta de promoção e tem o Bo",
+        "do": "Considere o Bo no lugar de um espírito de dano: ele dá de 100% a 500% de HP total.",
+        "why": "A wiki classifica o Bo como sobrevivência; usá-lo na promoção é uma inferência deste guia."
+      }
+    },
+    "sources": [{ "label": "Spirit Information", "url": "https://slayerlegend.wiki/spirits/information" }]
+  },
+  {
+    "id": "COM-05",
+    "area": "resources",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": { "is": "stuck", "in": ["promotion"] },
+    "text": {
+      "en": {
+        "when": "You are stuck on a promotion",
+        "do": "On Zeke, raise Fortitude; on Miho, Shadow Step and Shadow Dance. Otherwise Zeke: Lunatic and Blade Dance; Miho: Gold Rush.",
+        "why": "These are the survival picks the wiki suggests for players stuck on a promotion."
+      },
+      "pt": {
+        "when": "Travado numa promoção",
+        "do": "No Zeke, suba Fortitude; na Miho, Shadow Step e Shadow Dance. Fora disso, Zeke: Lunatic e Blade Dance; Miho: Gold Rush.",
+        "why": "São as escolhas de sobrevivência que a wiki indica para quem trava em promoção."
+      }
+    },
+    "sources": [{ "label": "Companion Builds", "url": "https://slayerlegend.wiki/companions/companion-builds" }]
+  },
+  {
+    "id": "SKI-02",
+    "area": "resources",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": { "flag": "skillBarStalls" },
+    "text": {
+      "en": {
+        "when": "Your skill bar stalls mid-fight",
+        "do": "The problem is mana, not damage: Mana's Blessing, Luna and mana promotion options.",
+        "why": "The wiki's own words: a stalled bar means you are short on mana."
+      },
+      "pt": {
+        "when": "A barra de skills fica parada no meio da luta",
+        "do": "O problema é mana, não dano: Mana's Blessing, a Luna e opções de promoção de mana.",
+        "why": "Frase da própria wiki: barra parada significa que falta mana."
+      }
+    },
+    "sources": [{ "label": "Skills", "url": "https://slayerlegend.wiki/skills" }]
+  },
+  {
+    "id": "ESP-01",
+    "area": "resources",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": { "num": "stage", "gte": 300 },
+    "text": {
+      "en": {
+        "when": "Stage 300 or higher",
+        "do": "Build two spirit sets: farming (Todd, Luga, Zappy, Mum, Radon) and boss (Noah, Loar, Sala or Ark). Swap them by content.",
+        "why": "Spirits only count while equipped, and the wiki recommends separate sets."
+      },
+      "pt": {
+        "when": "Fase 300 ou mais",
+        "do": "Monte dois conjuntos de espíritos: farm (Todd, Luga, Zappy, Mum, Radon) e chefe (Noah, Loar, Sala ou Ark). Troque conforme o conteúdo.",
+        "why": "Espíritos só valem equipados, e a wiki recomenda conjuntos separados."
+      }
+    },
+    "sources": [{ "label": "Spirits", "url": "https://slayerlegend.wiki/spirits" }]
+  },
+  {
+    "id": "ESP-03",
+    "area": "resources",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": { "num": "stage", "gte": 300 },
+    "text": {
+      "en": {
+        "when": "Levelling spirits",
+        "do": "Level only the spirits your two sets use, and compare them at the level you can actually reach, not at max.",
+        "why": "Spreading upgrades over all 12 wastes cubes and Mana Crystals."
+      },
+      "pt": {
+        "when": "Vai subir espíritos",
+        "do": "Suba só os espíritos que seus dois conjuntos usam, e compare-os no nível que você consegue alcançar, não no máximo.",
+        "why": "Espalhar upgrades pelos 12 desperdiça cubos e Mana Crystals."
+      }
+    },
+    "sources": [{ "label": "Spirit Information", "url": "https://slayerlegend.wiki/spirits/information" }]
+  },
+  {
+    "id": "ESP-02",
+    "area": "resources",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": { "flag": "usesTodd" },
+    "text": {
+      "en": {
+        "when": "You farm with Todd",
+        "do": "Level Todd: his double-gold chance goes from 10% to 80%.",
+        "why": "More gold speeds up everything gold buys."
+      },
+      "pt": {
+        "when": "Usa o Todd para farmar",
+        "do": "Suba o Todd: a chance de ouro em dobro vai de 10% a 80%.",
+        "why": "Mais ouro acelera tudo que se compra com ouro."
+      }
+    },
+    "sources": [{ "label": "Spirits", "url": "https://slayerlegend.wiki/spirits" }]
+  },
+  {
+    "id": "SKI-03",
+    "area": "resources",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": { "promo": "current", "gte": "Ether" },
+    "text": {
+      "en": {
+        "when": "You have done the Ether promotion (Skill Mastery unlocked)",
+        "do": "Take the cheap extra-gold and extra-EXP nodes first; then awaken your farming skill (Fulgurous) and after it your boss skill.",
+        "why": "Extra gold and EXP compound over time."
+      },
+      "pt": {
+        "when": "Fez a promoção Ether (Skill Mastery liberado)",
+        "do": "Pegue primeiro os nós baratos de ouro extra e EXP extra; depois desperte a skill de farm (Fulgurous) e em seguida a de chefe.",
+        "why": "Ouro e EXP extras se acumulam com o tempo."
+      }
+    },
+    "sources": [{ "label": "Skill Mastery", "url": "https://slayerlegend.wiki/skills/skill-mastery" }]
+  },
+  {
+    "id": "LAT-01",
+    "area": "resources",
+    "priority": "next",
+    "confidence": "inference",
+    "when": { "promo": "current", "gte": "Dragonos" },
+    "text": {
+      "en": {
+        "when": "You have done the Dragonos promotion (awakened Latent Power)",
+        "do": "Prefer 'Ignite Once', which never loses progress; use 'Random Ignite' only if you accept the risk.",
+        "why": "The wiki explains that Random can lose upgrades but does not recommend either; the conclusion is this guide's."
+      },
+      "pt": {
+        "when": "Fez a promoção Dragonos (Latent Power despertado)",
+        "do": "Prefira 'Ignite Once', que nunca perde progresso; use 'Random Ignite' só se aceitar o risco.",
+        "why": "A wiki explica que o Random pode perder melhorias, mas não recomenda um dos dois; a conclusão é deste guia."
+      }
+    },
+    "sources": [{ "label": "Latent Power", "url": "https://slayerlegend.wiki/character/latent-power" }]
+  },
+  {
+    "id": "SKI-04",
+    "area": "resources",
+    "priority": "next",
+    "confidence": "external",
+    "when": {
+      "all": [
+        { "fact": "hasOrr" },
+        { "flag": "spareMythicG1" }
+      ]
+    },
+    "text": {
+      "en": {
+        "when": "You have the Orr and a spare Mythic G1 weapon",
+        "do": "Consider unlocking Rave: it records 5 seconds of damage and releases 70% of it on the second tap; use it at the end of the fight.",
+        "why": "Cited as one of the best skills in the game; it consumes equipment, so take care when fusing (EQP-03)."
+      },
+      "pt": {
+        "when": "Tem a Orr e uma arma Mythic G1 sobrando",
+        "do": "Considere liberar a Rave: grava 5 segundos de dano e solta 70% dele no segundo toque; use no fim da luta.",
+        "why": "Skill citada como uma das melhores do jogo; exige consumir equipamento, por isso cuidado ao fundir (EQP-03)."
+      }
+    },
+    "sources": [{ "label": "Clashiverse", "url": "https://clashiverse.com/slayer-legend-guide-best-skills-builds/" }]
+  },
+  {
+    "id": "DIA-01",
+    "area": "resources",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": { "always": true },
+    "text": {
+      "en": {
+        "when": "You have diamonds to spend",
+        "do": "Order: summon weapons, then classes, then spirits, then accessories. Avoid relics early on.",
+        "why": "The wiki calls weapon summoning the best spend in the game; relics are a slow system."
+      },
+      "pt": {
+        "when": "Tem diamantes para gastar",
+        "do": "Ordem: invocar armas, depois classes, depois espíritos, depois acessórios. Evite relíquias no começo.",
+        "why": "A wiki chama a invocação de armas de melhor gasto do jogo; relíquias são um sistema lento."
+      }
+    },
+    "sources": [{ "label": "Early Game Roadmap", "url": "https://slayerlegend.wiki/getting-started/early-game-roadmap" }]
+  },
+  {
+    "id": "SKI-01",
+    "area": "resources",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": { "always": true },
+    "text": {
+      "en": {
+        "when": "Setting up your skills",
+        "do": "Keep two presets: farming (Fulgurous, Red Lightning, Thunderbolt Slash) and boss (Giga Strike, Hellfire Slash). Passives: Earth's Will, Iron Will, Speed Sword, Burning Sword.",
+        "why": "The wiki recommends separate presets per content."
+      },
+      "pt": {
+        "when": "Montando as skills",
+        "do": "Tenha dois presets: farm (Fulgurous, Red Lightning, Thunderbolt Slash) e chefe (Giga Strike, Hellfire Slash). Passivas: Earth's Will, Iron Will, Speed Sword, Burning Sword.",
+        "why": "A wiki recomenda presets separados por conteúdo."
+      }
+    },
+    "sources": [{ "label": "Skills", "url": "https://slayerlegend.wiki/skills" }]
+  },
+  {
+    "id": "COM-01",
+    "area": "resources",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": { "always": true },
+    "text": {
+      "en": {
+        "when": "Investing in companions",
+        "do": "Order: Zeke, then Miho (if you farm), Luna (skill builds), Ellie last. Do the advancement battles as soon as you can win them.",
+        "why": "Zeke gives crit damage and total ATK, multipliers almost every build uses. The battles pay Emeralds and slots."
+      },
+      "pt": {
+        "when": "Vai investir em companheiros",
+        "do": "Ordem: Zeke, depois Miho (se você farma), Luna (build de skills), Ellie por último. Faça as batalhas de avanço assim que conseguir vencer.",
+        "why": "Zeke dá dano crítico e ATK total, multiplicadores que quase toda build usa. As batalhas pagam Emeralds e slots."
+      }
+    },
+    "sources": [{ "label": "Companions", "url": "https://slayerlegend.wiki/companions" }]
+  },
+  {
+    "id": "COM-02",
+    "area": "resources",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": { "always": true },
+    "text": {
+      "en": {
+        "when": "Rolling companion promotion options",
+        "do": "Aim for max Extra ATK in every slot. Add 1 or 2 Mana Recovery only if you run out of mana. Do not spend dice on gold or crit.",
+        "why": "Community consensus quoted by the wiki; dice are scarce."
+      },
+      "pt": {
+        "when": "Rolando opções de promoção dos companheiros",
+        "do": "Busque Extra ATK no máximo em todos os slots. Só coloque 1 ou 2 de Mana Recovery se a mana acabar. Não gaste dados em ouro ou crítico.",
+        "why": "Consenso da comunidade citado pela wiki; dados são escassos."
+      }
+    },
+    "sources": [{ "label": "Promotion Options", "url": "https://slayerlegend.wiki/companions/promotion-option" }]
+  },
+  {
+    "id": "COM-04",
+    "area": "resources",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": { "always": true },
+    "text": {
+      "en": {
+        "when": "Spending attribute stones and emeralds",
+        "do": "First the active skills your build uses (up to 100); passives (up to 1,500) slowly, in the background.",
+        "why": "A passive from 1 to 1,500 costs about 11.8 million stones and 2 million emeralds."
+      },
+      "pt": {
+        "when": "Gastando pedras de atributo e esmeraldas",
+        "do": "Primeiro as skills ativas que sua build usa (até 100); passivas (até 1.500) aos poucos, em segundo plano.",
+        "why": "Uma passiva de 1 a 1.500 custa cerca de 11,8 milhões de pedras e 2 milhões de esmeraldas."
+      }
+    },
+    "sources": [{ "label": "Companion Enhancement", "url": "https://slayerlegend.wiki/companions/enhancement" }]
+  },
+  {
+    "id": "COM-06",
+    "area": "resources",
+    "priority": "routine",
+    "confidence": "wiki",
+    "when": { "always": true },
+    "text": {
+      "en": {
+        "when": "Companion advancement battles",
+        "do": "Keep a saved preset without each companion's element so you never skip a battle.",
+        "why": "Each battle bans the companion's own element, and they give emeralds, slots and page multipliers."
+      },
+      "pt": {
+        "when": "Batalhas de avanço dos companheiros",
+        "do": "Deixe salvo um preset sem o elemento de cada companheiro para não pular nenhuma batalha.",
+        "why": "Cada batalha proíbe o elemento do próprio companheiro, e elas dão esmeraldas, slots e multiplicadores de página."
+      }
+    },
+    "sources": [{ "label": "Companion Builds", "url": "https://slayerlegend.wiki/companions/companion-builds" }]
+  },
+  {
+    "id": "INF-01",
+    "area": "resources",
+    "priority": "info",
+    "confidence": "wiki",
+    "when": { "always": true },
+    "detail": "nextUnlock",
+    "text": {
+      "en": {
+        "when": "Always (shows your next unlock)",
+        "do": "Next unlocks by stage: 80 soul weapon, 100 Cyclic Forest, 120 classes (plus level 250), 300 spirits, 320 engraving.",
+        "why": "Knowing what comes next helps you plan resources."
+      },
+      "pt": {
+        "when": "Sempre (mostra o próximo desbloqueio)",
+        "do": "Próximos desbloqueios pela fase: 80 soul weapon, 100 Cyclic Forest, 120 classes (+nível 250), 300 espíritos, 320 gravação.",
+        "why": "Saber o que vem a seguir ajuda a planejar recursos."
+      }
+    },
+    "sources": [{ "label": "Stage Milestones", "url": "https://slayerlegend.wiki/stages/milestones" }]
+  },
+  {
+    "id": "CLA-02",
+    "area": "resources",
+    "priority": "info",
+    "confidence": "wiki",
+    "when": { "fact": "hasClass" },
+    "text": {
+      "en": {
+        "when": "Collecting classes",
+        "do": "Combine 5 of the same grade to move up. The pity (summon level 10) guarantees a Dark Rain in 3,000 summons (450,000 diamonds); Blast needs 5 Dark Rain.",
+        "why": "Helps you budget diamonds for classes instead of summoning without a goal."
+      },
+      "pt": {
+        "when": "Juntando classes",
+        "do": "Combine 5 do mesmo grau para subir. A pity (nível de invocação 10) garante uma Dark Rain em 3.000 invocações (450.000 diamantes); a Blast exige 5 Dark Rain.",
+        "why": "Ajuda a planejar diamantes para a classe em vez de invocar sem meta."
+      }
+    },
+    "sources": [{ "label": "Class", "url": "https://slayerlegend.wiki/character/class" }]
+  },
+  {
+    "id": "CLA-03",
+    "area": "resources",
+    "priority": "info",
+    "confidence": "wiki",
+    "when": { "fact": "hasClass" },
+    "text": {
+      "en": {
+        "when": "Your class is at its enhancement cap",
+        "do": "The cap is 200, and each awakening adds 50. To go further, awaken the class.",
+        "why": "Enhancing the class is a permanent multiplier for the whole account."
+      },
+      "pt": {
+        "when": "Classe no nível máximo de aprimoramento",
+        "do": "O limite é 200, e cada despertar soma 50. Para subir além, desperte a classe.",
+        "why": "Aprimorar a classe é um multiplicador permanente da conta inteira."
+      }
+    },
+    "sources": [{ "label": "Class", "url": "https://slayerlegend.wiki/character/class" }]
+  }
+]

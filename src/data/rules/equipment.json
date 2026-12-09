@@ -1,0 +1,258 @@
+[
+  {
+    "id": "EQP-04",
+    "area": "equipment",
+    "priority": "now",
+    "confidence": "wiki",
+    "when": {
+      "all": [
+        { "promo": "next", "in": ["Arcanite"] },
+        { "fact": "weaponBelowMythicG1" }
+      ]
+    },
+    "text": {
+      "en": {
+        "when": "Your next promotion is Arcanite and your weapon is below Mythic G1",
+        "do": "Focus on a well-enhanced Mythic G1 before attempting Arcanite.",
+        "why": "The wiki says Arcanite expects a heavily enhanced Mythic G1."
+      },
+      "pt": {
+        "when": "Próxima promoção é Arcanite e sua arma está abaixo de Mythic G1",
+        "do": "Foque em chegar a uma Mythic G1 bem aprimorada antes de tentar a Arcanite.",
+        "why": "A wiki diz que a Arcanite espera uma Mythic G1 muito aprimorada."
+      }
+    },
+    "sources": [{ "label": "Weapons", "url": "https://slayerlegend.wiki/equipment/weapons" }]
+  },
+  {
+    "id": "EQP-01",
+    "area": "equipment",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": { "always": true },
+    "text": {
+      "en": {
+        "when": "You have Enhance Cubes",
+        "do": "Cube order: equipped weapon, then class, then accessory (only if survival is the problem).",
+        "why": "The equipped weapon is the main damage multiplier."
+      },
+      "pt": {
+        "when": "Tem Enhance Cubes",
+        "do": "Ordem dos cubos: arma equipada, depois classe, depois acessório (só se sobrevivência for o problema).",
+        "why": "A arma equipada é o principal multiplicador de dano."
+      }
+    },
+    "sources": [{ "label": "Enhancement", "url": "https://slayerlegend.wiki/equipment/enhancement" }]
+  },
+  {
+    "id": "EQP-02",
+    "area": "equipment",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": { "flag": "fusionClose" },
+    "text": {
+      "en": {
+        "when": "A fusion into your weapon's next grade is close",
+        "do": "Do not spend cubes on your current weapon; save them for the one that will replace it.",
+        "why": "Cubes spent on a piece that is about to leave your loadout are wasted."
+      },
+      "pt": {
+        "when": "Uma fusão para o próximo grau da sua arma está perto",
+        "do": "Não gaste cubos na arma atual; guarde para a que vai substituí-la.",
+        "why": "Cubos gastos numa peça que vai sair do equipamento são desperdiçados."
+      }
+    },
+    "sources": [{ "label": "Enhancement", "url": "https://slayerlegend.wiki/equipment/enhancement" }]
+  },
+  {
+    "id": "SOU-01",
+    "area": "equipment",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": {
+      "all": [
+        { "num": "stage", "gte": 80 },
+        { "is": "soulWeapons", "in": ["none"] }
+      ]
+    },
+    "text": {
+      "en": {
+        "when": "Stage 80 or higher and no soul weapon yet",
+        "do": "Make Innocence (Black Forest, 2,000 souls).",
+        "why": "It is the first soul weapon and adds ATK alongside your main weapon."
+      },
+      "pt": {
+        "when": "Fase 80 ou mais e ainda sem soul weapon",
+        "do": "Faça a Innocence (Black Forest, 2.000 souls).",
+        "why": "É a primeira soul weapon e soma ATK ao lado da arma principal."
+      }
+    },
+    "sources": [{ "label": "Soul Weapons", "url": "https://slayerlegend.wiki/equipment/soul-weapons" }]
+  },
+  {
+    "id": "SOU-03",
+    "area": "equipment",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": { "num": "stage", "gte": 320 },
+    "text": {
+      "en": {
+        "when": "Stage 320 or higher (engraving unlocked)",
+        "do": "Engrave in this order: ATK, then crit damage, then survival. Use Chaos Souls only when the grid is nearly complete.",
+        "why": "Completing the grid gives the completion bonus."
+      },
+      "pt": {
+        "when": "Fase 320 ou mais (gravação liberada)",
+        "do": "Grave na ordem: ATK, depois dano crítico, depois sobrevivência. Só use Chaos Souls quando a grade estiver quase completa.",
+        "why": "Completar a grade dá o bônus de conclusão."
+      }
+    },
+    "sources": [{ "label": "Soul Weapons", "url": "https://slayerlegend.wiki/equipment/soul-weapons" }]
+  },
+  {
+    "id": "BLK-01",
+    "area": "equipment",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": { "flag": "blackOrbsUnlocked" },
+    "text": {
+      "en": {
+        "when": "Black Orbs are unlocked",
+        "do": "Focus on your build's element and pair it with the relic of the same element. Summon a little at a time (Black Mana is limited) and awaken late.",
+        "why": "Resetting an awakening costs 3,000 diamonds, and swapping the piece resets the awakening."
+      },
+      "pt": {
+        "when": "Black Orbs liberados",
+        "do": "Foque no elemento da sua build e combine com a relíquia do mesmo elemento. Invoque aos poucos (Black Mana é limitada) e desperte tarde.",
+        "why": "Reset do despertar custa 3.000 diamantes, e trocar a peça reseta o despertar."
+      }
+    },
+    "sources": [{ "label": "Black Orbs", "url": "https://slayerlegend.wiki/equipment/black-orbs" }]
+  },
+  {
+    "id": "EQP-03",
+    "area": "equipment",
+    "priority": "routine",
+    "confidence": "wiki",
+    "when": { "always": true },
+    "text": {
+      "en": {
+        "when": "You have duplicate weapons or accessories",
+        "do": "Fuse duplicates (5 of a kind become 1 of the next grade). Think twice before fusing unique pieces or ones a skill requires.",
+        "why": "The fused result is almost always worth more than the owned effect of the five copies."
+      },
+      "pt": {
+        "when": "Tem armas ou acessórios repetidos",
+        "do": "Funda as duplicatas (5 iguais viram 1 do grau acima). Pense antes de fundir peças únicas ou que alguma skill exige.",
+        "why": "O resultado da fusão quase sempre vale mais que o efeito de posse das cinco cópias."
+      }
+    },
+    "sources": [{ "label": "Fusion", "url": "https://slayerlegend.wiki/equipment/fusion" }]
+  },
+  {
+    "id": "REL-01",
+    "area": "equipment",
+    "priority": "routine",
+    "confidence": "wiki",
+    "when": { "promo": "current", "gte": "Ether" },
+    "text": {
+      "en": {
+        "when": "Mid or late game, with resources to spare",
+        "do": "Level relics slowly: Strength Gloves and Hunter's Eye (damage), Lucky Pendent (farming) and the one for your build's element. Do not force high levels at once.",
+        "why": "Early on they are worth little; later they become cheap passive power. Success chance drops below 50% at high levels."
+      },
+      "pt": {
+        "when": "Meio ou fim de jogo, com recursos sobrando",
+        "do": "Suba relíquias aos poucos: Strength Gloves e Hunter's Eye (dano), Lucky Pendent (farm) e a do elemento da sua build. Sem forçar níveis altos de uma vez.",
+        "why": "No começo valem pouco; depois viram poder passivo barato. A chance de sucesso cai abaixo de 50% nos níveis altos."
+      }
+    },
+    "sources": [{ "label": "Relics", "url": "https://slayerlegend.wiki/equipment/relics" }]
+  },
+  {
+    "id": "ACC-01",
+    "area": "equipment",
+    "priority": "info",
+    "confidence": "external",
+    "when": { "num": "stage", "gte": 200 },
+    "checkpoint": "stage200",
+    "text": {
+      "en": {
+        "when": "Stage 200 or higher",
+        "do": "Reference target: a Mythic G1 weapon, a class of grade 17 and a Mythic G4 accessory or better.",
+        "why": "Helps you tell whether your gear is behind your stage."
+      },
+      "pt": {
+        "when": "Fase 200 ou mais",
+        "do": "Meta de referência: arma Mythic G1, classe de grau 17 e acessório Mythic G4 ou melhor.",
+        "why": "Ajuda a saber se o equipamento está atrás da fase."
+      }
+    },
+    "sources": [{ "label": "Clashiverse", "url": "https://clashiverse.com/slayer-legend-guide-best-skills-builds/" }]
+  },
+  {
+    "id": "EQP-05",
+    "area": "equipment",
+    "priority": "info",
+    "confidence": "wiki",
+    "when": { "num": "stage", "gte": 221 },
+    "text": {
+      "en": {
+        "when": "Past stage 221",
+        "do": "Do not expect better weapons from drops: progress comes from enhancing, fusing and summoning.",
+        "why": "From stage 221 on, drops stop at Legendary 3."
+      },
+      "pt": {
+        "when": "Passou da fase 221",
+        "do": "Não espere armas melhores de drop: o progresso vem de aprimorar, fundir e invocar.",
+        "why": "A partir da 221 os drops param em Legendary 3."
+      }
+    },
+    "sources": [{ "label": "Stage Milestones", "url": "https://slayerlegend.wiki/stages/milestones" }]
+  },
+  {
+    "id": "EQP-06",
+    "area": "equipment",
+    "priority": "info",
+    "confidence": "wiki",
+    "when": {
+      "all": [
+        { "gear": "accessory", "gte": "Legendary G1" },
+        { "not": { "is": "promotionLoss", "in": ["death"] } }
+      ]
+    },
+    "text": {
+      "en": {
+        "when": "Your accessory is Legendary G1 or better and you are not dying in fights",
+        "do": "Do not invest in the accessory now; send resources to the weapon.",
+        "why": "A good Legendary lasts a long time; improving past it has an opportunity cost."
+      },
+      "pt": {
+        "when": "Acessório Legendary G1 ou melhor e você não morre nas lutas",
+        "do": "Não invista no acessório agora; mande os recursos para a arma.",
+        "why": "Um bom Legendary aguenta muito tempo; melhorar além disso tem custo de oportunidade."
+      }
+    },
+    "sources": [{ "label": "Accessories", "url": "https://slayerlegend.wiki/equipment/accessories" }]
+  },
+  {
+    "id": "SOU-02",
+    "area": "equipment",
+    "priority": "info",
+    "confidence": "wiki",
+    "when": { "is": "soulWeapons", "in": ["innocence", "more"] },
+    "text": {
+      "en": {
+        "when": "You are short on souls for the next soul weapon",
+        "do": "Push to deeper stages instead of farming the same one.",
+        "why": "Coloured souls come from deeper stages."
+      },
+      "pt": {
+        "when": "Faltam souls para a próxima soul weapon",
+        "do": "Avance fases em vez de farmar mais na mesma.",
+        "why": "Souls coloridas vêm de fases mais fundas."
+      }
+    },
+    "sources": [{ "label": "Soul Weapons", "url": "https://slayerlegend.wiki/equipment/soul-weapons" }]
+  }
+]

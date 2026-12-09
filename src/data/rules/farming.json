@@ -1,0 +1,182 @@
+[
+  {
+    "id": "FAR-04",
+    "area": "farming",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": { "is": "stuck", "in": ["no"] },
+    "text": {
+      "en": {
+        "when": "You can still push deeper",
+        "do": "Push as far as you can, even if you go back to farm afterwards.",
+        "why": "The stage gold multiplier, daily Black Mana, auto-hunting and idle souls never go back down."
+      },
+      "pt": {
+        "when": "Pode empurrar mais fundo",
+        "do": "Empurre o máximo que conseguir, mesmo que depois volte para farmar.",
+        "why": "Multiplicador de ouro da fase, Black Mana diária, auto-hunting e souls idle nunca voltam atrás."
+      }
+    },
+    "sources": [{ "label": "Stages", "url": "https://slayerlegend.wiki/stages" }]
+  },
+  {
+    "id": "ATR-06",
+    "area": "farming",
+    "priority": "next",
+    "confidence": "inference",
+    "when": { "always": true },
+    "text": {
+      "en": {
+        "when": "You want more gold",
+        "do": "Build the gold stack: LUK early (it is cheap), Miho's Gold Rush, Todd, promotion gold options, Skill Mastery gold nodes (after Ether), Extra Gold engravings and the Lucky Pendant in the long run.",
+        "why": "The wiki lists the sources but gives no order; the order is this guide's reading of its tips."
+      },
+      "pt": {
+        "when": "Quer mais ouro",
+        "do": "Monte a pilha de ouro: LUK cedo (é barato), Gold Rush da Miho, Todd, opções de ouro da promoção, nós de ouro do Skill Mastery (pós-Ether), gravações de Extra Gold e o Lucky Pendant no longo prazo.",
+        "why": "A wiki lista as fontes mas não dá ordem; a ordem é a leitura deste guia das dicas dela."
+      }
+    },
+    "sources": [{ "label": "Gold Farming", "url": "https://slayerlegend.wiki/resources/gold" }]
+  },
+  {
+    "id": "FAR-03",
+    "area": "farming",
+    "priority": "routine",
+    "confidence": "wiki",
+    "when": { "always": true },
+    "text": {
+      "en": {
+        "when": "Choosing where to farm",
+        "do": "For gold and EXP: stages where you kill instantly. For cubes, stones and gear: the highest wave you still clear fast.",
+        "why": "Gold and EXP are a fixed budget per wave; materials are rolled per kill."
+      },
+      "pt": {
+        "when": "Escolhendo onde farmar",
+        "do": "Para ouro e EXP: fases em que você mata na hora. Para cubos, pedras e equipamento: a maior onda que você ainda limpa rápido.",
+        "why": "Ouro e EXP são um orçamento fixo por onda; materiais são sorteados por abate."
+      }
+    },
+    "sources": [{ "label": "Stages", "url": "https://slayerlegend.wiki/stages" }]
+  },
+  {
+    "id": "FAR-01",
+    "area": "farming",
+    "priority": "routine",
+    "confidence": "wiki",
+    "when": { "always": true },
+    "text": {
+      "en": {
+        "when": "Before leaving the game",
+        "do": "Park 1 or 2 stages below your wall.",
+        "why": "Idle rewards are calculated from your current stage."
+      },
+      "pt": {
+        "when": "Antes de sair do jogo",
+        "do": "Estacione 1 ou 2 fases abaixo da sua parede.",
+        "why": "As recompensas idle são calculadas pela fase atual."
+      }
+    },
+    "sources": [{ "label": "Farming", "url": "https://slayerlegend.wiki/resources/farming" }]
+  },
+  {
+    "id": "ROT-02",
+    "area": "farming",
+    "priority": "routine",
+    "confidence": "wiki",
+    "when": { "always": true },
+    "text": {
+      "en": {
+        "when": "You are going to play actively",
+        "do": "Use the 2 ad scrolls (1 hour, +300% drops) while idle farming, not during dungeons.",
+        "why": "Active play with stacked buffs brings most of the gain."
+      },
+      "pt": {
+        "when": "Vai jogar ativo",
+        "do": "Use os 2 ad scrolls (1 hora, +300% de drop) parado farmando, não durante as dungeons.",
+        "why": "Jogo ativo com buffs empilhados rende a maior parte do ganho."
+      }
+    },
+    "sources": [{ "label": "Farming", "url": "https://slayerlegend.wiki/resources/farming" }]
+  },
+  {
+    "id": "ROT-03",
+    "area": "farming",
+    "priority": "routine",
+    "confidence": "wiki",
+    "when": { "always": true },
+    "text": {
+      "en": {
+        "when": "Weekend (Hot Time)",
+        "do": "Push stages during Hot Time: double gold and EXP, on top of the ad scrolls.",
+        "why": "The wiki calls this combination the biggest scheduling advantage in the game."
+      },
+      "pt": {
+        "when": "Fim de semana (Hot Time)",
+        "do": "Empurre fases no Hot Time: ouro e EXP em dobro, somados aos ad scrolls.",
+        "why": "A wiki chama essa combinação de maior vantagem de agenda do jogo."
+      }
+    },
+    "sources": [{ "label": "Farming", "url": "https://slayerlegend.wiki/resources/farming" }]
+  },
+  {
+    "id": "STG-01",
+    "area": "farming",
+    "priority": "info",
+    "confidence": "wiki",
+    "when": { "fact": "nearStageSpike" },
+    "text": {
+      "en": {
+        "when": "You are approaching a stage ending in 0",
+        "do": "Expect a spike: stages ending in 0 (X zones) add 25 to 30% HP, and those ending in 20, 40, 60, 80 and 00 even more.",
+        "why": "Keeps you from mistaking a normal spike for a promotion wall."
+      },
+      "pt": {
+        "when": "Chegando numa fase terminada em 0",
+        "do": "Espere um pico: fases terminadas em 0 (zona X) sobem 25 a 30% de HP, e as terminadas em 20, 40, 60, 80 e 00 mais ainda.",
+        "why": "Ajuda a não confundir um pico normal com parede de promoção."
+      }
+    },
+    "sources": [{ "label": "Stages 601-800", "url": "https://slayerlegend.wiki/stages/stages-601-800" }]
+  },
+  {
+    "id": "FAR-02",
+    "area": "farming",
+    "priority": "info",
+    "confidence": "wiki",
+    "when": { "num": "stage", "gte": 401 },
+    "text": {
+      "en": {
+        "when": "Farming a 4-wave stage",
+        "do": "Stay only if you clear it fast; otherwise go back to 18-wave stages.",
+        "why": "4-wave stages pay about 4× more gold per kill, but gold per wave ends up similar."
+      },
+      "pt": {
+        "when": "Farmando em fase de 4 ondas",
+        "do": "Só fique nela se estiver limpando rápido; senão volte às de 18 ondas.",
+        "why": "Fases de 4 ondas pagam cerca de 4× mais ouro por abate, mas o ouro por onda fica parecido."
+      }
+    },
+    "sources": [{ "label": "Stages 401-600", "url": "https://slayerlegend.wiki/stages/stages-401-600" }]
+  },
+  {
+    "id": "FAR-05",
+    "area": "farming",
+    "priority": "info",
+    "confidence": "wiki",
+    "when": { "num": "stage", "gte": 1001 },
+    "text": {
+      "en": {
+        "when": "Stage 1,001 or higher",
+        "do": "Try different stages of the chapter for farming: the best one is not always the last.",
+        "why": "Gold per kill rises and falls in a sawtooth within each chapter."
+      },
+      "pt": {
+        "when": "Fase 1.001 ou mais",
+        "do": "Teste fases diferentes do capítulo para farmar: a melhor nem sempre é a última.",
+        "why": "O ouro por abate sobe e desce em serra dentro de cada capítulo."
+      }
+    },
+    "sources": [{ "label": "Stages 1001-1200", "url": "https://slayerlegend.wiki/stages/stages-1001-1200" }]
+  }
+]
