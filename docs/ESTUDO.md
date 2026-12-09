@@ -87,3 +87,27 @@ O build injeta uma CSP rígida (`default-src 'self'`, sem script inline). Mesmo 
 2. Adicione um campo `luckLevel` ao perfil: tipo em `profile.ts`, rótulo nos dois idiomas, campo no formulário e uma regra que o use.
 3. Escreva um fato `promotionCloseByLevel` que fique verdadeiro quando faltarem menos de 30 níveis para o nível típico da próxima promoção, com teste.
 4. Faça o app mostrar quantas regras de cada fonte (Wiki, Guia externo...) apareceram para o jogador.
+
+## 7. Versão 2: o que mudou depois do primeiro teste
+
+O primeiro teste de verdade, com a sua conta, mostrou três problemas. Cada um virou uma decisão de projeto.
+
+### Meta sem caminho não ajuda
+A checklist dizia "ATK base: 3 quintilhões, mínimo 60", mas não dizia o que fazer. Agora cada item que falta tem uma lista de passos em `src/data/paths.json`, ligada pela chave do item (`baseAtk`, `deathStrikePct`, `weapon`...). A função `stepsFor` (`src/engine/guidance.ts`) devolve só os passos que valem para você: um passo pode ter `when`, a mesma linguagem de condições das regras, e some quando não se aplica (Over Points antes do nível 400, Crítico 100 depois de já ter chegado nele). Quando a meta é uma arma Immortal, o motor troca para os passos da Orr (`orr`), porque o caminho é outro: fundir cinco Mythic G1.
+
+### O ouro é a raiz de quase tudo
+Como todo nível de ATK é comprado com ouro, o plano ganhou a seção 3, com as camadas de renda de `src/data/gold.json`. Cada camada tem uma condição `unlock` e, se puder estar bloqueada, um `unlockHint` dizendo como liberar; o validador recusa uma camada bloqueável sem essa dica.
+
+### Estado do perfil que muda de formato
+"Travado" era uma escolha única, mas dá para estar travado numa fase e numa promoção ao mesmo tempo. Virou duas caixas (`stuckStage`, `stuckPromotion`). Quem já tinha um perfil salvo no formato antigo não perde nada: `parseProfile` lê o campo antigo `stuck` e converte. Isso se chama **migração de dados**, e aparece em qualquer app que guarda estado do usuário.
+
+### Identidade visual compartilhada
+A interface segue o design system Security Tooling (o mesmo do logAnalyzer e dos relatórios de segurança): seções numeradas, linhas finas, cantos retos, prioridade escrita com quadrado (■ AGORA) e números em fonte mono. A cor de acento é o azul da aba de software do portfólio. As fontes são servidas pelo próprio site (pacotes Fontsource), porque a CSP não deixa a página buscar nada fora do próprio domínio.
+
+### Perguntas novas de entrevista
+1. Por que os passos ficam em dados e não em código? *(Conteúdo muda mais que lógica; validação na carga; o mesmo `checkCondition` serve para regras, passos e camadas.)*
+2. Como você mudou o formato do perfil sem apagar os dados de quem já usava? *(Migração no `parseProfile`, com teste.)*
+3. Por que fontes auto-hospedadas? *(CSP `default-src 'self'`, privacidade e funcionamento offline.)*
+
+### Exercício
+5. Adicione uma camada de ouro nova em `gold.json` com `unlock` de fase 500 e sem `unlockHint`. Rode `npm test` e leia a mensagem do validador.
