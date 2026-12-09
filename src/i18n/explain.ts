@@ -28,8 +28,6 @@ function formatField(field: string, value: number, lang: Lang): string {
 
 function choiceLabel(s: Strings, field: ChoiceField, value: string): { label: string; value: string } {
   switch (field) {
-    case 'stuck':
-      return { label: s.stuck, value: s.stuckOptions[value as keyof Strings['stuckOptions']] };
     case 'promotionLoss':
       return { label: s.promotionLoss, value: s.lossOptions[value as keyof Strings['lossOptions']] };
     case 'soulWeapons':
@@ -39,6 +37,10 @@ function choiceLabel(s: Strings, field: ChoiceField, value: string): { label: st
 
 function num(params: Record<string, string | number>, key: string): number {
   return Number(params[key]);
+}
+
+function fmt(params: Record<string, string | number>, key: string, lang: Lang): string {
+  return formatNumber(num(params, key), lang);
 }
 
 export function explainReason(reason: Reason, lang: Lang): string {
@@ -71,12 +73,12 @@ export function explainReason(reason: Reason, lang: Lang): string {
       switch (reason.fact) {
         case 'promotionOverdue':
           return p.by === 'level'
-            ? s.facts.promotionOverdueLevel(String(p.next), num(p, 'at'), num(p, 'level'))
-            : s.facts.promotionOverdueStage(String(p.next), num(p, 'at'), num(p, 'stage'));
+            ? s.facts.promotionOverdueLevel(String(p.next), fmt(p, 'at', lang), fmt(p, 'level', lang))
+            : s.facts.promotionOverdueStage(String(p.next), fmt(p, 'at', lang), fmt(p, 'stage', lang));
         case 'classBelowCheckpoint':
           return s.facts.classBelowCheckpoint(String(p.next), num(p, 'need'), num(p, 'have'));
         case 'nearStageSpike':
-          return s.facts.nearStageSpike(num(p, 'spike'), p.big === 'yes');
+          return s.facts.nearStageSpike(fmt(p, 'spike', lang), p.big === 'yes');
         case 'hasOrr':
           return s.facts.hasOrr;
         case 'hasClass':
@@ -96,6 +98,8 @@ export function formatCheckValue(item: CheckItem, which: 'target' | 'actual', la
   if (value === null) return '—';
   if (typeof value === 'boolean') return value ? s.yes : s.no;
   if (typeof value === 'number') return formatField(item.key, value, lang);
+  // Past Mythic the only weapon is the Orr, so a target of "Immortal G4" means it.
+  if (item.key === 'weapon' && which === 'target' && value.rarity === 'Immortal') return 'Orr (Immortal)';
   return formatGear(value);
 }
 

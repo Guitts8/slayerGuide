@@ -49,7 +49,7 @@ describe('validateRules', () => {
       rule({
         when: {
           all: [
-            { is: 'stuck', in: ['forever'] },
+            { is: 'promotionLoss', in: ['forever'] },
             { promo: 'next', in: ['Platinum'] },
             { gear: 'weapon', gte: 'Mythic' },
             { not: { fact: 'isLucky' } },
@@ -59,7 +59,7 @@ describe('validateRules', () => {
         },
       }),
     ]);
-    expect(message).toContain('"forever" is not an option of stuck');
+    expect(message).toContain('"forever" is not an option of promotionLoss');
     expect(message).toContain('unknown promotion Platinum');
     expect(message).toContain('expected gear like "Mythic G1"');
     expect(message).toContain('unknown fact isLucky');

@@ -33,7 +33,7 @@ describe('recommend', () => {
   });
 
   it('tells a player stuck on a promotion by dying to survive first', () => {
-    const result = ids(profile({ level: 650, stage: 320, promotion: 'Orichalcum', stuck: 'promotion', promotionLoss: 'death' }));
+    const result = ids(profile({ level: 650, stage: 320, promotion: 'Orichalcum', stuckPromotion: true, promotionLoss: 'death' }));
     expect(result.slice(0, 2)).toEqual(['PRO-04', 'CHK-02']);
     expect(result).toContain('ESP-04');
     expect(result).toContain('COM-05');

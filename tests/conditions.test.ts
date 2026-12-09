@@ -32,8 +32,9 @@ describe('evaluate', () => {
   it('reads flags and choices', () => {
     expect(evaluate({ flag: 'usesTodd' }, profile({ usesTodd: true })).holds).toBe(true);
     expect(evaluate({ flag: 'usesTodd' }, profile()).holds).toBe(false);
-    expect(evaluate({ is: 'stuck', in: ['stage', 'promotion'] }, profile({ stuck: 'promotion' })).reasons).toEqual([
-      { kind: 'is', field: 'stuck', value: 'promotion' },
+    expect(evaluate({ flag: 'stuckPromotion' }, profile({ stuckStage: true, stuckPromotion: true })).holds).toBe(true);
+    expect(evaluate({ is: 'soulWeapons', in: ['innocence', 'more'] }, profile({ soulWeapons: 'more' })).reasons).toEqual([
+      { kind: 'is', field: 'soulWeapons', value: 'more' },
     ]);
     expect(evaluate({ is: 'promotionLoss', in: ['death'] }, profile({ promotionLoss: null })).holds).toBe(false);
   });

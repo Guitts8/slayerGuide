@@ -41,6 +41,18 @@ describe('explanations', () => {
     expect(first && explainReason(first.reasons[0]!, 'pt')).toBe('Gold costuma vir por volta do nível 300; você está no 320.');
   });
 
+  it('writes the numbers of a fact the way each language does', () => {
+    const [first] = recommend(profile({ promotion: 'Adamant', level: 1_050 }), RULES);
+    expect(first && explainReason(first.reasons[0]!, 'en')).toBe('Ether usually comes around level 1,000; you are level 1,050.');
+    expect(first && explainReason(first.reasons[0]!, 'pt')).toBe('Ether costuma vir por volta do nível 1.000; você está no 1.050.');
+  });
+
+  it('names the Orr when the checklist asks for an Immortal weapon', () => {
+    const match = recommend(profile({ promotion: 'Adamant' }), RULES).find((r) => r.rule.id === 'CHK-04');
+    const weapon = match?.checkpoint?.items[0];
+    expect(weapon && formatCheckValue(weapon, 'target', 'pt')).toBe('Orr (Immortal)');
+  });
+
   it('counts the dice still missing for the Ether max-roll', () => {
     const match = recommend(profile({ promotion: 'Adamant', dice: 28_000 }), RULES).find((r) => r.rule.id === 'COM-03');
     expect(match?.detail && explainDetail(match.detail, 'en')).toBe('You have 28,000 of 40,000 dice: 12,000 to go.');

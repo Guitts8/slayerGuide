@@ -6,8 +6,15 @@
     "confidence": "wiki",
     "when": {
       "all": [
-        { "promo": "next", "in": ["Arcanite"] },
-        { "fact": "weaponBelowMythicG1" }
+        {
+          "promo": "next",
+          "in": [
+            "Arcanite"
+          ]
+        },
+        {
+          "fact": "weaponBelowMythicG1"
+        }
       ]
     },
     "text": {
@@ -22,14 +29,21 @@
         "why": "A wiki diz que a Arcanite espera uma Mythic G1 muito aprimorada."
       }
     },
-    "sources": [{ "label": "Weapons", "url": "https://slayerlegend.wiki/equipment/weapons" }]
+    "sources": [
+      {
+        "label": "Weapons",
+        "url": "https://slayerlegend.wiki/equipment/weapons"
+      }
+    ]
   },
   {
     "id": "EQP-01",
     "area": "equipment",
     "priority": "next",
     "confidence": "wiki",
-    "when": { "always": true },
+    "when": {
+      "always": true
+    },
     "text": {
       "en": {
         "when": "You have Enhance Cubes",
@@ -42,14 +56,21 @@
         "why": "A arma equipada é o principal multiplicador de dano."
       }
     },
-    "sources": [{ "label": "Enhancement", "url": "https://slayerlegend.wiki/equipment/enhancement" }]
+    "sources": [
+      {
+        "label": "Enhancement",
+        "url": "https://slayerlegend.wiki/equipment/enhancement"
+      }
+    ]
   },
   {
     "id": "EQP-02",
     "area": "equipment",
     "priority": "next",
     "confidence": "wiki",
-    "when": { "flag": "fusionClose" },
+    "when": {
+      "flag": "fusionClose"
+    },
     "text": {
       "en": {
         "when": "A fusion into your weapon's next grade is close",
@@ -62,7 +83,12 @@
         "why": "Cubos gastos numa peça que vai sair do equipamento são desperdiçados."
       }
     },
-    "sources": [{ "label": "Enhancement", "url": "https://slayerlegend.wiki/equipment/enhancement" }]
+    "sources": [
+      {
+        "label": "Enhancement",
+        "url": "https://slayerlegend.wiki/equipment/enhancement"
+      }
+    ]
   },
   {
     "id": "SOU-01",
@@ -71,8 +97,16 @@
     "confidence": "wiki",
     "when": {
       "all": [
-        { "num": "stage", "gte": 80 },
-        { "is": "soulWeapons", "in": ["none"] }
+        {
+          "num": "stage",
+          "gte": 80
+        },
+        {
+          "is": "soulWeapons",
+          "in": [
+            "none"
+          ]
+        }
       ]
     },
     "text": {
@@ -87,14 +121,22 @@
         "why": "É a primeira soul weapon e soma ATK ao lado da arma principal."
       }
     },
-    "sources": [{ "label": "Soul Weapons", "url": "https://slayerlegend.wiki/equipment/soul-weapons" }]
+    "sources": [
+      {
+        "label": "Soul Weapons",
+        "url": "https://slayerlegend.wiki/equipment/soul-weapons"
+      }
+    ]
   },
   {
     "id": "SOU-03",
     "area": "equipment",
     "priority": "next",
     "confidence": "wiki",
-    "when": { "num": "stage", "gte": 320 },
+    "when": {
+      "num": "stage",
+      "gte": 320
+    },
     "text": {
       "en": {
         "when": "Stage 320 or higher (engraving unlocked)",
@@ -107,14 +149,21 @@
         "why": "Completar a grade dá o bônus de conclusão."
       }
     },
-    "sources": [{ "label": "Soul Weapons", "url": "https://slayerlegend.wiki/equipment/soul-weapons" }]
+    "sources": [
+      {
+        "label": "Soul Weapons",
+        "url": "https://slayerlegend.wiki/equipment/soul-weapons"
+      }
+    ]
   },
   {
     "id": "BLK-01",
     "area": "equipment",
     "priority": "next",
     "confidence": "wiki",
-    "when": { "flag": "blackOrbsUnlocked" },
+    "when": {
+      "flag": "blackOrbsUnlocked"
+    },
     "text": {
       "en": {
         "when": "Black Orbs are unlocked",
@@ -127,14 +176,21 @@
         "why": "Reset do despertar custa 3.000 diamantes, e trocar a peça reseta o despertar."
       }
     },
-    "sources": [{ "label": "Black Orbs", "url": "https://slayerlegend.wiki/equipment/black-orbs" }]
+    "sources": [
+      {
+        "label": "Black Orbs",
+        "url": "https://slayerlegend.wiki/equipment/black-orbs"
+      }
+    ]
   },
   {
     "id": "EQP-03",
     "area": "equipment",
     "priority": "routine",
     "confidence": "wiki",
-    "when": { "always": true },
+    "when": {
+      "always": true
+    },
     "text": {
       "en": {
         "when": "You have duplicate weapons or accessories",
@@ -147,14 +203,22 @@
         "why": "O resultado da fusão quase sempre vale mais que o efeito de posse das cinco cópias."
       }
     },
-    "sources": [{ "label": "Fusion", "url": "https://slayerlegend.wiki/equipment/fusion" }]
+    "sources": [
+      {
+        "label": "Fusion",
+        "url": "https://slayerlegend.wiki/equipment/fusion"
+      }
+    ]
   },
   {
     "id": "REL-01",
     "area": "equipment",
     "priority": "routine",
     "confidence": "wiki",
-    "when": { "promo": "current", "gte": "Ether" },
+    "when": {
+      "promo": "current",
+      "gte": "Ether"
+    },
     "text": {
       "en": {
         "when": "Mid or late game, with resources to spare",
@@ -167,14 +231,22 @@
         "why": "No começo valem pouco; depois viram poder passivo barato. A chance de sucesso cai abaixo de 50% nos níveis altos."
       }
     },
-    "sources": [{ "label": "Relics", "url": "https://slayerlegend.wiki/equipment/relics" }]
+    "sources": [
+      {
+        "label": "Relics",
+        "url": "https://slayerlegend.wiki/equipment/relics"
+      }
+    ]
   },
   {
     "id": "ACC-01",
     "area": "equipment",
     "priority": "info",
     "confidence": "external",
-    "when": { "num": "stage", "gte": 200 },
+    "when": {
+      "num": "stage",
+      "gte": 200
+    },
     "checkpoint": "stage200",
     "text": {
       "en": {
@@ -188,14 +260,22 @@
         "why": "Ajuda a saber se o equipamento está atrás da fase."
       }
     },
-    "sources": [{ "label": "Clashiverse", "url": "https://clashiverse.com/slayer-legend-guide-best-skills-builds/" }]
+    "sources": [
+      {
+        "label": "Clashiverse",
+        "url": "https://clashiverse.com/slayer-legend-guide-best-skills-builds/"
+      }
+    ]
   },
   {
     "id": "EQP-05",
     "area": "equipment",
     "priority": "info",
     "confidence": "wiki",
-    "when": { "num": "stage", "gte": 221 },
+    "when": {
+      "num": "stage",
+      "gte": 221
+    },
     "text": {
       "en": {
         "when": "Past stage 221",
@@ -208,7 +288,12 @@
         "why": "A partir da 221 os drops param em Legendary 3."
       }
     },
-    "sources": [{ "label": "Stage Milestones", "url": "https://slayerlegend.wiki/stages/milestones" }]
+    "sources": [
+      {
+        "label": "Stage Milestones",
+        "url": "https://slayerlegend.wiki/stages/milestones"
+      }
+    ]
   },
   {
     "id": "EQP-06",
@@ -217,8 +302,18 @@
     "confidence": "wiki",
     "when": {
       "all": [
-        { "gear": "accessory", "gte": "Legendary G1" },
-        { "not": { "is": "promotionLoss", "in": ["death"] } }
+        {
+          "gear": "accessory",
+          "gte": "Legendary G1"
+        },
+        {
+          "not": {
+            "is": "promotionLoss",
+            "in": [
+              "death"
+            ]
+          }
+        }
       ]
     },
     "text": {
@@ -233,14 +328,25 @@
         "why": "Um bom Legendary aguenta muito tempo; melhorar além disso tem custo de oportunidade."
       }
     },
-    "sources": [{ "label": "Accessories", "url": "https://slayerlegend.wiki/equipment/accessories" }]
+    "sources": [
+      {
+        "label": "Accessories",
+        "url": "https://slayerlegend.wiki/equipment/accessories"
+      }
+    ]
   },
   {
     "id": "SOU-02",
     "area": "equipment",
     "priority": "info",
     "confidence": "wiki",
-    "when": { "is": "soulWeapons", "in": ["innocence", "more"] },
+    "when": {
+      "is": "soulWeapons",
+      "in": [
+        "innocence",
+        "more"
+      ]
+    },
     "text": {
       "en": {
         "when": "You are short on souls for the next soul weapon",
@@ -253,6 +359,11 @@
         "why": "Souls coloridas vêm de fases mais fundas."
       }
     },
-    "sources": [{ "label": "Soul Weapons", "url": "https://slayerlegend.wiki/equipment/soul-weapons" }]
+    "sources": [
+      {
+        "label": "Soul Weapons",
+        "url": "https://slayerlegend.wiki/equipment/soul-weapons"
+      }
+    ]
   }
 ]

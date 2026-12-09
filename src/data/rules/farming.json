@@ -4,7 +4,18 @@
     "area": "farming",
     "priority": "next",
     "confidence": "wiki",
-    "when": { "is": "stuck", "in": ["no"] },
+    "when": {
+      "not": {
+        "any": [
+          {
+            "flag": "stuckStage"
+          },
+          {
+            "flag": "stuckPromotion"
+          }
+        ]
+      }
+    },
     "text": {
       "en": {
         "when": "You can still push deeper",
@@ -17,14 +28,21 @@
         "why": "Multiplicador de ouro da fase, Black Mana diária, auto-hunting e souls idle nunca voltam atrás."
       }
     },
-    "sources": [{ "label": "Stages", "url": "https://slayerlegend.wiki/stages" }]
+    "sources": [
+      {
+        "label": "Stages",
+        "url": "https://slayerlegend.wiki/stages"
+      }
+    ]
   },
   {
     "id": "ATR-06",
     "area": "farming",
     "priority": "next",
     "confidence": "inference",
-    "when": { "always": true },
+    "when": {
+      "always": true
+    },
     "text": {
       "en": {
         "when": "You want more gold",
@@ -37,14 +55,21 @@
         "why": "A wiki lista as fontes mas não dá ordem; a ordem é a leitura deste guia das dicas dela."
       }
     },
-    "sources": [{ "label": "Gold Farming", "url": "https://slayerlegend.wiki/resources/gold" }]
+    "sources": [
+      {
+        "label": "Gold Farming",
+        "url": "https://slayerlegend.wiki/resources/gold"
+      }
+    ]
   },
   {
     "id": "FAR-03",
     "area": "farming",
     "priority": "routine",
     "confidence": "wiki",
-    "when": { "always": true },
+    "when": {
+      "always": true
+    },
     "text": {
       "en": {
         "when": "Choosing where to farm",
@@ -57,14 +82,21 @@
         "why": "Ouro e EXP são um orçamento fixo por onda; materiais são sorteados por abate."
       }
     },
-    "sources": [{ "label": "Stages", "url": "https://slayerlegend.wiki/stages" }]
+    "sources": [
+      {
+        "label": "Stages",
+        "url": "https://slayerlegend.wiki/stages"
+      }
+    ]
   },
   {
     "id": "FAR-01",
     "area": "farming",
     "priority": "routine",
     "confidence": "wiki",
-    "when": { "always": true },
+    "when": {
+      "always": true
+    },
     "text": {
       "en": {
         "when": "Before leaving the game",
@@ -77,14 +109,21 @@
         "why": "As recompensas idle são calculadas pela fase atual."
       }
     },
-    "sources": [{ "label": "Farming", "url": "https://slayerlegend.wiki/resources/farming" }]
+    "sources": [
+      {
+        "label": "Farming",
+        "url": "https://slayerlegend.wiki/resources/farming"
+      }
+    ]
   },
   {
     "id": "ROT-02",
     "area": "farming",
     "priority": "routine",
     "confidence": "wiki",
-    "when": { "always": true },
+    "when": {
+      "always": true
+    },
     "text": {
       "en": {
         "when": "You are going to play actively",
@@ -97,14 +136,21 @@
         "why": "Jogo ativo com buffs empilhados rende a maior parte do ganho."
       }
     },
-    "sources": [{ "label": "Farming", "url": "https://slayerlegend.wiki/resources/farming" }]
+    "sources": [
+      {
+        "label": "Farming",
+        "url": "https://slayerlegend.wiki/resources/farming"
+      }
+    ]
   },
   {
     "id": "ROT-03",
     "area": "farming",
     "priority": "routine",
     "confidence": "wiki",
-    "when": { "always": true },
+    "when": {
+      "always": true
+    },
     "text": {
       "en": {
         "when": "Weekend (Hot Time)",
@@ -117,14 +163,21 @@
         "why": "A wiki chama essa combinação de maior vantagem de agenda do jogo."
       }
     },
-    "sources": [{ "label": "Farming", "url": "https://slayerlegend.wiki/resources/farming" }]
+    "sources": [
+      {
+        "label": "Farming",
+        "url": "https://slayerlegend.wiki/resources/farming"
+      }
+    ]
   },
   {
     "id": "STG-01",
     "area": "farming",
     "priority": "info",
     "confidence": "wiki",
-    "when": { "fact": "nearStageSpike" },
+    "when": {
+      "fact": "nearStageSpike"
+    },
     "text": {
       "en": {
         "when": "You are approaching a stage ending in 0",
@@ -137,14 +190,22 @@
         "why": "Ajuda a não confundir um pico normal com parede de promoção."
       }
     },
-    "sources": [{ "label": "Stages 601-800", "url": "https://slayerlegend.wiki/stages/stages-601-800" }]
+    "sources": [
+      {
+        "label": "Stages 601-800",
+        "url": "https://slayerlegend.wiki/stages/stages-601-800"
+      }
+    ]
   },
   {
     "id": "FAR-02",
     "area": "farming",
     "priority": "info",
     "confidence": "wiki",
-    "when": { "num": "stage", "gte": 401 },
+    "when": {
+      "num": "stage",
+      "gte": 401
+    },
     "text": {
       "en": {
         "when": "Farming a 4-wave stage",
@@ -157,14 +218,22 @@
         "why": "Fases de 4 ondas pagam cerca de 4× mais ouro por abate, mas o ouro por onda fica parecido."
       }
     },
-    "sources": [{ "label": "Stages 401-600", "url": "https://slayerlegend.wiki/stages/stages-401-600" }]
+    "sources": [
+      {
+        "label": "Stages 401-600",
+        "url": "https://slayerlegend.wiki/stages/stages-401-600"
+      }
+    ]
   },
   {
     "id": "FAR-05",
     "area": "farming",
     "priority": "info",
     "confidence": "wiki",
-    "when": { "num": "stage", "gte": 1001 },
+    "when": {
+      "num": "stage",
+      "gte": 1001
+    },
     "text": {
       "en": {
         "when": "Stage 1,001 or higher",
@@ -177,6 +246,11 @@
         "why": "O ouro por abate sobe e desce em serra dentro de cada capítulo."
       }
     },
-    "sources": [{ "label": "Stages 1001-1200", "url": "https://slayerlegend.wiki/stages/stages-1001-1200" }]
+    "sources": [
+      {
+        "label": "Stages 1001-1200",
+        "url": "https://slayerlegend.wiki/stages/stages-1001-1200"
+      }
+    ]
   }
 ]

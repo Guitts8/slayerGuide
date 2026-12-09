@@ -12,9 +12,6 @@ export interface Gear {
   grade: Grade;
 }
 
-export const STUCK_OPTIONS = ['no', 'stage', 'promotion'] as const;
-export type Stuck = (typeof STUCK_OPTIONS)[number];
-
 export const LOSS_OPTIONS = ['timeout', 'death', 'close'] as const;
 export type PromotionLoss = (typeof LOSS_OPTIONS)[number];
 
@@ -39,6 +36,8 @@ export const NUMBER_FIELDS = [
 export type NumberField = (typeof NUMBER_FIELDS)[number];
 
 export const FLAG_FIELDS = [
+  'stuckStage',
+  'stuckPromotion',
   'critDamageMaxed',
   'fusionClose',
   'skillBarStalls',
@@ -49,7 +48,6 @@ export const FLAG_FIELDS = [
 export type FlagField = (typeof FLAG_FIELDS)[number];
 
 export const CHOICE_FIELDS = {
-  stuck: STUCK_OPTIONS,
   promotionLoss: LOSS_OPTIONS,
   soulWeapons: SOUL_WEAPON_OPTIONS,
 } as const;
@@ -60,7 +58,6 @@ export type Profile = Record<NumberField, number | null> &
     promotion: PromotionName;
     weapon: Gear | null;
     accessory: Gear | null;
-    stuck: Stuck;
     promotionLoss: PromotionLoss | null;
     soulWeapons: SoulWeapons | null;
   };
@@ -78,6 +75,8 @@ export const EMPTY_PROFILE: Profile = {
   deathStrikePct: null,
   bossSpiritLevel: null,
   dice: null,
+  stuckStage: false,
+  stuckPromotion: false,
   critDamageMaxed: false,
   fusionClose: false,
   skillBarStalls: false,
@@ -87,7 +86,6 @@ export const EMPTY_PROFILE: Profile = {
   promotion: 'Stone',
   weapon: null,
   accessory: null,
-  stuck: 'no',
   promotionLoss: null,
   soulWeapons: null,
 };
@@ -142,8 +140,10 @@ export function parseProfile(raw: unknown): Profile {
   if (isPromotionName(source.promotion)) profile.promotion = source.promotion;
   if (isGear(source.weapon)) profile.weapon = { rarity: source.weapon.rarity, grade: source.weapon.grade };
   if (isGear(source.accessory)) profile.accessory = { rarity: source.accessory.rarity, grade: source.accessory.grade };
-  if (isOneOf(STUCK_OPTIONS, source.stuck)) profile.stuck = source.stuck;
-  if (isOneOf(LOSS_OPTIONS, source.promotionLoss)) profile.promotionLoss = source.promotionLoss;
+  // Version 1 of the app had a single "stuck" choice; carry it over.
+  if (source.stuck === 'stage' && source.stuckStage === undefined) profile.stuckStage = true;
+  if (source.stuck === 'promotion' && source.stuckPromotion === undefined) profile.stuckPromotion = true;
+  if (isOneOf(LOSS_OPTIONS, source.promotionLoss) && profile.stuckPromotion) profile.promotionLoss = source.promotionLoss;
   if (isOneOf(SOUL_WEAPON_OPTIONS, source.soulWeapons)) profile.soulWeapons = source.soulWeapons;
   return profile;
 }

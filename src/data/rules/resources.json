@@ -6,9 +6,17 @@
     "confidence": "wiki",
     "when": {
       "all": [
-        { "num": "stage", "gte": 120 },
-        { "num": "level", "gte": 250 },
-        { "fact": "noClass" }
+        {
+          "num": "stage",
+          "gte": 120
+        },
+        {
+          "num": "level",
+          "gte": 250
+        },
+        {
+          "fact": "noClass"
+        }
       ]
     },
     "text": {
@@ -23,14 +31,24 @@
         "why": "O sistema de classes abre na fase 120 com nível 250."
       }
     },
-    "sources": [{ "label": "Class", "url": "https://slayerlegend.wiki/character/class" }]
+    "sources": [
+      {
+        "label": "Class",
+        "url": "https://slayerlegend.wiki/character/class"
+      }
+    ]
   },
   {
     "id": "COM-03",
     "area": "resources",
     "priority": "now",
     "confidence": "wiki",
-    "when": { "promo": "next", "in": ["Ether"] },
+    "when": {
+      "promo": "next",
+      "in": [
+        "Ether"
+      ]
+    },
     "detail": "diceForEther",
     "text": {
       "en": {
@@ -44,7 +62,12 @@
         "why": "Com o max-roll garantido, apostar em rolagens de 2% de chance deixa de valer."
       }
     },
-    "sources": [{ "label": "Promotion Options", "url": "https://slayerlegend.wiki/companions/promotion-option" }]
+    "sources": [
+      {
+        "label": "Promotion Options",
+        "url": "https://slayerlegend.wiki/companions/promotion-option"
+      }
+    ]
   },
   {
     "id": "ESP-04",
@@ -53,9 +76,19 @@
     "confidence": "inference",
     "when": {
       "all": [
-        { "is": "stuck", "in": ["promotion"] },
-        { "is": "promotionLoss", "in": ["death"] },
-        { "num": "stage", "gte": 300 }
+        {
+          "flag": "stuckPromotion"
+        },
+        {
+          "is": "promotionLoss",
+          "in": [
+            "death"
+          ]
+        },
+        {
+          "num": "stage",
+          "gte": 300
+        }
       ]
     },
     "text": {
@@ -70,14 +103,21 @@
         "why": "A wiki classifica o Bo como sobrevivência; usá-lo na promoção é uma inferência deste guia."
       }
     },
-    "sources": [{ "label": "Spirit Information", "url": "https://slayerlegend.wiki/spirits/information" }]
+    "sources": [
+      {
+        "label": "Spirit Information",
+        "url": "https://slayerlegend.wiki/spirits/information"
+      }
+    ]
   },
   {
     "id": "COM-05",
     "area": "resources",
     "priority": "next",
     "confidence": "wiki",
-    "when": { "is": "stuck", "in": ["promotion"] },
+    "when": {
+      "flag": "stuckPromotion"
+    },
     "text": {
       "en": {
         "when": "You are stuck on a promotion",
@@ -90,14 +130,21 @@
         "why": "São as escolhas de sobrevivência que a wiki indica para quem trava em promoção."
       }
     },
-    "sources": [{ "label": "Companion Builds", "url": "https://slayerlegend.wiki/companions/companion-builds" }]
+    "sources": [
+      {
+        "label": "Companion Builds",
+        "url": "https://slayerlegend.wiki/companions/companion-builds"
+      }
+    ]
   },
   {
     "id": "SKI-02",
     "area": "resources",
     "priority": "next",
     "confidence": "wiki",
-    "when": { "flag": "skillBarStalls" },
+    "when": {
+      "flag": "skillBarStalls"
+    },
     "text": {
       "en": {
         "when": "Your skill bar stalls mid-fight",
@@ -110,14 +157,22 @@
         "why": "Frase da própria wiki: barra parada significa que falta mana."
       }
     },
-    "sources": [{ "label": "Skills", "url": "https://slayerlegend.wiki/skills" }]
+    "sources": [
+      {
+        "label": "Skills",
+        "url": "https://slayerlegend.wiki/skills"
+      }
+    ]
   },
   {
     "id": "ESP-01",
     "area": "resources",
     "priority": "next",
     "confidence": "wiki",
-    "when": { "num": "stage", "gte": 300 },
+    "when": {
+      "num": "stage",
+      "gte": 300
+    },
     "text": {
       "en": {
         "when": "Stage 300 or higher",
@@ -130,14 +185,22 @@
         "why": "Espíritos só valem equipados, e a wiki recomenda conjuntos separados."
       }
     },
-    "sources": [{ "label": "Spirits", "url": "https://slayerlegend.wiki/spirits" }]
+    "sources": [
+      {
+        "label": "Spirits",
+        "url": "https://slayerlegend.wiki/spirits"
+      }
+    ]
   },
   {
     "id": "ESP-03",
     "area": "resources",
     "priority": "next",
     "confidence": "wiki",
-    "when": { "num": "stage", "gte": 300 },
+    "when": {
+      "num": "stage",
+      "gte": 300
+    },
     "text": {
       "en": {
         "when": "Levelling spirits",
@@ -150,14 +213,21 @@
         "why": "Espalhar upgrades pelos 12 desperdiça cubos e Mana Crystals."
       }
     },
-    "sources": [{ "label": "Spirit Information", "url": "https://slayerlegend.wiki/spirits/information" }]
+    "sources": [
+      {
+        "label": "Spirit Information",
+        "url": "https://slayerlegend.wiki/spirits/information"
+      }
+    ]
   },
   {
     "id": "ESP-02",
     "area": "resources",
     "priority": "next",
     "confidence": "wiki",
-    "when": { "flag": "usesTodd" },
+    "when": {
+      "flag": "usesTodd"
+    },
     "text": {
       "en": {
         "when": "You farm with Todd",
@@ -170,14 +240,22 @@
         "why": "Mais ouro acelera tudo que se compra com ouro."
       }
     },
-    "sources": [{ "label": "Spirits", "url": "https://slayerlegend.wiki/spirits" }]
+    "sources": [
+      {
+        "label": "Spirits",
+        "url": "https://slayerlegend.wiki/spirits"
+      }
+    ]
   },
   {
     "id": "SKI-03",
     "area": "resources",
     "priority": "next",
     "confidence": "wiki",
-    "when": { "promo": "current", "gte": "Ether" },
+    "when": {
+      "promo": "current",
+      "gte": "Ether"
+    },
     "text": {
       "en": {
         "when": "You have done the Ether promotion (Skill Mastery unlocked)",
@@ -190,14 +268,22 @@
         "why": "Ouro e EXP extras se acumulam com o tempo."
       }
     },
-    "sources": [{ "label": "Skill Mastery", "url": "https://slayerlegend.wiki/skills/skill-mastery" }]
+    "sources": [
+      {
+        "label": "Skill Mastery",
+        "url": "https://slayerlegend.wiki/skills/skill-mastery"
+      }
+    ]
   },
   {
     "id": "LAT-01",
     "area": "resources",
     "priority": "next",
     "confidence": "inference",
-    "when": { "promo": "current", "gte": "Dragonos" },
+    "when": {
+      "promo": "current",
+      "gte": "Dragonos"
+    },
     "text": {
       "en": {
         "when": "You have done the Dragonos promotion (awakened Latent Power)",
@@ -210,7 +296,12 @@
         "why": "A wiki explica que o Random pode perder melhorias, mas não recomenda um dos dois; a conclusão é deste guia."
       }
     },
-    "sources": [{ "label": "Latent Power", "url": "https://slayerlegend.wiki/character/latent-power" }]
+    "sources": [
+      {
+        "label": "Latent Power",
+        "url": "https://slayerlegend.wiki/character/latent-power"
+      }
+    ]
   },
   {
     "id": "SKI-04",
@@ -219,8 +310,12 @@
     "confidence": "external",
     "when": {
       "all": [
-        { "fact": "hasOrr" },
-        { "flag": "spareMythicG1" }
+        {
+          "fact": "hasOrr"
+        },
+        {
+          "flag": "spareMythicG1"
+        }
       ]
     },
     "text": {
@@ -235,14 +330,21 @@
         "why": "Skill citada como uma das melhores do jogo; exige consumir equipamento, por isso cuidado ao fundir (EQP-03)."
       }
     },
-    "sources": [{ "label": "Clashiverse", "url": "https://clashiverse.com/slayer-legend-guide-best-skills-builds/" }]
+    "sources": [
+      {
+        "label": "Clashiverse",
+        "url": "https://clashiverse.com/slayer-legend-guide-best-skills-builds/"
+      }
+    ]
   },
   {
     "id": "DIA-01",
     "area": "resources",
     "priority": "next",
     "confidence": "wiki",
-    "when": { "always": true },
+    "when": {
+      "always": true
+    },
     "text": {
       "en": {
         "when": "You have diamonds to spend",
@@ -255,14 +357,21 @@
         "why": "A wiki chama a invocação de armas de melhor gasto do jogo; relíquias são um sistema lento."
       }
     },
-    "sources": [{ "label": "Early Game Roadmap", "url": "https://slayerlegend.wiki/getting-started/early-game-roadmap" }]
+    "sources": [
+      {
+        "label": "Early Game Roadmap",
+        "url": "https://slayerlegend.wiki/getting-started/early-game-roadmap"
+      }
+    ]
   },
   {
     "id": "SKI-01",
     "area": "resources",
     "priority": "next",
     "confidence": "wiki",
-    "when": { "always": true },
+    "when": {
+      "always": true
+    },
     "text": {
       "en": {
         "when": "Setting up your skills",
@@ -275,14 +384,21 @@
         "why": "A wiki recomenda presets separados por conteúdo."
       }
     },
-    "sources": [{ "label": "Skills", "url": "https://slayerlegend.wiki/skills" }]
+    "sources": [
+      {
+        "label": "Skills",
+        "url": "https://slayerlegend.wiki/skills"
+      }
+    ]
   },
   {
     "id": "COM-01",
     "area": "resources",
     "priority": "next",
     "confidence": "wiki",
-    "when": { "always": true },
+    "when": {
+      "always": true
+    },
     "text": {
       "en": {
         "when": "Investing in companions",
@@ -295,14 +411,21 @@
         "why": "Zeke dá dano crítico e ATK total, multiplicadores que quase toda build usa. As batalhas pagam Emeralds e slots."
       }
     },
-    "sources": [{ "label": "Companions", "url": "https://slayerlegend.wiki/companions" }]
+    "sources": [
+      {
+        "label": "Companions",
+        "url": "https://slayerlegend.wiki/companions"
+      }
+    ]
   },
   {
     "id": "COM-02",
     "area": "resources",
     "priority": "next",
     "confidence": "wiki",
-    "when": { "always": true },
+    "when": {
+      "always": true
+    },
     "text": {
       "en": {
         "when": "Rolling companion promotion options",
@@ -315,14 +438,21 @@
         "why": "Consenso da comunidade citado pela wiki; dados são escassos."
       }
     },
-    "sources": [{ "label": "Promotion Options", "url": "https://slayerlegend.wiki/companions/promotion-option" }]
+    "sources": [
+      {
+        "label": "Promotion Options",
+        "url": "https://slayerlegend.wiki/companions/promotion-option"
+      }
+    ]
   },
   {
     "id": "COM-04",
     "area": "resources",
     "priority": "next",
     "confidence": "wiki",
-    "when": { "always": true },
+    "when": {
+      "always": true
+    },
     "text": {
       "en": {
         "when": "Spending attribute stones and emeralds",
@@ -335,14 +465,21 @@
         "why": "Uma passiva de 1 a 1.500 custa cerca de 11,8 milhões de pedras e 2 milhões de esmeraldas."
       }
     },
-    "sources": [{ "label": "Companion Enhancement", "url": "https://slayerlegend.wiki/companions/enhancement" }]
+    "sources": [
+      {
+        "label": "Companion Enhancement",
+        "url": "https://slayerlegend.wiki/companions/enhancement"
+      }
+    ]
   },
   {
     "id": "COM-06",
     "area": "resources",
     "priority": "routine",
     "confidence": "wiki",
-    "when": { "always": true },
+    "when": {
+      "always": true
+    },
     "text": {
       "en": {
         "when": "Companion advancement battles",
@@ -355,14 +492,21 @@
         "why": "Cada batalha proíbe o elemento do próprio companheiro, e elas dão esmeraldas, slots e multiplicadores de página."
       }
     },
-    "sources": [{ "label": "Companion Builds", "url": "https://slayerlegend.wiki/companions/companion-builds" }]
+    "sources": [
+      {
+        "label": "Companion Builds",
+        "url": "https://slayerlegend.wiki/companions/companion-builds"
+      }
+    ]
   },
   {
     "id": "INF-01",
     "area": "resources",
     "priority": "info",
     "confidence": "wiki",
-    "when": { "always": true },
+    "when": {
+      "always": true
+    },
     "detail": "nextUnlock",
     "text": {
       "en": {
@@ -376,14 +520,21 @@
         "why": "Saber o que vem a seguir ajuda a planejar recursos."
       }
     },
-    "sources": [{ "label": "Stage Milestones", "url": "https://slayerlegend.wiki/stages/milestones" }]
+    "sources": [
+      {
+        "label": "Stage Milestones",
+        "url": "https://slayerlegend.wiki/stages/milestones"
+      }
+    ]
   },
   {
     "id": "CLA-02",
     "area": "resources",
     "priority": "info",
     "confidence": "wiki",
-    "when": { "fact": "hasClass" },
+    "when": {
+      "fact": "hasClass"
+    },
     "text": {
       "en": {
         "when": "Collecting classes",
@@ -396,14 +547,21 @@
         "why": "Ajuda a planejar diamantes para a classe em vez de invocar sem meta."
       }
     },
-    "sources": [{ "label": "Class", "url": "https://slayerlegend.wiki/character/class" }]
+    "sources": [
+      {
+        "label": "Class",
+        "url": "https://slayerlegend.wiki/character/class"
+      }
+    ]
   },
   {
     "id": "CLA-03",
     "area": "resources",
     "priority": "info",
     "confidence": "wiki",
-    "when": { "fact": "hasClass" },
+    "when": {
+      "fact": "hasClass"
+    },
     "text": {
       "en": {
         "when": "Your class is at its enhancement cap",
@@ -416,6 +574,11 @@
         "why": "Aprimorar a classe é um multiplicador permanente da conta inteira."
       }
     },
-    "sources": [{ "label": "Class", "url": "https://slayerlegend.wiki/character/class" }]
+    "sources": [
+      {
+        "label": "Class",
+        "url": "https://slayerlegend.wiki/character/class"
+      }
+    ]
   }
 ]

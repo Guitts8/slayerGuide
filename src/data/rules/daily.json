@@ -6,8 +6,13 @@
     "confidence": "wiki",
     "when": {
       "all": [
-        { "num": "level", "gte": 400 },
-        { "flag": "critDamageMaxed" }
+        {
+          "num": "level",
+          "gte": 400
+        },
+        {
+          "flag": "critDamageMaxed"
+        }
       ]
     },
     "text": {
@@ -22,14 +27,22 @@
         "why": "A wiki indica ATK por padrão e dano crítico quando os atributos críticos já estão desenvolvidos."
       }
     },
-    "sources": [{ "label": "Training Diary", "url": "https://slayerlegend.wiki/character/training-diary" }]
+    "sources": [
+      {
+        "label": "Training Diary",
+        "url": "https://slayerlegend.wiki/character/training-diary"
+      }
+    ]
   },
   {
     "id": "DIR-01",
     "area": "daily",
     "priority": "routine",
     "confidence": "wiki",
-    "when": { "num": "level", "gte": 400 },
+    "when": {
+      "num": "level",
+      "gte": 400
+    },
     "text": {
       "en": {
         "when": "Level 400 or higher",
@@ -42,14 +55,21 @@
         "why": "As sessões não acumulam: dia perdido é perdido. Resetar os pontos custa 5.000 diamantes."
       }
     },
-    "sources": [{ "label": "Training Diary", "url": "https://slayerlegend.wiki/character/training-diary" }]
+    "sources": [
+      {
+        "label": "Training Diary",
+        "url": "https://slayerlegend.wiki/character/training-diary"
+      }
+    ]
   },
   {
     "id": "ROT-01",
     "area": "daily",
     "priority": "routine",
     "confidence": "wiki",
-    "when": { "always": true },
+    "when": {
+      "always": true
+    },
     "text": {
       "en": {
         "when": "Every day",
@@ -62,6 +82,11 @@
         "why": "Fonte dedicada de Enhance Cubes, com limite diário que não acumula."
       }
     },
-    "sources": [{ "label": "Farming", "url": "https://slayerlegend.wiki/resources/farming" }]
+    "sources": [
+      {
+        "label": "Farming",
+        "url": "https://slayerlegend.wiki/resources/farming"
+      }
+    ]
   }
 ]

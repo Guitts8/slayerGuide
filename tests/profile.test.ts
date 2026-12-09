@@ -19,7 +19,7 @@ describe('parseProfile', () => {
       promotion: 'Arcanite',
       weapon: { rarity: 'Mythic', grade: 1 },
       accessory: { rarity: 'Godly', grade: 1 },
-      stuck: 'promotion',
+      stuckPromotion: true,
       promotionLoss: 'bored',
       soulWeapons: 'innocence',
     });
@@ -29,9 +29,22 @@ describe('parseProfile', () => {
       usesTodd: true,
       promotion: 'Arcanite',
       weapon: { rarity: 'Mythic', grade: 1 },
-      stuck: 'promotion',
+      stuckPromotion: true,
       soulWeapons: 'innocence',
     });
+  });
+
+  it('carries over the single "stuck" choice of version 1', () => {
+    expect(parseProfile({ stuck: 'stage' })).toMatchObject({ stuckStage: true, stuckPromotion: false });
+    expect(parseProfile({ stuck: 'promotion', promotionLoss: 'death' })).toMatchObject({
+      stuckStage: false,
+      stuckPromotion: true,
+      promotionLoss: 'death',
+    });
+  });
+
+  it('drops how a promotion fight ended when not stuck on a promotion', () => {
+    expect(parseProfile({ stuckStage: true, promotionLoss: 'death' }).promotionLoss).toBeNull();
   });
 
   it('round-trips through JSON', () => {

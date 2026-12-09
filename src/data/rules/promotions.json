@@ -4,7 +4,9 @@
     "area": "promotions",
     "priority": "now",
     "confidence": "wiki",
-    "when": { "fact": "promotionOverdue" },
+    "when": {
+      "fact": "promotionOverdue"
+    },
     "text": {
       "en": {
         "when": "You are past the usual point for your next promotion and have not done it yet",
@@ -17,14 +19,21 @@
         "why": "Cada promoção multiplica ATK e HP de uma vez (ex.: Silver ×18 → Gold ×25). Ficar parado numa promoção vencível é o erro mais citado."
       }
     },
-    "sources": [{ "label": "Promotions", "url": "https://slayerlegend.wiki/character/promotions" }]
+    "sources": [
+      {
+        "label": "Promotions",
+        "url": "https://slayerlegend.wiki/character/promotions"
+      }
+    ]
   },
   {
     "id": "PRO-02",
     "area": "promotions",
     "priority": "now",
     "confidence": "wiki",
-    "when": { "is": "stuck", "in": ["stage"] },
+    "when": {
+      "flag": "stuckStage"
+    },
     "text": {
       "en": {
         "when": "You are stuck on a stage",
@@ -37,14 +46,21 @@
         "why": "A wiki diz que uma fase 'confortável' que parou de avançar quase sempre é promoção pendente."
       }
     },
-    "sources": [{ "label": "Promotions", "url": "https://slayerlegend.wiki/character/promotions" }]
+    "sources": [
+      {
+        "label": "Promotions",
+        "url": "https://slayerlegend.wiki/character/promotions"
+      }
+    ]
   },
   {
     "id": "PRO-07",
     "area": "promotions",
     "priority": "now",
     "confidence": "wiki",
-    "when": { "is": "stuck", "in": ["stage"] },
+    "when": {
+      "flag": "stuckStage"
+    },
     "text": {
       "en": {
         "when": "You have been stuck on the same stage for a long time",
@@ -57,7 +73,12 @@
         "why": "A wiki diz que farmar muito tempo a mesma fase não quebra parede."
       }
     },
-    "sources": [{ "label": "Stages", "url": "https://slayerlegend.wiki/stages" }]
+    "sources": [
+      {
+        "label": "Stages",
+        "url": "https://slayerlegend.wiki/stages"
+      }
+    ]
   },
   {
     "id": "PRO-03",
@@ -66,8 +87,15 @@
     "confidence": "wiki",
     "when": {
       "all": [
-        { "is": "stuck", "in": ["promotion"] },
-        { "is": "promotionLoss", "in": ["timeout"] }
+        {
+          "flag": "stuckPromotion"
+        },
+        {
+          "is": "promotionLoss",
+          "in": [
+            "timeout"
+          ]
+        }
       ]
     },
     "text": {
@@ -82,7 +110,12 @@
         "why": "A luta é cronometrada: perde-se para o relógio muito mais do que para o dano do chefe."
       }
     },
-    "sources": [{ "label": "Promotions", "url": "https://slayerlegend.wiki/character/promotions" }]
+    "sources": [
+      {
+        "label": "Promotions",
+        "url": "https://slayerlegend.wiki/character/promotions"
+      }
+    ]
   },
   {
     "id": "PRO-04",
@@ -91,8 +124,15 @@
     "confidence": "wiki",
     "when": {
       "all": [
-        { "is": "stuck", "in": ["promotion"] },
-        { "is": "promotionLoss", "in": ["death"] }
+        {
+          "flag": "stuckPromotion"
+        },
+        {
+          "is": "promotionLoss",
+          "in": [
+            "death"
+          ]
+        }
       ]
     },
     "text": {
@@ -107,7 +147,12 @@
         "why": "Quando a luta te mata em vez de te superar no tempo, o gargalo é sobrevivência."
       }
     },
-    "sources": [{ "label": "Training Diary", "url": "https://slayerlegend.wiki/character/training-diary" }]
+    "sources": [
+      {
+        "label": "Training Diary",
+        "url": "https://slayerlegend.wiki/character/training-diary"
+      }
+    ]
   },
   {
     "id": "PRO-05",
@@ -116,8 +161,15 @@
     "confidence": "wiki",
     "when": {
       "all": [
-        { "is": "stuck", "in": ["promotion"] },
-        { "is": "promotionLoss", "in": ["close"] }
+        {
+          "flag": "stuckPromotion"
+        },
+        {
+          "is": "promotionLoss",
+          "in": [
+            "close"
+          ]
+        }
       ]
     },
     "text": {
@@ -132,7 +184,12 @@
         "why": "A wiki diz que, se estiver perto, algumas centenas de níveis de ATK costumam resolver."
       }
     },
-    "sources": [{ "label": "Promotions", "url": "https://slayerlegend.wiki/character/promotions" }]
+    "sources": [
+      {
+        "label": "Promotions",
+        "url": "https://slayerlegend.wiki/character/promotions"
+      }
+    ]
   },
   {
     "id": "PRO-06",
@@ -141,8 +198,19 @@
     "confidence": "wiki",
     "when": {
       "all": [
-        { "is": "stuck", "in": ["stage", "promotion"] },
-        { "fact": "classBelowCheckpoint" }
+        {
+          "any": [
+            {
+              "flag": "stuckStage"
+            },
+            {
+              "flag": "stuckPromotion"
+            }
+          ]
+        },
+        {
+          "fact": "classBelowCheckpoint"
+        }
       ]
     },
     "text": {
@@ -157,14 +225,25 @@
         "why": "Faz parte da ordem de diagnóstico da wiki: espíritos, burst, classe e latent power, e só então ATK."
       }
     },
-    "sources": [{ "label": "Promotions", "url": "https://slayerlegend.wiki/character/promotions" }]
+    "sources": [
+      {
+        "label": "Promotions",
+        "url": "https://slayerlegend.wiki/character/promotions"
+      }
+    ]
   },
   {
     "id": "CHK-01",
     "area": "promotions",
     "priority": "now",
     "confidence": "external",
-    "when": { "promo": "next", "in": ["Mithril", "Orichalcum"] },
+    "when": {
+      "promo": "next",
+      "in": [
+        "Mithril",
+        "Orichalcum"
+      ]
+    },
     "checkpoint": "nextPromotion",
     "text": {
       "en": {
@@ -178,14 +257,24 @@
         "why": "Checkpoints de um guia de builds por promoção; números de outra fonte, não da wiki."
       }
     },
-    "sources": [{ "label": "Clashiverse", "url": "https://clashiverse.com/slayer-legend-guide-best-skills-builds/" }]
+    "sources": [
+      {
+        "label": "Clashiverse",
+        "url": "https://clashiverse.com/slayer-legend-guide-best-skills-builds/"
+      }
+    ]
   },
   {
     "id": "CHK-02",
     "area": "promotions",
     "priority": "now",
     "confidence": "external",
-    "when": { "promo": "next", "in": ["Arcanite"] },
+    "when": {
+      "promo": "next",
+      "in": [
+        "Arcanite"
+      ]
+    },
     "checkpoint": "nextPromotion",
     "text": {
       "en": {
@@ -199,14 +288,24 @@
         "why": "Combina com a wiki (Arcanite espera Mythic G1 bem aprimorada) e acrescenta metas de atributo."
       }
     },
-    "sources": [{ "label": "Clashiverse", "url": "https://clashiverse.com/slayer-legend-guide-best-skills-builds/" }]
+    "sources": [
+      {
+        "label": "Clashiverse",
+        "url": "https://clashiverse.com/slayer-legend-guide-best-skills-builds/"
+      }
+    ]
   },
   {
     "id": "CHK-03",
     "area": "promotions",
     "priority": "now",
     "confidence": "external",
-    "when": { "promo": "next", "in": ["Adamant"] },
+    "when": {
+      "promo": "next",
+      "in": [
+        "Adamant"
+      ]
+    },
     "checkpoint": "nextPromotion",
     "text": {
       "en": {
@@ -220,14 +319,24 @@
         "why": "A wiki confirma que as promoções depois da Arcanite esperam a Orr."
       }
     },
-    "sources": [{ "label": "Clashiverse", "url": "https://clashiverse.com/slayer-legend-guide-best-skills-builds/" }]
+    "sources": [
+      {
+        "label": "Clashiverse",
+        "url": "https://clashiverse.com/slayer-legend-guide-best-skills-builds/"
+      }
+    ]
   },
   {
     "id": "CHK-04",
     "area": "promotions",
     "priority": "now",
     "confidence": "external",
-    "when": { "promo": "next", "in": ["Ether"] },
+    "when": {
+      "promo": "next",
+      "in": [
+        "Ether"
+      ]
+    },
     "checkpoint": "nextPromotion",
     "text": {
       "en": {
@@ -241,6 +350,11 @@
         "why": "O guia chama isso de loadout mínimo para a Ether."
       }
     },
-    "sources": [{ "label": "Clashiverse", "url": "https://clashiverse.com/slayer-legend-guide-best-skills-builds/" }]
+    "sources": [
+      {
+        "label": "Clashiverse",
+        "url": "https://clashiverse.com/slayer-legend-guide-best-skills-builds/"
+      }
+    ]
   }
 ]
