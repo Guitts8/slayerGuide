@@ -1,0 +1,525 @@
+{
+  "baseAtk": [
+    {
+      "id": "ATK-1",
+      "text": {
+        "en": "Pour gold into ATK as it comes in and keep ATK your highest stat: it drives stage progress, and stage drives income.",
+        "pt": "Despeje o ouro em ATK assim que entrar e mantenha o ATK como o seu maior atributo: ele puxa o avanço de fase, e a fase puxa a renda."
+      },
+      "refs": [
+        "ATR-05",
+        "ATR-01"
+      ],
+      "sources": [
+        {
+          "label": "Gold",
+          "url": "https://slayerlegend.wiki/resources/gold"
+        }
+      ]
+    },
+    {
+      "id": "ATK-2",
+      "gold": true,
+      "text": {
+        "en": "Raise your gold income, because every ATK level is bought with gold. Section 3 lists the gold layers you have unlocked.",
+        "pt": "Aumente a renda de ouro, porque todo nível de ATK é comprado com ouro. A seção 3 lista as camadas de ouro que você já liberou."
+      },
+      "sources": [
+        {
+          "label": "Gold",
+          "url": "https://slayerlegend.wiki/resources/gold"
+        }
+      ]
+    },
+    {
+      "id": "ATK-3",
+      "text": {
+        "en": "Chase multipliers before levels: a better weapon grade, a higher class grade and the next promotion raise ATK more than hundreds of stat levels.",
+        "pt": "Persiga multiplicadores antes de níveis: grau de arma, grau de classe e a próxima promoção sobem o ATK mais do que centenas de níveis de atributo."
+      },
+      "sources": [
+        {
+          "label": "Andy's guide",
+          "url": "https://slayerlegend.wiki/andy/overview-introduction"
+        }
+      ]
+    },
+    {
+      "id": "ATK-4",
+      "text": {
+        "en": "Reroll promotion ability slots with dice toward Extra ATK: from 3–5% up to 28–40% per slot, and after all seven slots are filled, later promotions multiply them.",
+        "pt": "Role os slots de habilidade da promoção com dados atrás de Extra ATK: de 3–5% até 28–40% por slot, e depois que os sete estiverem cheios as próximas promoções multiplicam esses slots."
+      },
+      "sources": [
+        {
+          "label": "Stats",
+          "url": "https://slayerlegend.wiki/character/stats"
+        }
+      ]
+    },
+    {
+      "id": "ATK-5",
+      "when": {
+        "num": "level",
+        "gte": 400
+      },
+      "text": {
+        "en": "Do the three Training Diary sessions every day and put the Over Points into ATK.",
+        "pt": "Faça as três sessões do Training Diary todo dia e coloque os Over Points em ATK."
+      },
+      "refs": [
+        "DIR-01"
+      ],
+      "sources": [
+        {
+          "label": "Training Diary",
+          "url": "https://slayerlegend.wiki/character/training-diary"
+        }
+      ]
+    },
+    {
+      "id": "ATK-6",
+      "text": {
+        "en": "Max Extra ATK on every companion promotion option slot.",
+        "pt": "Coloque Extra ATK no máximo em todos os slots de opção de promoção dos companheiros."
+      },
+      "refs": [
+        "COM-02"
+      ],
+      "sources": [
+        {
+          "label": "Promotion Options",
+          "url": "https://slayerlegend.wiki/companions/promotion-option"
+        }
+      ]
+    },
+    {
+      "id": "ATK-7",
+      "when": {
+        "num": "stage",
+        "gte": 320
+      },
+      "text": {
+        "en": "Engrave ATK first on your soul weapon grid.",
+        "pt": "Grave ATK primeiro na grade da soul weapon."
+      },
+      "refs": [
+        "SOU-03"
+      ],
+      "sources": [
+        {
+          "label": "Soul Weapons",
+          "url": "https://slayerlegend.wiki/equipment/soul-weapons"
+        }
+      ]
+    }
+  ],
+  "deathStrikePct": [
+    {
+      "id": "DTS-1",
+      "when": {
+        "not": {
+          "num": "critChanceLevel",
+          "gte": 100
+        }
+      },
+      "text": {
+        "en": "Take Crit Chance to level 100: that is what unlocks Death Strike and Death Strike %.",
+        "pt": "Leve o Crítico % até o nível 100: é isso que libera o Death Strike e o Death Strike %."
+      },
+      "refs": [
+        "ATR-02"
+      ],
+      "sources": [
+        {
+          "label": "Stats",
+          "url": "https://slayerlegend.wiki/character/stats"
+        }
+      ]
+    },
+    {
+      "id": "DTS-2",
+      "text": {
+        "en": "Once ATK leads, put gold into the crit stats as they unlock, Death Strike included.",
+        "pt": "Com o ATK na frente, coloque ouro nos atributos críticos conforme forem liberando, incluindo o Death Strike."
+      },
+      "sources": [
+        {
+          "label": "Gold",
+          "url": "https://slayerlegend.wiki/resources/gold"
+        }
+      ]
+    },
+    {
+      "id": "DTS-3",
+      "text": {
+        "en": "Raise the Death Strike cap: with ATK, HP and HP Recovery all at 25,000, Growing Knowledge opens, and every 25,000 levels plus the trials (Strength, Iron Body, Strong Heart, then Superhuman Power) lift the cap.",
+        "pt": "Suba o limite do Death Strike: com ATK, HP e HP Recovery todos em 25.000, o Growing Knowledge abre, e cada 25.000 níveis mais as provas (Strength, Iron Body, Strong Heart e depois Superhuman Power) sobem o limite."
+      },
+      "refs": [
+        "ATR-03"
+      ],
+      "sources": [
+        {
+          "label": "Stats",
+          "url": "https://slayerlegend.wiki/character/stats"
+        }
+      ]
+    }
+  ],
+  "weapon": [
+    {
+      "id": "WPN-1",
+      "text": {
+        "en": "Spend diamonds on weapon summons first: the wiki calls it the best diamond spend, and each pull raises your summon level and improves the pool.",
+        "pt": "Gaste diamantes primeiro em invocação de armas: a wiki chama de melhor gasto de diamante, e cada invocação sobe o nível de invocação e melhora o que pode sair."
+      },
+      "refs": [
+        "DIA-01"
+      ],
+      "sources": [
+        {
+          "label": "Weapons",
+          "url": "https://slayerlegend.wiki/equipment/weapons"
+        }
+      ]
+    },
+    {
+      "id": "WPN-2",
+      "text": {
+        "en": "Fuse five copies of the same grade into one of the next grade (Mythic G4 to G3 to G2 to G1). Keep low-grade weapons: their owned effect still counts and they are fusion material.",
+        "pt": "Funda cinco cópias do mesmo grau em uma do grau acima (Mythic G4 para G3, G2, G1). Guarde armas de grau baixo: o efeito de posse continua valendo e elas viram material de fusão."
+      },
+      "refs": [
+        "EQP-03"
+      ],
+      "sources": [
+        {
+          "label": "Weapons",
+          "url": "https://slayerlegend.wiki/equipment/weapons"
+        },
+        {
+          "label": "Fusion",
+          "url": "https://slayerlegend.wiki/equipment/fusion"
+        }
+      ]
+    },
+    {
+      "id": "WPN-3",
+      "text": {
+        "en": "Enhance the weapon you wear with cubes, up to 200: promotion checks assume an enhanced weapon.",
+        "pt": "Aprimore a arma equipada com cubos, até 200: as metas de promoção contam com arma aprimorada."
+      },
+      "refs": [
+        "EQP-01"
+      ],
+      "sources": [
+        {
+          "label": "Weapons",
+          "url": "https://slayerlegend.wiki/equipment/weapons"
+        }
+      ]
+    }
+  ],
+  "orr": [
+    {
+      "id": "ORR-1",
+      "text": {
+        "en": "The Orr cannot be summoned: it comes only from fusing five Mythic G1 weapons. Counting fusions, that is 25 Mythic G2, 125 G3 or 625 G4.",
+        "pt": "A Orr não sai em invocação: ela só vem da fusão de cinco armas Mythic G1. Contando as fusões, isso dá 25 Mythic G2, 125 G3 ou 625 G4."
+      },
+      "sources": [
+        {
+          "label": "NamuWiki (Slayer Legend)",
+          "url": "https://en.namu.wiki/w/%EC%8A%AC%EB%A0%88%EC%9D%B4%EC%96%B4%20%ED%82%A4%EC%9A%B0%EA%B8%B0"
+        },
+        {
+          "label": "mTurboGamer",
+          "url": "https://mturbogamer.com/2023/03/slayer-legend-how-to-get-sword-of-light-orr/"
+        }
+      ]
+    },
+    {
+      "id": "ORR-2",
+      "text": {
+        "en": "Mythic copies come from weapon summons: raise your weapon summon level, since at level 10 (the highest) each pull has a 0.15% chance of a Mythic. Diamonds go to weapon summons first.",
+        "pt": "Cópias Mythic vêm da invocação de armas: suba o nível de invocação, porque no nível 10 (o máximo) cada invocação tem 0,15% de chance de Mythic. Diamantes vão primeiro para invocação de armas."
+      },
+      "refs": [
+        "DIA-01"
+      ],
+      "sources": [
+        {
+          "label": "mTurboGamer",
+          "url": "https://mturbogamer.com/2023/03/slayer-legend-how-to-get-sword-of-light-orr/"
+        },
+        {
+          "label": "Weapons",
+          "url": "https://slayerlegend.wiki/equipment/weapons"
+        }
+      ]
+    },
+    {
+      "id": "ORR-3",
+      "text": {
+        "en": "Before fusing Mythics, keep the ones a skill still needs (Rave consumes a spare Mythic G1).",
+        "pt": "Antes de fundir Mythics, guarde as que alguma skill ainda pede (a Rave consome uma Mythic G1 sobrando)."
+      },
+      "refs": [
+        "EQP-03",
+        "SKI-04"
+      ],
+      "sources": [
+        {
+          "label": "Fusion",
+          "url": "https://slayerlegend.wiki/equipment/fusion"
+        }
+      ]
+    },
+    {
+      "id": "ORR-4",
+      "text": {
+        "en": "Once it is yours, the Orr cannot be fused further; it only grows with Enhance Cubes, past the usual 200 cap.",
+        "pt": "Depois de conseguir, a Orr não funde mais; ela só cresce com Enhance Cubes, passando do limite normal de 200."
+      },
+      "refs": [
+        "EQP-01"
+      ],
+      "sources": [
+        {
+          "label": "mTurboGamer",
+          "url": "https://mturbogamer.com/2023/03/slayer-legend-how-to-get-sword-of-light-orr/"
+        },
+        {
+          "label": "Enhancement",
+          "url": "https://slayerlegend.wiki/equipment/enhancement"
+        }
+      ]
+    }
+  ],
+  "weaponEnhance": [
+    {
+      "id": "ENH-1",
+      "text": {
+        "en": "Cubes go to the equipped weapon first, never to a weapon a fusion is about to replace.",
+        "pt": "Cubos vão primeiro para a arma equipada, nunca para uma arma que uma fusão está para substituir."
+      },
+      "refs": [
+        "EQP-01",
+        "EQP-02"
+      ],
+      "sources": [
+        {
+          "label": "Enhancement",
+          "url": "https://slayerlegend.wiki/equipment/enhancement"
+        }
+      ]
+    },
+    {
+      "id": "ENH-2",
+      "text": {
+        "en": "Spend the 10 daily Glow Feathers in the Closed Mine: it is the dedicated cube dungeon.",
+        "pt": "Gaste as 10 Glow Feathers do dia no Closed Mine: é a dungeon própria de cubos."
+      },
+      "refs": [
+        "ROT-01"
+      ],
+      "sources": [
+        {
+          "label": "Farming",
+          "url": "https://slayerlegend.wiki/resources/farming"
+        }
+      ]
+    },
+    {
+      "id": "ENH-3",
+      "text": {
+        "en": "For cubes, farm the highest wave you still clear fast (cubes roll per kill), and leave the game idle there: offline time is good for cubes.",
+        "pt": "Para cubos, farme a maior onda que você ainda limpa rápido (cubos são sorteados por abate) e deixe o jogo idle ali: o tempo offline rende bem em cubos."
+      },
+      "refs": [
+        "FAR-03"
+      ],
+      "sources": [
+        {
+          "label": "Stages",
+          "url": "https://slayerlegend.wiki/stages"
+        },
+        {
+          "label": "Farming",
+          "url": "https://slayerlegend.wiki/resources/farming"
+        }
+      ]
+    }
+  ],
+  "classGrade": [
+    {
+      "id": "CLS-1",
+      "text": {
+        "en": "Combine five classes of the same grade into one of the next grade. It is the realistic route: summon rates are 0.15% for grade 15, 0.04% for 17 and 0.02% for 18.",
+        "pt": "Combine cinco classes do mesmo grau em uma do grau acima. É o caminho realista: a chance de invocação é 0,15% no grau 15, 0,04% no 17 e 0,02% no 18."
+      },
+      "sources": [
+        {
+          "label": "Class",
+          "url": "https://slayerlegend.wiki/character/class"
+        }
+      ]
+    },
+    {
+      "id": "CLS-2",
+      "text": {
+        "en": "Summon with diamonds or class tickets, second in the diamond order after weapons. From summon level 10 the pity guarantees a Dark Rain (grade 19) within 3,000 summons, about 450,000 diamonds.",
+        "pt": "Invoque com diamantes ou tickets de classe, em segundo na ordem de diamantes, depois das armas. A partir do nível de invocação 10, a pity garante uma Dark Rain (grau 19) em até 3.000 invocações, cerca de 450.000 diamantes."
+      },
+      "refs": [
+        "DIA-01",
+        "CLA-02"
+      ],
+      "sources": [
+        {
+          "label": "Class",
+          "url": "https://slayerlegend.wiki/character/class"
+        }
+      ]
+    }
+  ],
+  "bossSpiritLevel": [
+    {
+      "id": "SPR-1",
+      "text": {
+        "en": "Put Enhance Cubes and Mana Crystals only into the boss set (Noah, Loar, Sala); spirits upgrade up to 400.",
+        "pt": "Coloque Enhance Cubes e Mana Crystals só no conjunto de chefe (Noah, Loar, Sala); espíritos sobem até 400."
+      },
+      "refs": [
+        "ESP-03"
+      ],
+      "sources": [
+        {
+          "label": "Spirits",
+          "url": "https://slayerlegend.wiki/spirits"
+        }
+      ]
+    },
+    {
+      "id": "SPR-2",
+      "text": {
+        "en": "Combine three of the same spirit tier into the next tier.",
+        "pt": "Combine três espíritos do mesmo tier para subir ao próximo."
+      },
+      "sources": [
+        {
+          "label": "Spirits",
+          "url": "https://slayerlegend.wiki/spirits"
+        }
+      ]
+    }
+  ],
+  "accessory": [
+    {
+      "id": "ACS-1",
+      "text": {
+        "en": "Accessories drop every 5 stages (the stages ending in 5 and 0), with Legendary showing up around stage 500.",
+        "pt": "Acessórios caem a cada 5 fases (as terminadas em 5 e em 0), e o Legendary aparece por volta da fase 500."
+      },
+      "sources": [
+        {
+          "label": "Stages",
+          "url": "https://slayerlegend.wiki/stages"
+        },
+        {
+          "label": "Accessories",
+          "url": "https://slayerlegend.wiki/equipment/accessories"
+        }
+      ]
+    },
+    {
+      "id": "ACS-2",
+      "text": {
+        "en": "Accessory summons come fourth in the diamond order, after weapons, classes and spirits. Fuse duplicates five into one.",
+        "pt": "Invocar acessório vem em quarto na ordem de diamantes, depois de armas, classes e espíritos. Funda as duplicatas cinco em uma."
+      },
+      "refs": [
+        "DIA-01",
+        "EQP-03"
+      ],
+      "sources": [
+        {
+          "label": "Accessories",
+          "url": "https://slayerlegend.wiki/equipment/accessories"
+        }
+      ]
+    }
+  ],
+  "critDamageMaxed": [
+    {
+      "id": "CRD-1",
+      "text": {
+        "en": "Crit Damage is a gold stat: raise it once ATK leads.",
+        "pt": "Dano crítico é atributo de ouro: suba quando o ATK estiver na frente."
+      },
+      "sources": [
+        {
+          "label": "Gold",
+          "url": "https://slayerlegend.wiki/resources/gold"
+        }
+      ]
+    },
+    {
+      "id": "CRD-2",
+      "when": {
+        "num": "level",
+        "gte": 400
+      },
+      "text": {
+        "en": "Send Over Points to crit damage once the crit stats are developed.",
+        "pt": "Mande os Over Points para dano crítico quando os atributos críticos estiverem desenvolvidos."
+      },
+      "refs": [
+        "DIR-02"
+      ],
+      "sources": [
+        {
+          "label": "Training Diary",
+          "url": "https://slayerlegend.wiki/character/training-diary"
+        }
+      ]
+    },
+    {
+      "id": "CRD-3",
+      "text": {
+        "en": "Zeke gives crit damage and total ATK; he is the first companion to invest in.",
+        "pt": "O Zeke dá dano crítico e ATK total; é o primeiro companheiro a investir."
+      },
+      "refs": [
+        "COM-01"
+      ],
+      "sources": [
+        {
+          "label": "Companions",
+          "url": "https://slayerlegend.wiki/companions"
+        }
+      ]
+    },
+    {
+      "id": "CRD-4",
+      "when": {
+        "num": "stage",
+        "gte": 320
+      },
+      "text": {
+        "en": "Engrave crit damage right after ATK.",
+        "pt": "Grave dano crítico logo depois do ATK."
+      },
+      "refs": [
+        "SOU-03"
+      ],
+      "sources": [
+        {
+          "label": "Soul Weapons",
+          "url": "https://slayerlegend.wiki/equipment/soul-weapons"
+        }
+      ]
+    }
+  ]
+}

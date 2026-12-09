@@ -50,7 +50,7 @@ export interface Rule {
 
 type Json = Record<string, unknown>;
 
-function isObject(value: unknown): value is Json {
+export function isObject(value: unknown): value is Json {
   return typeof value === 'object' && value !== null && !Array.isArray(value);
 }
 
@@ -60,7 +60,7 @@ function oneOf(options: readonly string[], value: unknown): boolean {
 
 const CONDITION_KEYS = ['always', 'all', 'any', 'not', 'num', 'flag', 'fact', 'is', 'promo', 'gear'] as const;
 
-function checkCondition(value: unknown, path: string, errors: string[]): void {
+export function checkCondition(value: unknown, path: string, errors: string[]): void {
   if (!isObject(value)) {
     errors.push(`${path}: a condition must be an object`);
     return;
@@ -158,6 +158,20 @@ function checkCondition(value: unknown, path: string, errors: string[]): void {
   }
 }
 
+export function checkSources(value: unknown, path: string, errors: string[]): void {
+  if (!Array.isArray(value) || value.length === 0) {
+    errors.push(`${path}: needs at least one source`);
+    return;
+  }
+  value.forEach((source: unknown, i) => {
+    if (!isObject(source) || typeof source.label !== 'string' || source.label === '') {
+      errors.push(`${path}[${i}]: needs a label`);
+    } else if (typeof source.url !== 'string' || !source.url.startsWith('https://')) {
+      errors.push(`${path}[${i}]: url must start with https://`);
+    }
+  });
+}
+
 function checkText(value: unknown, path: string, errors: string[]): void {
   if (!isObject(value)) {
     errors.push(`${path}: missing`);
@@ -195,17 +209,7 @@ export function validateRules(raw: unknown): Rule[] {
     if ('detail' in rule && !oneOf(DETAILS, rule.detail)) errors.push(`${id}.detail: unknown detail`);
     if (!isObject(rule.text)) errors.push(`${id}.text: missing`);
     else for (const lang of LANGS) checkText(rule.text[lang], `${id}.text.${lang}`, errors);
-    if (!Array.isArray(rule.sources) || rule.sources.length === 0) {
-      errors.push(`${id}.sources: needs at least one source`);
-    } else {
-      rule.sources.forEach((source: unknown, i) => {
-        if (!isObject(source) || typeof source.label !== 'string' || source.label === '') {
-          errors.push(`${id}.sources[${i}]: needs a label`);
-        } else if (typeof source.url !== 'string' || !source.url.startsWith('https://')) {
-          errors.push(`${id}.sources[${i}]: url must start with https://`);
-        }
-      });
-    }
+    checkSources(rule.sources, `${id}.sources`, errors);
   });
 
   if (errors.length > 0) throw new Error(`Invalid rules:\n${errors.join('\n')}`);
