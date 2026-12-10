@@ -27,60 +27,6 @@
     ]
   },
   {
-    "id": "PRO-02",
-    "area": "promotions",
-    "priority": "now",
-    "confidence": "wiki",
-    "when": {
-      "flag": "stuckStage"
-    },
-    "text": {
-      "en": {
-        "when": "You are stuck on a stage",
-        "do": "Before anything else, check whether a promotion is available: the wall is almost always a promotion you have not done.",
-        "why": "The wiki says a comfortable stage that stopped moving is almost always a pending promotion."
-      },
-      "pt": {
-        "when": "Você está travado numa fase",
-        "do": "Antes de qualquer coisa, confira se há promoção disponível: a parede quase sempre é uma promoção não feita.",
-        "why": "A wiki diz que uma fase 'confortável' que parou de avançar quase sempre é promoção pendente."
-      }
-    },
-    "sources": [
-      {
-        "label": "Promotions",
-        "url": "https://slayerlegend.wiki/character/promotions"
-      }
-    ]
-  },
-  {
-    "id": "PRO-07",
-    "area": "promotions",
-    "priority": "now",
-    "confidence": "wiki",
-    "when": {
-      "flag": "stuckStage"
-    },
-    "text": {
-      "en": {
-        "when": "You have been stuck on the same stage for a long time",
-        "do": "Stop farming the same stage hoping to break through: what is missing is almost always a promotion, a class grade or a skill upgrade.",
-        "why": "The wiki says farming one stage for a long time does not break a wall."
-      },
-      "pt": {
-        "when": "Travado há muito tempo na mesma fase",
-        "do": "Pare de farmar a mesma fase esperando passar: o que falta quase sempre é promoção, grau de classe ou melhoria de skill.",
-        "why": "A wiki diz que farmar muito tempo a mesma fase não quebra parede."
-      }
-    },
-    "sources": [
-      {
-        "label": "Stages",
-        "url": "https://slayerlegend.wiki/stages"
-      }
-    ]
-  },
-  {
     "id": "PRO-03",
     "area": "promotions",
     "priority": "now",
@@ -188,6 +134,97 @@
       {
         "label": "Promotions",
         "url": "https://slayerlegend.wiki/character/promotions"
+      }
+    ]
+  },
+  {
+    "id": "PRO-08",
+    "area": "promotions",
+    "priority": "now",
+    "confidence": "wiki",
+    "when": {
+      "all": [
+        {
+          "flag": "stuckPromotion"
+        },
+        {
+          "is": "promotionLoss",
+          "in": [
+            "far"
+          ]
+        }
+      ]
+    },
+    "text": {
+      "en": {
+        "when": "The promotion boss kept more than half of its HP",
+        "do": "More gold will not fix this. Swap to the boss spirits, build a burst skill bar with overlapping buffs, and bring class and latent power up to your level before raising ATK.",
+        "why": "The wiki says that if you are not clearing about half of the boss's bar, the bottleneck is elsewhere and more gold will not fix it."
+      },
+      "pt": {
+        "when": "O chefe da promoção ficou com mais da metade da vida",
+        "do": "Mais ouro não resolve. Troque para os espíritos de chefe, monte a barra de burst com buffs sobrepostos e leve classe e latent power ao seu nível antes de subir ATK.",
+        "why": "A wiki diz que, se você não tira cerca de metade da barra do chefe, o gargalo está em outro lugar e mais ouro não resolve."
+      }
+    },
+    "sources": [
+      {
+        "label": "Promotions",
+        "url": "https://slayerlegend.wiki/character/promotions"
+      }
+    ]
+  },
+  {
+    "id": "PRO-02",
+    "area": "promotions",
+    "priority": "now",
+    "confidence": "wiki",
+    "when": {
+      "flag": "stuckStage"
+    },
+    "text": {
+      "en": {
+        "when": "You are stuck on a stage",
+        "do": "Before anything else, check whether a promotion is available: the wall is almost always a promotion you have not done.",
+        "why": "The wiki says a comfortable stage that stopped moving is almost always a pending promotion."
+      },
+      "pt": {
+        "when": "Você está travado numa fase",
+        "do": "Antes de qualquer coisa, confira se há promoção disponível: a parede quase sempre é uma promoção não feita.",
+        "why": "A wiki diz que uma fase 'confortável' que parou de avançar quase sempre é promoção pendente."
+      }
+    },
+    "sources": [
+      {
+        "label": "Promotions",
+        "url": "https://slayerlegend.wiki/character/promotions"
+      }
+    ]
+  },
+  {
+    "id": "PRO-07",
+    "area": "promotions",
+    "priority": "now",
+    "confidence": "wiki",
+    "when": {
+      "flag": "stuckStage"
+    },
+    "text": {
+      "en": {
+        "when": "You have been stuck on the same stage for a long time",
+        "do": "Stop farming the same stage hoping to break through: what is missing is almost always a promotion, a class grade or a skill upgrade.",
+        "why": "The wiki says farming one stage for a long time does not break a wall."
+      },
+      "pt": {
+        "when": "Travado há muito tempo na mesma fase",
+        "do": "Pare de farmar a mesma fase esperando passar: o que falta quase sempre é promoção, grau de classe ou melhoria de skill.",
+        "why": "A wiki diz que farmar muito tempo a mesma fase não quebra parede."
+      }
+    },
+    "sources": [
+      {
+        "label": "Stages",
+        "url": "https://slayerlegend.wiki/stages"
       }
     ]
   },

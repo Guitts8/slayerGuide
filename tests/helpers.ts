@@ -29,6 +29,8 @@ export const PLAYERS: Profile[] = [
   }),
   profile({ level: 950, stage: 340, promotion: 'Adamant', classGrade: 18, stuckPromotion: true, promotionLoss: 'timeout' }),
   profile({ level: 400, stage: 200, promotion: 'Gold', stuckPromotion: true, promotionLoss: 'close' }),
+  profile({ level: 500, stage: 250, promotion: 'Gold', stuckPromotion: true, promotionLoss: 'far' }),
+  profile({ level: 3_200, stage: 1_380, promotion: 'Gigarock' }),
   profile({ level: 800, stage: 330, promotion: 'Arcanite', accessory: { rarity: 'Legendary', grade: 1 } }),
   profile({
     level: 2_000,

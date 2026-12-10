@@ -14,7 +14,7 @@ const en = {
     promotion: 'Promotion',
     stage: 'Stage',
     level: 'Level',
-    forYou: 'Tips for you',
+    forYou: 'Steps for you',
     notSet: 'not set',
   },
   sections: {
@@ -58,7 +58,7 @@ const en = {
   accessory: 'Equipped accessory',
   gearNone: 'Not set',
   promotionLoss: 'How did the promotion fight end?',
-  lossOptions: { timeout: 'Time ran out', death: 'I died', close: 'Boss was almost dead' },
+  lossOptions: { timeout: 'Time ran out', death: 'I died', close: 'Boss was almost dead', far: 'Boss kept more than half its HP' },
   soulWeapons: 'Soul weapons',
   soulOptions: { none: 'None yet', innocence: 'Innocence', more: 'Innocence and more' },
   choose: 'Choose…',
@@ -100,6 +100,18 @@ const en = {
   showResults: 'See the plan',
   results: 'Your plan',
   resultsEmpty: 'Fill in level, stage and promotion in section 01 to get tips for your account.',
+  order: {
+    title: 'Do this, in order',
+    intro: 'Most urgent first. The reason comes right after each step.',
+    empty: 'Nothing urgent for your account: follow the routine and the gold plan below.',
+    why: 'Why',
+    more: (count: number) => (count === 1 ? '1 more way' : `${count} more ways`),
+    gapTag: (next: string) => `${next} target`,
+    gapDo: (label: string, have: string, need: string) => `${label}: from ${have} to ${need}`,
+    gapWhy: (next: string, factor: string) =>
+      `${next} multiplies ATK and HP by ${factor}, and this is one of the targets the build guide expects before the fight.`,
+  },
+  generalTitle: 'Tips for every account',
   goal: {
     title: 'Next goal',
     jump: (from: string, to: string, factor: string) => `${from} → ${to} multiplies ATK and HP by ${factor}.`,
@@ -229,7 +241,7 @@ const pt: Strings = {
     promotion: 'Promoção',
     stage: 'Fase',
     level: 'Nível',
-    forYou: 'Dicas para você',
+    forYou: 'Passos para você',
     notSet: 'não informado',
   },
   sections: {
@@ -273,7 +285,7 @@ const pt: Strings = {
   accessory: 'Acessório equipado',
   gearNone: 'Não informado',
   promotionLoss: 'Como terminou a luta de promoção?',
-  lossOptions: { timeout: 'Acabou o tempo', death: 'Morri', close: 'O chefe quase morreu' },
+  lossOptions: { timeout: 'Acabou o tempo', death: 'Morri', close: 'O chefe quase morreu', far: 'O chefe ficou com mais da metade da vida' },
   soulWeapons: 'Soul weapons',
   soulOptions: { none: 'Nenhuma ainda', innocence: 'Innocence', more: 'Innocence e outras' },
   choose: 'Escolha…',
@@ -306,6 +318,18 @@ const pt: Strings = {
   showResults: 'Ver o plano',
   results: 'Seu plano',
   resultsEmpty: 'Preencha nível, fase e promoção na seção 01 para ver dicas para a sua conta.',
+  order: {
+    title: 'Faça nesta ordem',
+    intro: 'O mais urgente primeiro. O porquê vem logo depois de cada passo.',
+    empty: 'Nada urgente para a sua conta: siga a rotina e o plano de ouro abaixo.',
+    why: 'Por quê',
+    more: (count) => (count === 1 ? 'mais 1 caminho' : `mais ${count} caminhos`),
+    gapTag: (next) => `Meta da ${next}`,
+    gapDo: (label, have, need) => `${label}: de ${have} para ${need}`,
+    gapWhy: (next, factor) =>
+      `A ${next} multiplica ATK e HP por ${factor}, e esta é uma das metas que o guia de builds espera antes da luta.`,
+  },
+  generalTitle: 'Dicas para toda conta',
   goal: {
     title: 'Próxima meta',
     jump: (from, to, factor) => `${from} → ${to} multiplica ATK e HP por ${factor}.`,

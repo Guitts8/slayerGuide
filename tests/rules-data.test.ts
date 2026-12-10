@@ -3,7 +3,7 @@ import { RULES } from '../src/data';
 import { recommend } from '../src/engine/recommend';
 import { PLAYERS } from './helpers';
 
-// The 60 rules of the review sheet, so a rule cannot vanish by accident.
+// The rules of the review sheet, so a rule cannot vanish by accident.
 const SHEET_IDS = [
   'PRO-01', 'PRO-02', 'PRO-03', 'PRO-04', 'PRO-05', 'PRO-06', 'PRO-07',
   'CHK-01', 'CHK-02', 'CHK-03', 'CHK-04',
@@ -16,6 +16,8 @@ const SHEET_IDS = [
   'COM-01', 'COM-02', 'COM-03', 'COM-04', 'COM-05', 'COM-06',
   'SOU-01', 'SOU-02', 'SOU-03', 'SKI-01', 'SKI-02', 'SKI-03', 'SKI-04',
   'LAT-01', 'REL-01', 'BLK-01', 'ACC-01', 'INF-01',
+  // Added after the third research round (2026-12-10).
+  'PRO-08', 'BOT-01', 'BOT-02', 'BOT-03', 'BOT-04', 'ESP-05', 'SKI-05', 'FAR-06', 'FAR-07', 'ROT-04',
 ];
 
 

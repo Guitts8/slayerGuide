@@ -1,5 +1,111 @@
 [
   {
+    "id": "BOT-01",
+    "area": "resources",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": {
+      "promo": "current",
+      "in": [
+        "Stone",
+        "Bronze",
+        "Iron",
+        "Silver",
+        "Gold",
+        "Mithril",
+        "Orichalcum",
+        "Arcanite",
+        "Adamant"
+      ]
+    },
+    "text": {
+      "en": {
+        "when": "Before the Ether promotion (early game)",
+        "do": "Your bottleneck is gold: spend it on ATK the moment it lands and switch on every gold layer you can.",
+        "why": "Early on, gold levels every combat stat and costs climb every stage; nothing else matters much until ATK clears waves."
+      },
+      "pt": {
+        "when": "Antes da promoção Ether (começo de jogo)",
+        "do": "Seu gargalo é ouro: gaste em ATK assim que entrar e ligue todas as camadas de ouro que puder.",
+        "why": "No começo, o ouro sobe todos os atributos de combate e os custos crescem a cada fase; nada mais pesa tanto até o ATK limpar as ondas."
+      }
+    },
+    "sources": [
+      {
+        "label": "Resources",
+        "url": "https://slayerlegend.wiki/resources"
+      }
+    ]
+  },
+  {
+    "id": "BOT-02",
+    "area": "resources",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": {
+      "promo": "current",
+      "in": [
+        "Ether",
+        "Black Mithril",
+        "Demon Metal",
+        "Dragonos",
+        "Ragnablood",
+        "Warfrost",
+        "Dark Nox",
+        "Blue Abyss",
+        "Infinaut",
+        "Cyclos",
+        "Ancient Canine"
+      ]
+    },
+    "text": {
+      "en": {
+        "when": "From Ether to about stage 1,300 (mid game)",
+        "do": "Your bottleneck is Enhance Cubes and attribute stones: both arrive per stage, so push your highest stage and park as deep as you clear.",
+        "why": "Equipment enhancement and companion skills eat cubes and stones by the thousand, and both drop at a per-stage rate."
+      },
+      "pt": {
+        "when": "Da Ether até por volta da fase 1.300 (meio de jogo)",
+        "do": "Seu gargalo são Enhance Cubes e pedras de atributo: os dois vêm por fase, então empurre a fase mais alta e estacione o mais fundo que você limpa.",
+        "why": "Aprimorar equipamento e skills de companheiro consome cubos e pedras aos milhares, e os dois caem numa taxa por fase."
+      }
+    },
+    "sources": [
+      {
+        "label": "Resources",
+        "url": "https://slayerlegend.wiki/resources"
+      }
+    ]
+  },
+  {
+    "id": "BOT-03",
+    "area": "resources",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": {
+      "promo": "current",
+      "gte": "Gigarock"
+    },
+    "text": {
+      "en": {
+        "when": "Gigarock and beyond (late game)",
+        "do": "Your bottleneck is the gated currencies (emeralds, dice, Light Shards, Black Mana): clear every advancement battle and event the moment it opens.",
+        "why": "Their sources are fixed, so the only lever is not leaving any of them on the table."
+      },
+      "pt": {
+        "when": "Gigarock em diante (fim de jogo)",
+        "do": "Seu gargalo são as moedas limitadas (esmeraldas, dados, Light Shards, Black Mana): faça toda batalha de avanço e todo evento assim que abrirem.",
+        "why": "As fontes delas são fixas, então a única alavanca é não deixar nenhuma para trás."
+      }
+    },
+    "sources": [
+      {
+        "label": "Resources",
+        "url": "https://slayerlegend.wiki/resources"
+      }
+    ]
+  },
+  {
     "id": "CLA-01",
     "area": "resources",
     "priority": "now",
@@ -578,6 +684,91 @@
       {
         "label": "Class",
         "url": "https://slayerlegend.wiki/character/class"
+      }
+    ]
+  },
+  {
+    "id": "BOT-04",
+    "area": "resources",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": {
+      "always": true
+    },
+    "text": {
+      "en": {
+        "when": "Before a farming session",
+        "do": "Open the upgrade you want and check which currency it needs, then farm that one.",
+        "why": "Farming the wrong resource for a week is a common reason players feel stuck."
+      },
+      "pt": {
+        "when": "Antes de uma sessão de farm",
+        "do": "Abra o upgrade que você quer, veja qual moeda ele pede e farme essa.",
+        "why": "Farmar o recurso errado por uma semana é um motivo comum de se sentir travado."
+      }
+    },
+    "sources": [
+      {
+        "label": "Resources",
+        "url": "https://slayerlegend.wiki/resources"
+      }
+    ]
+  },
+  {
+    "id": "ESP-05",
+    "area": "resources",
+    "priority": "next",
+    "confidence": "external",
+    "when": {
+      "num": "stage",
+      "gte": 300
+    },
+    "text": {
+      "en": {
+        "when": "Choosing farming spirits",
+        "do": "If you kill the farming stage in one hit: Mum + Luga + Todd (EXP and gold) or Mum + Zappy + Todd (damage and gold). If not: Mum + Zappy + Kart or Radon (pure damage).",
+        "why": "A community farming guide's sets; kill speed comes first, the gold and EXP spirits only pay once every kill is instant."
+      },
+      "pt": {
+        "when": "Escolhendo espíritos de farm",
+        "do": "Se você mata a fase de farm com um golpe: Mum + Luga + Todd (EXP e ouro) ou Mum + Zappy + Todd (dano e ouro). Se não: Mum + Zappy + Kart ou Radon (só dano).",
+        "why": "Conjuntos de um guia de farm da comunidade; velocidade de abate vem primeiro, e os espíritos de ouro e EXP só pagam quando todo abate é instantâneo."
+      }
+    },
+    "sources": [
+      {
+        "label": "Elkamyst's farming guide",
+        "url": "https://sites.google.com/view/slayerlegends/video-guides/farming-guide"
+      }
+    ]
+  },
+  {
+    "id": "SKI-05",
+    "area": "resources",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": {
+      "promo": "next",
+      "in": [
+        "Ether"
+      ]
+    },
+    "text": {
+      "en": {
+        "when": "The Ether promotion is next",
+        "do": "Keep leveling skills, spirits and companion passives now: they turn into Skill Mastery points when Ether opens it.",
+        "why": "Mastery points come from those three systems, so letting them lapse slows your point income."
+      },
+      "pt": {
+        "when": "A próxima promoção é a Ether",
+        "do": "Continue subindo skills, espíritos e passivas de companheiro agora: elas viram pontos de Skill Mastery quando a Ether o liberar.",
+        "why": "Os pontos de mastery vêm desses três sistemas, então parar de subi-los atrasa os pontos."
+      }
+    },
+    "sources": [
+      {
+        "label": "Skill Mastery",
+        "url": "https://slayerlegend.wiki/skills/skill-mastery"
       }
     ]
   }

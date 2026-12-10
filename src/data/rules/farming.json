@@ -36,6 +36,34 @@
     ]
   },
   {
+    "id": "FAR-06",
+    "area": "farming",
+    "priority": "next",
+    "confidence": "wiki",
+    "when": {
+      "num": "stage",
+      "gte": 801
+    },
+    "text": {
+      "en": {
+        "when": "Stage 801 or higher",
+        "do": "Park on the deepest stage you can idle safely: soul income, and so soul weapon progress, depends on it.",
+        "why": "Idle soul income rises from about 78K per payout at stage 801 to about 1.76M at stage 1,000."
+      },
+      "pt": {
+        "when": "Fase 801 ou mais",
+        "do": "Estacione na fase mais funda em que você aguenta ficar idle com segurança: a renda de souls, e com ela a soul weapon, depende disso.",
+        "why": "A renda idle de souls sobe de cerca de 78 mil por coleta na fase 801 para cerca de 1,76 milhão na 1.000."
+      }
+    },
+    "sources": [
+      {
+        "label": "Stages 801-1000",
+        "url": "https://slayerlegend.wiki/stages/stages-801-1000"
+      }
+    ]
+  },
+  {
     "id": "ATR-06",
     "area": "farming",
     "priority": "next",
@@ -250,6 +278,61 @@
       {
         "label": "Stages 1001-1200",
         "url": "https://slayerlegend.wiki/stages/stages-1001-1200"
+      }
+    ]
+  },
+  {
+    "id": "FAR-07",
+    "area": "farming",
+    "priority": "info",
+    "confidence": "wiki",
+    "when": {
+      "num": "stage",
+      "gte": 827
+    },
+    "text": {
+      "en": {
+        "when": "Stage 827 or higher",
+        "do": "Pushing deeper no longer raises the attribute stone drop chance; pick stone farming stages by kill speed.",
+        "why": "The stone chance stops rising at about 1.7% around stage 827."
+      },
+      "pt": {
+        "when": "Fase 827 ou mais",
+        "do": "Ir mais fundo não aumenta mais a chance de pedra de atributo; escolha a fase de farm de pedras pela velocidade de abate.",
+        "why": "A chance de pedra para de subir em cerca de 1,7% perto da fase 827."
+      }
+    },
+    "sources": [
+      {
+        "label": "Stages 801-1000",
+        "url": "https://slayerlegend.wiki/stages/stages-801-1000"
+      }
+    ]
+  },
+  {
+    "id": "ROT-04",
+    "area": "farming",
+    "priority": "routine",
+    "confidence": "external",
+    "when": {
+      "always": true
+    },
+    "text": {
+      "en": {
+        "when": "Weekend (Hot Time)",
+        "do": "In this order: EXP scroll + Hot Time in the Training Cave; gold scroll on a 4-monsters-per-wave stage and farm about 2 hours; cube scroll in the Rift; item scroll on an 18-per-wave stage.",
+        "why": "A community routine that puts each scroll where its reward is largest."
+      },
+      "pt": {
+        "when": "Fim de semana (Hot Time)",
+        "do": "Nesta ordem: scroll de EXP + Hot Time no Training Cave; scroll de ouro numa fase de 4 monstros por onda e farm por umas 2 horas; scroll de cubo no Rift; scroll de item numa fase de 18 por onda.",
+        "why": "Rotina da comunidade que põe cada scroll onde a recompensa dele é maior."
+      }
+    },
+    "sources": [
+      {
+        "label": "Elkamyst's farming guide",
+        "url": "https://sites.google.com/view/slayerlegends/video-guides/farming-guide"
       }
     ]
   }

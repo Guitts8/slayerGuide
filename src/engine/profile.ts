@@ -12,7 +12,7 @@ export interface Gear {
   grade: Grade;
 }
 
-export const LOSS_OPTIONS = ['timeout', 'death', 'close'] as const;
+export const LOSS_OPTIONS = ['timeout', 'death', 'close', 'far'] as const;
 export type PromotionLoss = (typeof LOSS_OPTIONS)[number];
 
 export const SOUL_WEAPON_OPTIONS = ['none', 'innocence', 'more'] as const;
