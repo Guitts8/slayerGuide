@@ -111,3 +111,21 @@ A interface segue o design system Security Tooling (o mesmo do logAnalyzer e dos
 
 ### Exercício
 5. Adicione uma camada de ouro nova em `gold.json` com `unlock` de fase 500 e sem `unlockHint`. Rode `npm test` e leia a mensagem do validador.
+
+## 8. Versão 3: o que fazer primeiro
+
+Você pediu a resposta na ordem "o que fazer agora", com o porquê depois. Isso mudou a estrutura do resultado, não o motor de regras.
+
+### Uma lista, uma ordem justificada
+`buildPlan` (`src/engine/plan.ts`) recebe as regras que valeram e a checklist da próxima promoção e devolve uma lista só, nesta ordem:
+1. **Bloqueios**: regras de prioridade "Agora" disparadas pelos seus números (promoção atrasada, luta de promoção perdida, parede de fase).
+2. **Metas da próxima promoção** que faltam, com multiplicadores primeiro (arma, classe) e incrementos depois (ATK base, Death Strike...).
+3. **O gargalo da sua fase** (BOT-01 a 03: ouro antes da Ether, cubos e pedras no meio, moedas limitadas no fim) e as outras dicas pessoais.
+
+Rotina, "bom saber" e dicas gerais ficam fora da lista, em seções de referência. Essa ordem vem da própria wiki: primeiro a promoção, depois o essencial da luta, por último o farm; e "multiplicadores antes de incrementos".
+
+### Por que a ordem fica no código e não nos dados
+A prioridade de cada regra está no JSON, mas a ordem entre tipos diferentes de passo (regra contra meta da checklist) é uma decisão de produto, então mora num lugar só, testado em `tests/plan.test.ts`.
+
+### Pergunta de entrevista
+Como você decidiu a ordem dos passos? *(Pela ordem de diagnóstico da wiki, implementada numa função pura com testes que fixam a ordem para perfis de exemplo.)*

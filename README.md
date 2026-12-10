@@ -6,23 +6,21 @@ A fan-made upgrade advisor for the mobile idle RPG *Slayer Legend*. You enter wh
 
 **Live app:** https://guitts8.github.io/slayerGuide/ (installable on a phone, works offline)
 
-![The plan for a player on Adamant: the Ether checklist shows 1 of 5 targets met, followed by the steps to get the Orr](docs/screenshot.png)
+![The plan for a player on Adamant: a numbered list of what to do first, each step followed by why](docs/screenshot.png)
 
-The game publishes no damage formulas, so this is not a calculator. It is a **rule engine**: 60 pieces of advice gathered from the community wiki and two guides, each with a machine-readable trigger, a priority, a confidence level and a source link. A long-time player reviewed every rule before it went in, and his feedback shaped the plan layout: a target is useless without the ways to reach it.
+The game publishes no damage formulas, so this is not a calculator. It is a **rule engine**: 70 pieces of advice gathered from the community wiki and a few community guides, each with a machine-readable trigger, a priority, a confidence level and a source link. A long-time player reviews the rules in a shared spreadsheet, and his feedback shaped the layout: the answer comes first, and a target is useless without the ways to reach it.
 
 ## What it does
 
-The plan reads like a document, in numbered sections a player can cite ("see 3.2"):
+The answer comes first: **section 1 is one numbered list of what to do, most urgent first**, and each step says why right after it. The order follows the wiki's own diagnosis:
 
-1. **Next goal.** The next promotion, how much it multiplies ATK and HP, and, before the Mithril to Ether fights, a checklist of what a build guide expects: weapon, class grade, base ATK, Death Strike, boss spirits. Every target you miss comes with **how to get there**: ordered steps, each with its source. Missing 57 quintillion base ATK, for example, lists gold into ATK, the gold plan, multipliers before levels, Extra ATK rerolls, Over Points, companion options and engravings.
-2. **Now.** What to do first, triggered by your own numbers.
-3. **Gold plan.** Every ATK level is bought with gold, so the ten layers of gold income (pushing deeper, where to farm, LUK, Miho's Gold Rush, Todd, ads and Hot Time, Extra Gold engravings, Skill Mastery nodes, the Lucky Pendent, Extra Monster Gold rolls) are listed in order, marked open or locked for your account, with what unlocks them.
-4. to 6. **Next, Routine, Good to know.** Personal tips first; general tips for every account are folded away.
-7. **Sources.** Every page the content paraphrases.
+1. **Blockers.** An overdue promotion, a lost promotion fight (with a different fix for running out of time, dying, losing narrowly or barely denting the boss), a stage wall. Nothing else pays off while one of these is open.
+2. **The next multiplier.** Every target the next promotion is missing, multipliers (weapon, class) before stat increments, each with ordered ways to get there. Missing 57 quintillion base ATK, for example, lists gold into ATK, the gold plan, multipliers before levels, Extra ATK rerolls, Over Points, companion options and engravings.
+3. **The resource that limits your phase of the game** (gold before Ether, cubes and attribute stones until about stage 1,300, gated currencies after), then the other tips your numbers trigger.
 
-Each tip explains itself ("Ether usually comes around level 1,000; you are level 1,050"), shows how much to trust it (*Wiki*, *External guide*, *Inference* or *Unverified*) and links to its source.
-- **English and Portuguese,** switchable at any time, with numbers like "150 quadrillion" / "150 quatrilhões" written the way each language says them.
-- **Private.** The profile is saved in your browser's local storage and never leaves the device. There is no backend and no analytics.
+The rest is reference, in numbered sections a player can cite ("see 3.2"): the next promotion's checklist, the gold plan (ten income layers marked open or locked for your account), the daily and weekend routine, things good to know, tips for every account (folded) and the sources.
+
+Each step explains itself ("Ether usually comes around level 1,000; you are level 1,050"), shows how much to trust it (*Wiki*, *External guide*, *Inference* or *Unverified*) and links to its source.
 
 ## Engineering decisions
 
@@ -32,8 +30,8 @@ Each tip explains itself ("Ether usually comes around level 1,000; you are level
 | Conditions are a small expression language (`all`, `any`, `not`, `num`, `flag`, `is`, `promo`, `gear`, `fact`) | Serialisable, testable, and every leaf can report *which* value made it true, which is what powers the "why this shows up for you" list. |
 | Derived facts (`promotionOverdue`, `classBelowCheckpoint`, ...) live in code | Some triggers need a computation, such as comparing your level with the next promotion's usual level. Facts return their numbers so the explanation can quote them. |
 | Rules are validated when they load, collecting every error | A typo in a rule file fails the build with the full list of problems instead of silently dropping advice. |
-| A reachability test | Six sample players at different points of the game must, together, trigger every one of the 60 rules, so no rule can have a condition that never fires. |
-| The engine is pure TypeScript with no React imports | Recommendations are a plain function `recommend(profile, rules)`, tested without a browser. |
+| A reachability test | Eight sample players at different points of the game must, together, trigger every rule, so no rule can have a condition that never fires. |
+| The engine is pure TypeScript with no React imports | Recommendations and their order are plain functions, `recommend(profile, rules)` and `buildPlan(profile, matches)`, tested without a browser. |
 | Profile loading validates each field on its own | Data in local storage can come from an older version or be edited by hand; one bad field resets only that field. |
 | No runtime dependencies besides React and two font packages | Smaller bundle, less to audit. The service worker and manifest are written by hand. |
 | Gaps map to steps in data (`paths.json`), and gold income is data too (`gold.json`) | The same reasoning as the rules: content changes without code changes, validated on load, with steps hidden when they do not apply yet (Over Points before level 400, say). |
