@@ -20,7 +20,7 @@ The answer comes first: **section 1 is one numbered list of what to do, most urg
 
 The rest is reference, in numbered sections a player can cite ("see 3.2"): the next promotion's checklist, the gold plan (ten income layers marked open or locked for your account), the daily and weekend routine, things good to know, tips for every account (folded) and the sources.
 
-Each step explains itself ("Ether usually comes around level 1,000; you are level 1,050"), shows how much to trust it (*Wiki*, *External guide*, *Inference* or *Unverified*) and links to its source.
+Each step explains itself ("Ether usually comes around level 1,000; you are level 1,050"), shows how much to trust it (*Wiki*, *External guide*, *Community*, *Inference* or *Unverified*) and links to its source.
 
 ## Engineering decisions
 
@@ -91,7 +91,8 @@ Then run `npm test`: the validator checks the fields, the condition and the sour
 
 - [slayerlegend.wiki](https://slayerlegend.wiki/), the community wiki, for most rules. Advice is paraphrased in my own words and every card links to the page it comes from.
 - [Clashiverse's Slayer Legend build guide](https://clashiverse.com/slayer-legend-guide-best-skills-builds/) for the promotion checkpoints. These rules are labelled *External guide* in the app.
-- [NamuWiki](https://en.namu.wiki/w/%EC%8A%AC%EB%A0%88%EC%9D%B4%EC%96%B4%20%ED%82%A4%EC%9A%B0%EA%B8%B0) and [mTurboGamer](https://mturbogamer.com/2023/03/slayer-legend-how-to-get-sword-of-light-orr/) for how the Orr is obtained, which the community wiki does not document.
+- Threads on [r/SlayerLegend](https://www.reddit.com/r/SlayerLegend/) about getting the Orr and what to do after it, for the summon pity numbers and the order players follow. These tips are labelled *Community*.
+- [NamuWiki](https://en.namu.wiki/w/%EC%8A%AC%EB%A0%88%EC%9D%B4%EC%96%B4%20%ED%82%A4%EC%9A%B0%EA%B8%B0) and [mTurboGamer](https://mturbogamer.com/2023/03/slayer-legend-how-to-get-sword-of-light-orr/) for how the Orr is obtained, summon pity levels, promotion costumes and daily quests, none of which the community wiki documents. NamuWiki content is under CC BY-NC-SA 2.0 KR; the app paraphrases it and links back.
 - Fonts: [Space Grotesk](https://github.com/floriankarsten/space-grotesk) and [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono), both under the SIL Open Font License 1.1, self-hosted through Fontsource.
 - The app icon is an original drawing made for this project.
 
