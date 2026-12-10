@@ -1,6 +1,7 @@
 import type { MouseEvent, ReactNode } from 'react';
-import { checkCheckpoint, isCheckpointId, type CheckItem, type CheckpointReport, type CheckStatus } from '../engine/checkpoints';
+import type { CheckItem, CheckpointReport, CheckStatus } from '../engine/checkpoints';
 import { goldPlan, stepsFor, type GoldLayer, type Paths, type PathStep } from '../engine/guidance';
+import type { Plan, PlanStep } from '../engine/plan';
 import type { Profile } from '../engine/profile';
 import { nextPromotion, PROMOTIONS, promotionIndex } from '../engine/promotions';
 import type { Recommendation } from '../engine/recommend';
@@ -8,6 +9,9 @@ import type { Lang, Priority, Source } from '../engine/rules';
 import { explainDetail, explainReason, formatCheckValue, formatNumber } from '../i18n/explain';
 import { STRINGS } from '../i18n/strings';
 import { fieldId } from './fields';
+
+/** How many ways to close a gap show before the rest fold away. */
+const VISIBLE_PATH_STEPS = 3;
 
 /** Opens any closed <details> around the target, then scrolls to it. */
 function jump(event: MouseEvent<HTMLAnchorElement>, id: string) {
@@ -75,12 +79,160 @@ function Refs({ refs }: { refs: readonly string[] | undefined }) {
   );
 }
 
-function SectionTitle({ number, children, id }: { number: number; children: ReactNode; id: string }) {
+function SectionTitle({ number, id, children }: { number: number; id: string; children: ReactNode }) {
   return (
     <h2 className="section-title" id={id}>
       <span className="num">{number}</span>
       {children}
     </h2>
+  );
+}
+
+function Reasons({ match, lang }: { match: Recommendation; lang: Lang }) {
+  if (match.reasons.length === 0) return null;
+  return (
+    <ul className="reasons">
+      {match.reasons.map((reason, i) => (
+        <li key={i}>{explainReason(reason, lang)}</li>
+      ))}
+    </ul>
+  );
+}
+
+function RuleTags({ match, lang, showPriority = true, index }: { match: Recommendation; lang: Lang; showPriority?: boolean; index?: string }) {
+  const s = STRINGS[lang];
+  const { rule } = match;
+  return (
+    <p className="tags">
+      {index !== undefined && <span className="num">{index}</span>}
+      {showPriority && <PriorityLabel priority={rule.priority} lang={lang} />}
+      <span className="mono">{rule.id}</span>
+      <span className="label">{s.areas[rule.area]}</span>
+      <span className={`label conf conf-${rule.confidence}`} title={s.confidenceHelp[rule.confidence]}>
+        {s.confidences[rule.confidence]}
+      </span>
+    </p>
+  );
+}
+
+function PathList({ steps, lang }: { steps: PathStep[]; lang: Lang }) {
+  const s = STRINGS[lang];
+  const item = (step: PathStep) => (
+    <li key={step.id}>
+      <p>{step.text[lang]}</p>
+      <p className="step-meta">
+        <span className="mono muted">{step.id}</span>
+        <Refs refs={step.refs} />
+        {step.gold && (
+          <JumpLink to="section-gold">
+            {s.see} 3 · {s.gold.title}
+          </JumpLink>
+        )}
+        <span className="muted">
+          <SourceLinks sources={step.sources} />
+        </span>
+      </p>
+    </li>
+  );
+  const shown = steps.slice(0, VISIBLE_PATH_STEPS);
+  const rest = steps.slice(VISIBLE_PATH_STEPS);
+  return (
+    <>
+      <ol className="paths">{shown.map(item)}</ol>
+      {rest.length > 0 && (
+        <details className="more-paths">
+          <summary>{s.order.more(rest.length)}</summary>
+          <ol className="paths" start={VISIBLE_PATH_STEPS + 1}>
+            {rest.map(item)}
+          </ol>
+        </details>
+      )}
+    </>
+  );
+}
+
+function RuleStep({ match, lang }: { match: Recommendation; lang: Lang }) {
+  const s = STRINGS[lang];
+  const text = match.rule.text[lang];
+  return (
+    <>
+      <RuleTags match={match} lang={lang} />
+      <p className="step-do">{text.do}</p>
+      {match.detail && <p className="note">{explainDetail(match.detail, lang)}</p>}
+      <div className="why">
+        <p className="label">{s.order.why}</p>
+        <Reasons match={match} lang={lang} />
+        <p>{text.why}</p>
+        <p className="muted small">
+          <SourceLinks sources={match.rule.sources} />
+        </p>
+      </div>
+    </>
+  );
+}
+
+function GapStep({ item, profile, paths, plan, lang }: { item: CheckItem; profile: Profile; paths: Paths; plan: Plan; lang: Lang }) {
+  const s = STRINGS[lang];
+  const current = PROMOTIONS[promotionIndex(profile.promotion)];
+  const next = nextPromotion(profile.promotion);
+  const factor = current && next ? `×${formatNumber(next.multiplier / current.multiplier, lang)}` : '';
+  return (
+    <>
+      <p className="tags">
+        <span className="prio prio-now">
+          <span className="sq" aria-hidden="true" />
+          {s.order.gapTag(next?.name ?? '')}
+        </span>
+        <span className="label">{s.checkItems[item.key]}</span>
+      </p>
+      <p className="step-do">
+        {s.order.gapDo(s.checkItems[item.key], formatCheckValue(item, 'actual', lang), formatCheckValue(item, 'target', lang))}
+      </p>
+      <p className="label">{s.goal.howTo}</p>
+      <PathList steps={stepsFor(item, profile, paths)} lang={lang} />
+      <div className="why">
+        <p className="label">{s.order.why}</p>
+        <p>{s.order.gapWhy(next?.name ?? '', factor)}</p>
+        {plan.checklistRule && (
+          <p className="muted small">
+            {s.goal.targetsFrom} <SourceLinks sources={plan.checklistRule.rule.sources} /> (
+            {s.confidences[plan.checklistRule.rule.confidence]})
+          </p>
+        )}
+      </div>
+    </>
+  );
+}
+
+function stepKey(step: PlanStep): string {
+  return step.kind === 'rule' ? `rule-${step.match.rule.id}` : `gap-${step.item.key}`;
+}
+
+export function OrderSection({ plan, profile, paths, lang }: { plan: Plan; profile: Profile; paths: Paths; lang: Lang }) {
+  const s = STRINGS[lang];
+  return (
+    <section className="section" aria-labelledby="section-order">
+      <SectionTitle number={1} id="section-order">
+        {s.order.title}
+        <span className="title-count mono">{plan.steps.length}</span>
+      </SectionTitle>
+      <p className="lead muted">{s.order.intro}</p>
+      {plan.steps.length === 0 && <p className="note">{s.order.empty}</p>}
+      <ol className="order">
+        {plan.steps.map((step, i) => (
+          <li key={stepKey(step)} id={stepKey(step)} className="order-step">
+            <span className="order-num">{String(i + 1).padStart(2, '0')}</span>
+            <div className="order-body">
+              {step.kind === 'rule' ? (
+                <RuleStep match={step.match} lang={lang} />
+              ) : (
+                <GapStep item={step.item} profile={profile} paths={paths} plan={plan} lang={lang} />
+              )}
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
   );
 }
 
@@ -103,7 +255,11 @@ function CheckTable({ report, lang }: { report: CheckpointReport; lang: Lang }) 
             <td className="mono">{formatCheckValue(item, 'actual', lang)}</td>
             <td className="mono">{formatCheckValue(item, 'target', lang)}</td>
             <td>
-              <StatusLabel status={item.status} lang={lang} />
+              {item.status === 'unknown' ? (
+                <JumpLink to={fieldId(item.key)}>{s.goal.fillIn}</JumpLink>
+              ) : (
+                <StatusLabel status={item.status} lang={lang} />
+              )}
             </td>
           </tr>
         ))}
@@ -112,65 +268,14 @@ function CheckTable({ report, lang }: { report: CheckpointReport; lang: Lang }) 
   );
 }
 
-function Step({ step, lang }: { step: PathStep; lang: Lang }) {
-  const s = STRINGS[lang];
-  return (
-    <li>
-      <p>{step.text[lang]}</p>
-      <p className="step-meta">
-        <span className="mono muted">{step.id}</span>
-        <Refs refs={step.refs} />
-        {step.gold && (
-          <JumpLink to="section-gold">
-            {s.see} 3 · {s.gold.title}
-          </JumpLink>
-        )}
-        <span className="muted">
-          <SourceLinks sources={step.sources} />
-        </span>
-      </p>
-    </li>
-  );
-}
-
-function GapDetail({ item, index, profile, paths, lang }: { item: CheckItem; index: string; profile: Profile; paths: Paths; lang: Lang }) {
-  const s = STRINGS[lang];
-  const steps = stepsFor(item, profile, paths);
-  return (
-    <section className="gap">
-      <h3 className="sub-title">
-        <span className="num">{index}</span>
-        {s.checkItems[item.key]}
-        <StatusLabel status={item.status} lang={lang} />
-      </h3>
-      <p className="gap-values mono">
-        <span className="label">{s.goal.have}</span> {formatCheckValue(item, 'actual', lang)}
-        <span className="label">{s.goal.need}</span> {formatCheckValue(item, 'target', lang)}
-        {item.status === 'unknown' && (
-          <JumpLink to={fieldId(item.key)}>{s.goal.fillIn}</JumpLink>
-        )}
-      </p>
-      <p className="label">{s.goal.howTo}</p>
-      <ol className="steps">
-        {steps.map((step) => (
-          <Step key={step.id} step={step} lang={lang} />
-        ))}
-      </ol>
-    </section>
-  );
-}
-
-export function GoalSection({ profile, matches, paths, lang }: { profile: Profile; matches: Recommendation[]; paths: Paths; lang: Lang }) {
+export function GoalSection({ profile, plan, lang }: { profile: Profile; plan: Plan; lang: Lang }) {
   const s = STRINGS[lang];
   const current = PROMOTIONS[promotionIndex(profile.promotion)];
   const next = nextPromotion(profile.promotion);
-  const report = next && isCheckpointId(next.name) ? checkCheckpoint(next.name, profile) : null;
-  const guide = matches.find((match) => match.rule.checkpoint === 'nextPromotion');
-  const gaps = report?.items.filter((item) => item.status !== 'met') ?? [];
-
+  const report = plan.checklist;
   return (
     <section className="section" aria-labelledby="section-goal">
-      <SectionTitle number={1} id="section-goal">
+      <SectionTitle number={2} id="section-goal">
         {s.goal.title}
         {next && <span className="title-data">{next.name}</span>}
       </SectionTitle>
@@ -189,17 +294,14 @@ export function GoalSection({ profile, matches, paths, lang }: { profile: Profil
             <>
               <p className="label">
                 {s.goal.met(report.met, report.items.length)}
-                {guide && (
+                {plan.checklistRule && (
                   <>
                     {' · '}
-                    {s.goal.targetsFrom} <SourceLinks sources={guide.rule.sources} /> ({s.confidences[guide.rule.confidence]})
+                    {s.goal.targetsFrom} <SourceLinks sources={plan.checklistRule.rule.sources} />
                   </>
                 )}
               </p>
               <CheckTable report={report} lang={lang} />
-              {gaps.map((item, i) => (
-                <GapDetail key={item.key} item={item} index={`1.${i + 1}`} profile={profile} paths={paths} lang={lang} />
-              ))}
             </>
           ) : (
             <p>{s.goal.noChecklist(next.name)}</p>
@@ -248,22 +350,13 @@ export function GoldSection({ profile, layers, lang }: { profile: Profile; layer
   );
 }
 
-function Advice({ match, index, lang }: { match: Recommendation; index: string; lang: Lang }) {
+function TipItem({ match, index, lang }: { match: Recommendation; index: string; lang: Lang }) {
   const s = STRINGS[lang];
-  const { rule } = match;
-  const text = rule.text[lang];
+  const text = match.rule.text[lang];
   return (
-    <article className="advice" id={`rule-${rule.id}`}>
-      <p className="advice-meta">
-        <span className="num">{index}</span>
-        <span className="mono">{rule.id}</span>
-        <PriorityLabel priority={rule.priority} lang={lang} />
-        <span className="label">{s.areas[rule.area]}</span>
-        <span className={`label conf conf-${rule.confidence}`} title={s.confidenceHelp[rule.confidence]}>
-          {s.confidences[rule.confidence]}
-        </span>
-      </p>
-      <p className="advice-do">{text.do}</p>
+    <article className="tip" id={`rule-${match.rule.id}`}>
+      <RuleTags match={match} lang={lang} showPriority={false} index={index} />
+      <p className="step-do">{text.do}</p>
       {match.detail && <p className="note">{explainDetail(match.detail, lang)}</p>}
       {match.checkpoint && match.rule.checkpoint !== 'nextPromotion' && (
         <>
@@ -271,62 +364,61 @@ function Advice({ match, index, lang }: { match: Recommendation; index: string; 
           <CheckTable report={match.checkpoint} lang={lang} />
         </>
       )}
-      {match.reasons.length > 0 && (
-        <div className="for-you">
-          <p className="label">{s.forYou}</p>
-          <ul>
-            {match.reasons.map((reason, i) => (
-              <li key={i}>{explainReason(reason, lang)}</li>
-            ))}
-          </ul>
-        </div>
-      )}
       <details className="more">
-        <summary>{s.details}</summary>
+        <summary>{s.order.why}</summary>
+        <Reasons match={match} lang={lang} />
         <p>
           <span className="label">{s.when}</span> {text.when}
         </p>
         <p>{text.why}</p>
-        <p className="muted">{s.confidenceHelp[rule.confidence]}</p>
-        <p className="muted">
-          <SourceLinks sources={rule.sources} />
+        <p className="muted small">
+          <SourceLinks sources={match.rule.sources} />
         </p>
       </details>
     </article>
   );
 }
 
-export function AdviceSection({ number, priority, matches, lang }: { number: number; priority: Priority; matches: Recommendation[]; lang: Lang }) {
+export function TipSection({
+  number,
+  title,
+  matches,
+  lang,
+  folded = false,
+}: {
+  number: number;
+  title: ReactNode;
+  matches: readonly Recommendation[];
+  lang: Lang;
+  folded?: boolean;
+}) {
   const s = STRINGS[lang];
-  const personal = matches.filter((m) => m.reasons.length > 0);
-  const general = matches.filter((m) => m.reasons.length === 0);
+  const items = matches.map((match, i) => <TipItem key={match.rule.id} match={match} index={`${number}.${i + 1}`} lang={lang} />);
   return (
-    <section className="section" aria-labelledby={`section-${priority}`}>
-      <SectionTitle number={number} id={`section-${priority}`}>
-        <PriorityLabel priority={priority} lang={lang} />
+    <section className="section" aria-labelledby={`section-${number}`}>
+      <SectionTitle number={number} id={`section-${number}`}>
+        {title}
         <span className="title-count mono">{matches.length}</span>
       </SectionTitle>
-      {matches.length === 0 && <p className="muted">{s.nothing}</p>}
-      {personal.map((match, i) => (
-        <Advice key={match.rule.id} match={match} index={`${number}.${i + 1}`} lang={lang} />
-      ))}
-      {general.length > 0 && (
+      {matches.length === 0 ? (
+        <p className="muted">{s.nothing}</p>
+      ) : folded ? (
         <details className="general">
-          <summary>{s.general(general.length)}</summary>
-          {general.map((match, i) => (
-            <Advice key={match.rule.id} match={match} index={`${number}.${personal.length + i + 1}`} lang={lang} />
-          ))}
+          <summary>{s.general(matches.length)}</summary>
+          {items}
         </details>
+      ) : (
+        items
       )}
     </section>
   );
 }
 
-export function SourcesSection({ sources, lang }: { sources: readonly Source[]; lang: Lang }) {
+export function SourcesSection({ number, sources, lang }: { number: number; sources: readonly Source[]; lang: Lang }) {
   const s = STRINGS[lang];
   return (
     <section className="section" aria-labelledby="section-sources">
-      <SectionTitle number={7} id="section-sources">
+      <SectionTitle number={number} id="section-sources">
         {s.sources}
       </SectionTitle>
       <p className="muted">{s.sourcesIntro}</p>

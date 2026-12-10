@@ -2,22 +2,16 @@ import { useEffect, useMemo, useState } from 'react';
 import { GOLD_LAYERS, PATHS, RULES, RULES_CHECKED_ON } from '../data';
 import { EMPTY_PROFILE, type Profile } from '../engine/profile';
 import { nextPromotion } from '../engine/promotions';
+import { buildPlan } from '../engine/plan';
 import { recommend } from '../engine/recommend';
-import { LANGS, type Lang, type Priority, type Source } from '../engine/rules';
+import { LANGS, type Lang, type Source } from '../engine/rules';
 import { formatNumber } from '../i18n/explain';
 import { STRINGS } from '../i18n/strings';
-import { AdviceSection, GoalSection, GoldSection, PriorityLabel, SourcesSection } from './Plan';
+import { GoalSection, GoldSection, OrderSection, SourcesSection, TipSection } from './Plan';
 import { ProfileForm } from './ProfileForm';
 import { clearProfile, loadLang, loadProfile, saveLang, saveProfile } from './storage';
 
 const REPO_URL = 'https://github.com/Guitts8/slayerGuide';
-
-// Section numbers stay fixed so a tip can be cited ("see 4.2").
-const LATER_SECTIONS: readonly { number: number; priority: Priority }[] = [
-  { number: 4, priority: 'next' },
-  { number: 5, priority: 'routine' },
-  { number: 6, priority: 'info' },
-];
 
 function allSources(): Source[] {
   const byUrl = new Map<string, Source>();
@@ -44,12 +38,7 @@ export function App() {
     document.title = s.appTitle;
   }, [lang, s.appTitle]);
 
-  const matches = useMemo(() => recommend(profile, RULES), [profile]);
-  // The next promotion's checklist rule is shown as section 1, not as a tip.
-  const tips = matches.filter((match) => match.rule.checkpoint !== 'nextPromotion');
-  const byPriority = (priority: Priority) => tips.filter((match) => match.rule.priority === priority);
-  const personalCount = tips.filter((match) => match.reasons.length > 0).length;
-  const nowCount = byPriority('now').length;
+  const plan = useMemo(() => buildPlan(profile, recommend(profile, RULES)), [profile]);
   const ready = profile.level !== null && profile.stage !== null;
   const next = nextPromotion(profile.promotion);
 
@@ -99,7 +88,7 @@ export function App() {
           </div>
           <div>
             <dt>{s.meta.forYou}</dt>
-            <dd>{personalCount}</dd>
+            <dd>{plan.steps.length}</dd>
           </div>
         </dl>
       </header>
@@ -118,19 +107,20 @@ export function App() {
         <div className="plan" id="plan">
           <p className="plan-title label">{s.results}</p>
           {!ready && <p className="note">{s.resultsEmpty}</p>}
-          <GoalSection profile={profile} matches={matches} paths={PATHS} lang={lang} />
-          <AdviceSection number={2} priority="now" matches={byPriority('now')} lang={lang} />
+          {/* Section numbers stay fixed so a step can be cited ("see 3.2"). */}
+          <OrderSection plan={plan} profile={profile} paths={PATHS} lang={lang} />
+          <GoalSection profile={profile} plan={plan} lang={lang} />
           <GoldSection profile={profile} layers={GOLD_LAYERS} lang={lang} />
-          {LATER_SECTIONS.map(({ number, priority }) => (
-            <AdviceSection key={priority} number={number} priority={priority} matches={byPriority(priority)} lang={lang} />
-          ))}
-          <SourcesSection sources={SOURCES} lang={lang} />
+          <TipSection number={4} title={s.priorities.routine} matches={plan.routine} lang={lang} />
+          <TipSection number={5} title={s.priorities.info} matches={plan.info} lang={lang} />
+          <TipSection number={6} title={s.generalTitle} matches={plan.general} lang={lang} folded />
+          <SourcesSection number={7} sources={SOURCES} lang={lang} />
         </div>
       </main>
 
       <a className="jump-bar" href="#plan">
-        <PriorityLabel priority="now" lang={lang} />
-        <span className="mono">{nowCount}</span>
+        <span className="mono">{String(plan.steps.length).padStart(2, '0')}</span>
+        <span className="label">{s.meta.forYou}</span>
         <span className="jump-text">{s.showResults} ↓</span>
       </a>
 
