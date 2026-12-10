@@ -37,6 +37,33 @@
     ]
   },
   {
+    "id": "POS-01",
+    "area": "equipment",
+    "priority": "next",
+    "confidence": "community",
+    "when": {
+      "fact": "hasOrr"
+    },
+    "text": {
+      "en": {
+        "when": "You have the Orr",
+        "do": "Stop pulling weapons (except for skills you still lack) and shift: class to grade 17 or more, your main spirits (Loar and Todd first) to max and then awakened, relics toward level 40.",
+        "why": "Players who got the Orr early say spirits were the part they had left behind; the weapon already carries you far."
+      },
+      "pt": {
+        "when": "Você tem a Orr",
+        "do": "Pare de puxar armas (exceto para skills que faltam) e mude o foco: classe no grau 17 ou mais, espíritos principais (Loar e Todd primeiro) no máximo e depois despertados, relíquias rumo ao nível 40.",
+        "why": "Quem pegou a Orr cedo conta que os espíritos foram o que ficou para trás; a arma já te leva longe."
+      }
+    },
+    "sources": [
+      {
+        "label": "Reddit: Finally got Orr, what next",
+        "url": "https://www.reddit.com/r/SlayerLegend/comments/1q11j5z/finally_got_orr_what_next/"
+      }
+    ]
+  },
+  {
     "id": "EQP-01",
     "area": "equipment",
     "priority": "next",

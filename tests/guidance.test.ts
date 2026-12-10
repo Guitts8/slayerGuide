@@ -38,7 +38,7 @@ describe('paths to close a checklist gap', () => {
   it('send an Immortal target to the Orr steps', () => {
     const [weapon] = checkCheckpoint('Adamant', profile()).items;
     if (!weapon) throw new Error('Adamant checks the weapon');
-    expect(stepsFor(weapon, profile(), PATHS).map((s) => s.id)).toEqual(['ORR-1', 'ORR-2', 'ORR-3', 'ORR-4']);
+    expect(stepsFor(weapon, profile(), PATHS).map((s) => s.id)).toEqual(['ORR-1', 'ORR-2', 'ORR-3', 'ORR-4', 'ORR-5', 'ORR-6']);
     const [mythic] = checkCheckpoint('Arcanite', profile()).items;
     if (!mythic) throw new Error('Arcanite checks the weapon');
     expect(stepsFor(mythic, profile(), PATHS).map((s) => s.id)).toContain('WPN-1');
@@ -57,7 +57,7 @@ describe('gold plan', () => {
     const early = goldPlan(profile({ stage: 150, promotion: 'Gold' }), GOLD_LAYERS);
     const late = goldPlan(profile({ stage: 400, promotion: 'Ether' }), GOLD_LAYERS);
     const locked = (plan: typeof early) => plan.filter((p) => !p.unlocked).map((p) => p.layer.id);
-    expect(locked(early)).toEqual(['GLD-05', 'GLD-07', 'GLD-08', 'GLD-09']);
+    expect(locked(early)).toEqual(['GLD-11', 'GLD-05', 'GLD-07', 'GLD-08', 'GLD-09']);
     expect(locked(late)).toEqual([]);
   });
 });

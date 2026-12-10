@@ -168,12 +168,14 @@ const en = {
   confidences: {
     wiki: 'Wiki',
     external: 'External guide',
+    community: 'Community',
     inference: 'Inference',
     unverified: 'Unverified',
   } satisfies Record<Confidence, string>,
   confidenceHelp: {
     wiki: 'Stated by the community wiki.',
     external: 'From a third-party build guide, not the wiki.',
+    community: 'What players report on the community subreddit; one or a few accounts’ experience.',
     inference: 'This guide’s reading of the wiki; the wiki does not say it outright.',
     unverified: 'The wiki hints at it but gives no numbers. Treat with care.',
   } satisfies Record<Confidence, string>,
@@ -386,12 +388,14 @@ const pt: Strings = {
   confidences: {
     wiki: 'Wiki',
     external: 'Guia externo',
+    community: 'Comunidade',
     inference: 'Inferência',
     unverified: 'Não confirmado',
   },
   confidenceHelp: {
     wiki: 'Dito pela wiki da comunidade.',
     external: 'De um guia de builds de terceiros, não da wiki.',
+    community: 'O que jogadores relatam no subreddit da comunidade; experiência de uma ou poucas contas.',
     inference: 'Leitura deste guia sobre a wiki; a wiki não diz isso com todas as letras.',
     unverified: 'A wiki sugere, mas não dá números. Use com cuidado.',
   },

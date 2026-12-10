@@ -16,9 +16,10 @@ export type Area = (typeof AREAS)[number];
 /**
  * How much to trust a rule. `wiki`: stated by slayerlegend.wiki. `external`:
  * a third-party build guide. `inference`: the author's reading of the wiki.
- * `unverified`: the wiki hints at it but gives no numbers.
+ * `unverified`: the wiki hints at it but gives no numbers. `community`: what
+ * players report on the subreddit, one or a few accounts' experience.
  */
-export const CONFIDENCES = ['wiki', 'external', 'inference', 'unverified'] as const;
+export const CONFIDENCES = ['wiki', 'external', 'community', 'inference', 'unverified'] as const;
 export type Confidence = (typeof CONFIDENCES)[number];
 
 export const DETAILS = ['nextUnlock', 'diceForEther'] as const;

@@ -47,13 +47,17 @@
     {
       "id": "ATK-4",
       "text": {
-        "en": "Reroll promotion ability slots with dice toward Extra ATK: from 3–5% up to 28–40% per slot, and after all seven slots are filled, later promotions multiply them.",
-        "pt": "Role os slots de habilidade da promoção com dados atrás de Extra ATK: de 3–5% até 28–40% por slot, e depois que os sete estiverem cheios as próximas promoções multiplicam esses slots."
+        "en": "Reroll promotion ability slots toward Extra ATK (5 dice per roll): from 3–5% up to 28–40% per slot. The seven slots open from Stone to Orichalcum, and the costumes from Arcanite on double, then triple, each slot.",
+        "pt": "Role os slots de habilidade da promoção atrás de Extra ATK (5 dados por rolagem): de 3–5% até 28–40% por slot. Os sete slots abrem de Stone a Orichalcum, e as roupas a partir da Arcanite dobram, depois triplicam, cada slot."
       },
       "sources": [
         {
           "label": "Stats",
           "url": "https://slayerlegend.wiki/character/stats"
+        },
+        {
+          "label": "NamuWiki (Slayer Legend)",
+          "url": "https://en.namu.wiki/w/%EC%8A%AC%EB%A0%88%EC%9D%B4%EC%96%B4%20%ED%82%A4%EC%9A%B0%EA%B8%B0"
         }
       ]
     },
@@ -153,8 +157,8 @@
     {
       "id": "DTS-3",
       "text": {
-        "en": "Raise the Death Strike cap: with ATK, HP and HP Recovery all at 25,000, Growing Knowledge opens, and every 25,000 levels plus the trials (Strength, Iron Body, Strong Heart, then Superhuman Power) lift the cap.",
-        "pt": "Suba o limite do Death Strike: com ATK, HP e HP Recovery todos em 25.000, o Growing Knowledge abre, e cada 25.000 níveis mais as provas (Strength, Iron Body, Strong Heart e depois Superhuman Power) sobem o limite."
+        "en": "Raise the Death Strike cap: with ATK, HP and HP Recovery all at 25,000, Growing Knowledge opens, and every 25,000 levels plus the trials (Strength, Iron Body, Strong Heart, then Superhuman Power) lift the cap. Each Growing Knowledge level adds 50 to the cap, each Superhuman Power level 30.",
+        "pt": "Suba o limite do Death Strike: com ATK, HP e HP Recovery todos em 25.000, o Growing Knowledge abre, e cada 25.000 níveis mais as provas (Strength, Iron Body, Strong Heart e depois Superhuman Power) sobem o limite. Cada nível de Growing Knowledge soma 50 ao limite, e cada nível de Superhuman Power soma 30."
       },
       "refs": [
         "ATR-03"
@@ -163,6 +167,10 @@
         {
           "label": "Stats",
           "url": "https://slayerlegend.wiki/character/stats"
+        },
+        {
+          "label": "NamuWiki (Slayer Legend)",
+          "url": "https://en.namu.wiki/w/%EC%8A%AC%EB%A0%88%EC%9D%B4%EC%96%B4%20%ED%82%A4%EC%9A%B0%EA%B8%B0"
         }
       ]
     }
@@ -242,28 +250,45 @@
     {
       "id": "ORR-2",
       "text": {
-        "en": "Mythic copies come from weapon summons: raise your weapon summon level, since at level 10 (the highest) each pull has a 0.15% chance of a Mythic. Diamonds go to weapon summons first.",
-        "pt": "Cópias Mythic vêm da invocação de armas: suba o nível de invocação, porque no nível 10 (o máximo) cada invocação tem 0,15% de chance de Mythic. Diamantes vão primeiro para invocação de armas."
+        "en": "Most Mythic G1s come from the weapon summon pity, not from luck: level 6 (12,000 summons) gives 1 M1, level 7 (25,000) 2 more, level 8 (55,000) 3 more, and from level 8 on every 10,000 summons pays one M1. Put every diamond into weapon summons and take the 3 free ad summons each day.",
+        "pt": "A maior parte das Mythic G1 vem da pity da invocação de armas, não de sorte: o nível 6 (12.000 invocações) dá 1 M1, o 7 (25.000) mais 2, o 8 (55.000) mais 3, e do nível 8 em diante cada 10.000 invocações pagam uma M1. Coloque todo diamante em invocação de armas e pegue as 3 invocações grátis por anúncio do dia."
       },
       "refs": [
         "DIA-01"
       ],
       "sources": [
         {
-          "label": "mTurboGamer",
-          "url": "https://mturbogamer.com/2023/03/slayer-legend-how-to-get-sword-of-light-orr/"
+          "label": "NamuWiki (Slayer Legend)",
+          "url": "https://en.namu.wiki/w/%EC%8A%AC%EB%A0%88%EC%9D%B4%EC%96%B4%20%ED%82%A4%EC%9A%B0%EA%B8%B0"
         },
         {
-          "label": "Weapons",
-          "url": "https://slayerlegend.wiki/equipment/weapons"
+          "label": "Reddit: How do most people get Orr",
+          "url": "https://www.reddit.com/r/SlayerLegend/comments/17mgtjo/how_do_most_people_get_orr/"
+        },
+        {
+          "label": "Reddit: Tips on getting Orr",
+          "url": "https://www.reddit.com/r/SlayerLegend/comments/1aho5am/tips_on_getting_orr/"
         }
       ]
     },
     {
       "id": "ORR-3",
       "text": {
-        "en": "Before fusing Mythics, keep the ones a skill still needs (Rave consumes a spare Mythic G1).",
-        "pt": "Antes de fundir Mythics, guarde as que alguma skill ainda pede (a Rave consome uma Mythic G1 sobrando)."
+        "en": "Before going all in on weapons, one player's order: relics to level 20 and a grade 17 class first, then every diamond into weapon summons (accessories only on the free summons).",
+        "pt": "Antes de ir com tudo em armas, a ordem de um jogador: relíquias no nível 20 e classe de grau 17 primeiro, depois todo diamante em invocação de armas (acessórios só nas invocações grátis)."
+      },
+      "sources": [
+        {
+          "label": "Reddit: Finally got Orr",
+          "url": "https://www.reddit.com/r/SlayerLegend/comments/1rvpd0x/finally_got_orr/"
+        }
+      ]
+    },
+    {
+      "id": "ORR-4",
+      "text": {
+        "en": "Do not fuse Mythic weapons before learning the skills that consume them. The community's one exception is Demon Hunt, which comes after the Orr.",
+        "pt": "Não funda armas Mythic antes de aprender as skills que as consomem. A única exceção da comunidade é o Demon Hunt, que vem depois da Orr."
       },
       "refs": [
         "EQP-03",
@@ -271,28 +296,45 @@
       ],
       "sources": [
         {
+          "label": "Reddit: Tips on getting Orr",
+          "url": "https://www.reddit.com/r/SlayerLegend/comments/1aho5am/tips_on_getting_orr/"
+        },
+        {
           "label": "Fusion",
           "url": "https://slayerlegend.wiki/equipment/fusion"
         }
       ]
     },
     {
-      "id": "ORR-4",
+      "id": "ORR-5",
       "text": {
-        "en": "Once it is yours, the Orr cannot be fused further; it only grows with Enhance Cubes, past the usual 200 cap.",
-        "pt": "Depois de conseguir, a Orr não funde mais; ela só cresce com Enhance Cubes, passando do limite normal de 200."
+        "en": "Drops help a little: farm stages with 18 monsters per wave (the count shows from stage 160) where you kill in one hit. It still takes 15,625 Legendary G3 to fuse one M1, so drops supplement the summons, they do not replace them.",
+        "pt": "Drops ajudam pouco: farme fases de 18 monstros por onda (o número aparece a partir da fase 160) em que você mata com um golpe. Mesmo assim são 15.625 Legendary G3 para fundir uma M1, então os drops complementam a invocação, não a substituem."
       },
       "refs": [
-        "EQP-01"
+        "FAR-03"
       ],
       "sources": [
         {
-          "label": "mTurboGamer",
-          "url": "https://mturbogamer.com/2023/03/slayer-legend-how-to-get-sword-of-light-orr/"
+          "label": "Reddit: Tips on getting Orr",
+          "url": "https://www.reddit.com/r/SlayerLegend/comments/1aho5am/tips_on_getting_orr/"
+        }
+      ]
+    },
+    {
+      "id": "ORR-6",
+      "text": {
+        "en": "After the Orr, extra Mythic G1s go into awakening it: each awakening adds 50 to the level cap of all weapons, awakening needs the Demon Hunt skill, and players put the full cost at about 28 M1.",
+        "pt": "Depois da Orr, as Mythic G1 extras vão para despertá-la: cada despertar soma 50 ao limite de nível de todas as armas, o despertar exige a skill Demon Hunt, e os jogadores estimam o custo total em cerca de 28 M1."
+      },
+      "sources": [
+        {
+          "label": "NamuWiki (Slayer Legend)",
+          "url": "https://en.namu.wiki/w/%EC%8A%AC%EB%A0%88%EC%9D%B4%EC%96%B4%20%ED%82%A4%EC%9A%B0%EA%B8%B0"
         },
         {
-          "label": "Enhancement",
-          "url": "https://slayerlegend.wiki/equipment/enhancement"
+          "label": "Reddit: Finally got Orr, what next",
+          "url": "https://www.reddit.com/r/SlayerLegend/comments/1q11j5z/finally_got_orr_what_next/"
         }
       ]
     }

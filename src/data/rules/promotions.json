@@ -11,18 +11,22 @@
       "en": {
         "when": "You are past the usual point for your next promotion and have not done it yet",
         "do": "Do the next promotion now, before spending more gold on ATK.",
-        "why": "Each promotion multiplies ATK and HP at once (Silver ×18 to Gold ×25, for example). Sitting on a promotion you could clear is the most cited mistake."
+        "why": "Each promotion multiplies ATK and HP at once (Silver ×18 to Gold ×25, for example). Sitting on a promotion you could clear is the most cited mistake. From Arcanite on, promotions also give costumes with extra kill gold."
       },
       "pt": {
         "when": "Seu nível já passou do nível típico da próxima promoção e você ainda não a fez",
         "do": "Faça a próxima promoção agora, antes de gastar mais ouro em ATK.",
-        "why": "Cada promoção multiplica ATK e HP de uma vez (ex.: Silver ×18 → Gold ×25). Ficar parado numa promoção vencível é o erro mais citado."
+        "why": "Cada promoção multiplica ATK e HP de uma vez (ex.: Silver ×18 → Gold ×25). Ficar parado numa promoção vencível é o erro mais citado. A partir da Arcanite, as promoções também dão roupas com ouro extra por abate."
       }
     },
     "sources": [
       {
         "label": "Promotions",
         "url": "https://slayerlegend.wiki/character/promotions"
+      },
+      {
+        "label": "NamuWiki (Slayer Legend)",
+        "url": "https://en.namu.wiki/w/%EC%8A%AC%EB%A0%88%EC%9D%B4%EC%96%B4%20%ED%82%A4%EC%9A%B0%EA%B8%B0"
       }
     ]
   },

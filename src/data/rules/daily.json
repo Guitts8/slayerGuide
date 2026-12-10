@@ -88,5 +88,86 @@
         "url": "https://slayerlegend.wiki/resources/farming"
       }
     ]
+  },
+  {
+    "id": "ROT-05",
+    "area": "daily",
+    "priority": "routine",
+    "confidence": "wiki",
+    "when": {
+      "always": true
+    },
+    "text": {
+      "en": {
+        "when": "Every day",
+        "do": "Finish all daily quests (30 minutes of play, 3 ads, 1 skill summon, 5 equipment summons, 10 fusions): together they pay 3,000 diamonds.",
+        "why": "3,000 diamonds a day is a weapon summon pity level every few weeks."
+      },
+      "pt": {
+        "when": "Todo dia",
+        "do": "Feche todas as quests diárias (30 minutos de jogo, 3 anúncios, 1 invocação de skill, 5 de equipamento, 10 fusões): juntas elas pagam 3.000 diamantes.",
+        "why": "3.000 diamantes por dia viram um nível de pity de invocação de armas a cada poucas semanas."
+      }
+    },
+    "sources": [
+      {
+        "label": "NamuWiki (Slayer Legend)",
+        "url": "https://en.namu.wiki/w/%EC%8A%AC%EB%A0%88%EC%9D%B4%EC%96%B4%20%ED%82%A4%EC%9A%B0%EA%B8%B0"
+      }
+    ]
+  },
+  {
+    "id": "ROT-06",
+    "area": "daily",
+    "priority": "routine",
+    "confidence": "wiki",
+    "when": {
+      "always": true
+    },
+    "text": {
+      "en": {
+        "when": "Using scrolls and Hot Time",
+        "do": "Ad scrolls (×3 gold, EXP or cubes, ×2 equipment) store up to 20 hours and do not tick while the game is closed. Hot Time is the opposite: it ticks even with the game closed and disappears at 21:00 on weekends, so start it with the game open and in time.",
+        "why": "Wasting Hot Time while offline loses the biggest gold window of the week."
+      },
+      "pt": {
+        "when": "Usando scrolls e Hot Time",
+        "do": "Os scrolls de anúncio (×3 ouro, EXP ou cubos, ×2 equipamento) acumulam até 20 horas e não correm com o jogo fechado. O Hot Time é o contrário: corre mesmo com o jogo fechado e some às 21h no fim de semana, então ative com o jogo aberto e a tempo.",
+        "why": "Deixar o Hot Time correr offline desperdiça a maior janela de ouro da semana."
+      }
+    },
+    "sources": [
+      {
+        "label": "NamuWiki (Slayer Legend)",
+        "url": "https://en.namu.wiki/w/%EC%8A%AC%EB%A0%88%EC%9D%B4%EC%96%B4%20%ED%82%A4%EC%9A%B0%EA%B8%B0"
+      }
+    ]
+  },
+  {
+    "id": "ROT-07",
+    "area": "daily",
+    "priority": "routine",
+    "confidence": "community",
+    "when": {
+      "always": true
+    },
+    "text": {
+      "en": {
+        "when": "If you play mostly idle",
+        "do": "After the daily reset, claim attendance and leave the game idle; come back to collect the idle rewards, and log in 1 to 2 hours before the next reset to run every dungeon and event at your strongest.",
+        "why": "Dungeon and event rewards scale with your power, so running them at the end of the day collects more."
+      },
+      "pt": {
+        "when": "Se você joga mais idle",
+        "do": "Depois do reset diário, pegue a presença e deixe o jogo idle; volte para coletar as recompensas idle e entre 1 a 2 horas antes do próximo reset para fazer todas as dungeons e eventos no seu ponto mais forte.",
+        "why": "As recompensas de dungeon e evento crescem com o seu poder, então fazê-las no fim do dia rende mais."
+      }
+    },
+    "sources": [
+      {
+        "label": "Reddit: Finally got Orr",
+        "url": "https://www.reddit.com/r/SlayerLegend/comments/1rvpd0x/finally_got_orr/"
+      }
+    ]
   }
 ]

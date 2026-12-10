@@ -1,104 +1,298 @@
 [
   {
     "id": "GLD-01",
-    "unlock": { "always": true },
-    "text": {
-      "en": { "title": "Push deeper", "do": "The stage gold multiplier grows about every 10 stages from stage 90 (up to ×26.5 at stage 1,376) and never goes back down. Push as far as you can, then drop back to farm." },
-      "pt": { "title": "Avance fundo", "do": "O multiplicador de ouro da fase sobe a cada ~10 fases a partir da 90 (até ×26,5 na fase 1.376) e nunca volta. Empurre o máximo que puder e depois recue para farmar." }
+    "unlock": {
+      "always": true
     },
-    "refs": ["FAR-04"],
-    "sources": [{ "label": "Stage Milestones", "url": "https://slayerlegend.wiki/stages/milestones" }]
+    "text": {
+      "en": {
+        "title": "Push deeper",
+        "do": "The stage gold multiplier grows about every 10 stages from stage 90 (up to ×26.5 at stage 1,376) and never goes back down. Push as far as you can, then drop back to farm."
+      },
+      "pt": {
+        "title": "Avance fundo",
+        "do": "O multiplicador de ouro da fase sobe a cada ~10 fases a partir da 90 (até ×26,5 na fase 1.376) e nunca volta. Empurre o máximo que puder e depois recue para farmar."
+      }
+    },
+    "refs": [
+      "FAR-04"
+    ],
+    "sources": [
+      {
+        "label": "Stage Milestones",
+        "url": "https://slayerlegend.wiki/stages/milestones"
+      }
+    ]
   },
   {
     "id": "GLD-02",
-    "unlock": { "always": true },
-    "text": {
-      "en": { "title": "Farm where you kill instantly", "do": "Gold is a fixed budget per wave, so income is gold per kill times kills per minute. Farm the highest stage you clear instantly, one or two below your wall." },
-      "pt": { "title": "Farme onde mata na hora", "do": "O ouro é um orçamento fixo por onda, então a renda é ouro por abate vezes abates por minuto. Farme a fase mais alta que você limpa na hora, uma ou duas abaixo da parede." }
+    "unlock": {
+      "always": true
     },
-    "refs": ["FAR-03", "FAR-01"],
-    "sources": [{ "label": "Gold", "url": "https://slayerlegend.wiki/resources/gold" }]
+    "text": {
+      "en": {
+        "title": "Farm where you kill instantly",
+        "do": "Gold is a fixed budget per wave, so income is gold per kill times kills per minute. Farm the highest stage you clear instantly, one or two below your wall."
+      },
+      "pt": {
+        "title": "Farme onde mata na hora",
+        "do": "O ouro é um orçamento fixo por onda, então a renda é ouro por abate vezes abates por minuto. Farme a fase mais alta que você limpa na hora, uma ou duas abaixo da parede."
+      }
+    },
+    "refs": [
+      "FAR-03",
+      "FAR-01"
+    ],
+    "sources": [
+      {
+        "label": "Gold",
+        "url": "https://slayerlegend.wiki/resources/gold"
+      }
+    ]
   },
   {
     "id": "GLD-03",
-    "unlock": { "always": true },
-    "text": {
-      "en": { "title": "Keep LUK current", "do": "Luck raises kill gold and its early levels are cheap." },
-      "pt": { "title": "Mantenha o LUK em dia", "do": "A sorte aumenta o ouro por abate, e os primeiros níveis são baratos." }
+    "unlock": {
+      "always": true
     },
-    "sources": [{ "label": "Gold", "url": "https://slayerlegend.wiki/resources/gold" }]
+    "text": {
+      "en": {
+        "title": "Keep LUK current",
+        "do": "Luck raises kill gold and its early levels are cheap."
+      },
+      "pt": {
+        "title": "Mantenha o LUK em dia",
+        "do": "A sorte aumenta o ouro por abate, e os primeiros níveis são baratos."
+      }
+    },
+    "sources": [
+      {
+        "label": "Gold",
+        "url": "https://slayerlegend.wiki/resources/gold"
+      }
+    ]
   },
   {
     "id": "GLD-04",
-    "unlock": { "always": true },
-    "text": {
-      "en": { "title": "Level Miho's Gold Rush", "do": "The wiki calls it one of the major gold levers." },
-      "pt": { "title": "Suba o Gold Rush da Miho", "do": "A wiki chama de uma das maiores alavancas de ouro." }
+    "unlock": {
+      "always": true
     },
-    "refs": ["COM-01"],
-    "sources": [{ "label": "Gold", "url": "https://slayerlegend.wiki/resources/gold" }]
+    "text": {
+      "en": {
+        "title": "Level Miho's Gold Rush",
+        "do": "The wiki calls it one of the major gold levers."
+      },
+      "pt": {
+        "title": "Suba o Gold Rush da Miho",
+        "do": "A wiki chama de uma das maiores alavancas de ouro."
+      }
+    },
+    "refs": [
+      "COM-01"
+    ],
+    "sources": [
+      {
+        "label": "Gold",
+        "url": "https://slayerlegend.wiki/resources/gold"
+      }
+    ]
+  },
+  {
+    "id": "GLD-11",
+    "unlock": {
+      "promo": "current",
+      "gte": "Arcanite"
+    },
+    "unlockHint": {
+      "en": "The first gold costume comes with Arcanite.",
+      "pt": "A primeira roupa de ouro vem com a Arcanite."
+    },
+    "text": {
+      "en": {
+        "title": "Promotion costumes",
+        "do": "Every other promotion from Arcanite on gives a costume with kill gold that applies just by owning it: Arcanite +12%, Black Mithril +50%, Dragonos +100%, Warfrost +200%, Blue Abyss +300%, Cyclos +400%, Gigarock +500%. One more reason not to sit on a promotion."
+      },
+      "pt": {
+        "title": "Roupas de promoção",
+        "do": "Promoção sim, promoção não, a partir da Arcanite você ganha uma roupa com ouro por abate que vale só por tê-la: Arcanite +12%, Black Mithril +50%, Dragonos +100%, Warfrost +200%, Blue Abyss +300%, Cyclos +400%, Gigarock +500%. Mais um motivo para não ficar parado numa promoção."
+      }
+    },
+    "refs": [
+      "PRO-01"
+    ],
+    "sources": [
+      {
+        "label": "NamuWiki (Slayer Legend)",
+        "url": "https://en.namu.wiki/w/%EC%8A%AC%EB%A0%88%EC%9D%B4%EC%96%B4%20%ED%82%A4%EC%9A%B0%EA%B8%B0"
+      }
+    ]
   },
   {
     "id": "GLD-05",
-    "unlock": { "num": "stage", "gte": 300 },
-    "unlockHint": { "en": "Spirits open at stage 300.", "pt": "Espíritos abrem na fase 300." },
-    "text": {
-      "en": { "title": "Todd in the farming set", "do": "A 10% to 80% chance of double gold on every pickup, growing with his level." },
-      "pt": { "title": "Todd no conjunto de farm", "do": "De 10% a 80% de chance de ouro em dobro em cada coleta, crescendo com o nível dele." }
+    "unlock": {
+      "num": "stage",
+      "gte": 300
     },
-    "refs": ["ESP-02"],
-    "sources": [{ "label": "Gold", "url": "https://slayerlegend.wiki/resources/gold" }]
+    "unlockHint": {
+      "en": "Spirits open at stage 300.",
+      "pt": "Espíritos abrem na fase 300."
+    },
+    "text": {
+      "en": {
+        "title": "Todd in the farming set",
+        "do": "A 10% to 80% chance of double gold on every pickup, growing with his level."
+      },
+      "pt": {
+        "title": "Todd no conjunto de farm",
+        "do": "De 10% a 80% de chance de ouro em dobro em cada coleta, crescendo com o nível dele."
+      }
+    },
+    "refs": [
+      "ESP-02"
+    ],
+    "sources": [
+      {
+        "label": "Gold",
+        "url": "https://slayerlegend.wiki/resources/gold"
+      }
+    ]
   },
   {
     "id": "GLD-06",
-    "unlock": { "always": true },
-    "text": {
-      "en": { "title": "Ads and Hot Time", "do": "Claim the daily gold ads. Save heavy farming for weekend Hot Time (double gold) and stack the two ad scrolls on it." },
-      "pt": { "title": "Anúncios e Hot Time", "do": "Pegue os anúncios de ouro do dia. Guarde o farm pesado para o Hot Time do fim de semana (ouro em dobro) e empilhe os dois ad scrolls nele." }
+    "unlock": {
+      "always": true
     },
-    "refs": ["ROT-02", "ROT-03"],
-    "sources": [{ "label": "Gold", "url": "https://slayerlegend.wiki/resources/gold" }]
+    "text": {
+      "en": {
+        "title": "Ads and Hot Time",
+        "do": "Claim the daily gold ads. Save heavy farming for weekend Hot Time (double gold) and stack the two ad scrolls on it."
+      },
+      "pt": {
+        "title": "Anúncios e Hot Time",
+        "do": "Pegue os anúncios de ouro do dia. Guarde o farm pesado para o Hot Time do fim de semana (ouro em dobro) e empilhe os dois ad scrolls nele."
+      }
+    },
+    "refs": [
+      "ROT-02",
+      "ROT-03"
+    ],
+    "sources": [
+      {
+        "label": "Gold",
+        "url": "https://slayerlegend.wiki/resources/gold"
+      }
+    ]
   },
   {
     "id": "GLD-07",
-    "unlock": { "num": "stage", "gte": 320 },
-    "unlockHint": { "en": "Engraving opens at stage 320.", "pt": "Gravação abre na fase 320." },
-    "text": {
-      "en": { "title": "Extra Gold engravings", "do": "Line-shaped Extra Gold gems, worth slotting in a dedicated farming grid." },
-      "pt": { "title": "Gravações de Extra Gold", "do": "Gemas de Extra Gold em linha, que valem numa grade só para farm." }
+    "unlock": {
+      "num": "stage",
+      "gte": 320
     },
-    "sources": [{ "label": "Gold", "url": "https://slayerlegend.wiki/resources/gold" }]
+    "unlockHint": {
+      "en": "Engraving opens at stage 320.",
+      "pt": "Gravação abre na fase 320."
+    },
+    "text": {
+      "en": {
+        "title": "Extra Gold engravings",
+        "do": "Line-shaped Extra Gold gems, worth slotting in a dedicated farming grid."
+      },
+      "pt": {
+        "title": "Gravações de Extra Gold",
+        "do": "Gemas de Extra Gold em linha, que valem numa grade só para farm."
+      }
+    },
+    "sources": [
+      {
+        "label": "Gold",
+        "url": "https://slayerlegend.wiki/resources/gold"
+      }
+    ]
   },
   {
     "id": "GLD-08",
-    "unlock": { "promo": "current", "gte": "Ether" },
-    "unlockHint": { "en": "Skill Mastery opens with the Ether promotion.", "pt": "O Skill Mastery abre com a promoção Ether." },
-    "text": {
-      "en": { "title": "Skill Mastery gold nodes", "do": "Permanent extra gold; take the cheap gold and EXP nodes first." },
-      "pt": { "title": "Nós de ouro do Skill Mastery", "do": "Ouro extra permanente; pegue primeiro os nós baratos de ouro e EXP." }
+    "unlock": {
+      "promo": "current",
+      "gte": "Ether"
     },
-    "refs": ["SKI-03"],
-    "sources": [{ "label": "Gold", "url": "https://slayerlegend.wiki/resources/gold" }]
+    "unlockHint": {
+      "en": "Skill Mastery opens with the Ether promotion.",
+      "pt": "O Skill Mastery abre com a promoção Ether."
+    },
+    "text": {
+      "en": {
+        "title": "Skill Mastery gold nodes",
+        "do": "Permanent extra gold; take the cheap gold and EXP nodes first."
+      },
+      "pt": {
+        "title": "Nós de ouro do Skill Mastery",
+        "do": "Ouro extra permanente; pegue primeiro os nós baratos de ouro e EXP."
+      }
+    },
+    "refs": [
+      "SKI-03"
+    ],
+    "sources": [
+      {
+        "label": "Gold",
+        "url": "https://slayerlegend.wiki/resources/gold"
+      }
+    ]
   },
   {
     "id": "GLD-09",
-    "unlock": { "promo": "current", "gte": "Ether" },
-    "unlockHint": { "en": "A mid-game relic; start after Ether.", "pt": "Relíquia de meio de jogo; comece depois da Ether." },
-    "text": {
-      "en": { "title": "Lucky Pendent", "do": "A relic that adds gold from kills; it levels slowly, over months." },
-      "pt": { "title": "Lucky Pendent", "do": "Relíquia que soma ouro por abate; sobe devagar, ao longo de meses." }
+    "unlock": {
+      "promo": "current",
+      "gte": "Ether"
     },
-    "refs": ["REL-01"],
-    "sources": [{ "label": "Gold", "url": "https://slayerlegend.wiki/resources/gold" }]
+    "unlockHint": {
+      "en": "A mid-game relic; start after Ether.",
+      "pt": "Relíquia de meio de jogo; comece depois da Ether."
+    },
+    "text": {
+      "en": {
+        "title": "Lucky Pendent",
+        "do": "A relic that adds gold from kills; it levels slowly, over months."
+      },
+      "pt": {
+        "title": "Lucky Pendent",
+        "do": "Relíquia que soma ouro por abate; sobe devagar, ao longo de meses."
+      }
+    },
+    "refs": [
+      "REL-01"
+    ],
+    "sources": [
+      {
+        "label": "Gold",
+        "url": "https://slayerlegend.wiki/resources/gold"
+      }
+    ]
   },
   {
     "id": "GLD-10",
-    "unlock": { "always": true },
-    "text": {
-      "en": { "title": "Extra Monster Gold rolls", "do": "Promotion and companion option slots can roll 3% to 40% extra gold. Take it when it lands, but spend dice on Extra ATK." },
-      "pt": { "title": "Extra Monster Gold nas rolagens", "do": "Os slots de opção de promoção e de companheiro podem rolar de 3% a 40% de ouro extra. Aceite quando cair, mas gaste os dados em Extra ATK." }
+    "unlock": {
+      "always": true
     },
-    "refs": ["COM-02"],
-    "sources": [{ "label": "Gold", "url": "https://slayerlegend.wiki/resources/gold" }]
+    "text": {
+      "en": {
+        "title": "Extra Monster Gold rolls",
+        "do": "Promotion and companion option slots can roll 3% to 40% extra gold. Take it when it lands, but spend dice on Extra ATK."
+      },
+      "pt": {
+        "title": "Extra Monster Gold nas rolagens",
+        "do": "Os slots de opção de promoção e de companheiro podem rolar de 3% a 40% de ouro extra. Aceite quando cair, mas gaste os dados em Extra ATK."
+      }
+    },
+    "refs": [
+      "COM-02"
+    ],
+    "sources": [
+      {
+        "label": "Gold",
+        "url": "https://slayerlegend.wiki/resources/gold"
+      }
+    ]
   }
 ]

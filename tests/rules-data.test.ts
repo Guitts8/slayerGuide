@@ -18,6 +18,8 @@ const SHEET_IDS = [
   'LAT-01', 'REL-01', 'BLK-01', 'ACC-01', 'INF-01',
   // Added after the third research round (2026-12-10).
   'PRO-08', 'BOT-01', 'BOT-02', 'BOT-03', 'BOT-04', 'ESP-05', 'SKI-05', 'FAR-06', 'FAR-07', 'ROT-04',
+  // From the Reddit threads and NamuWiki the player shared (2026-12-10).
+  'POS-01', 'ROT-05', 'ROT-06', 'ROT-07',
 ];
 
 
